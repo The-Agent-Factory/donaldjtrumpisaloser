@@ -1,7 +1,73 @@
 {
- "updated": "2026-11-28T18:42:40.109420+00:00",
+ "updated": "2026-11-28T21:45:51.265501+00:00",
  "count": 719,
  "articles": [
+  {
+   "id": "1706dcf68e5d5ad8",
+   "title": "Trump says SEC's Atkins will make the use of the term 'SI' mandatory",
+   "url": "https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term/",
+   "summary": "President Trump said Saturday that the Securities and Exchange Commission (SEC) will soon require use of the term super intelligence, or SI, to refer to AI, attempting to legally enforce the administration\u2019s preferred term for the technology. In a Truth Social post Saturday, Trump complained that Fox News host Shannon Bream was still using the...",
+   "published": "2026-11-28T21:38:59+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-28T21:45:50.107702+00:00"
+  },
+  {
+   "id": "c83a5223cbd1e430",
+   "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
+   "url": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice",
+   "summary": "The American Civil Liberties Union sued the Trump administration, alleging grand jury subpoenas in &quot;Investigation 18&quot; unmask anonymous ICE critics.",
+   "published": "2026-11-28T21:28:33+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-11-28T21:45:49.174546+00:00"
+  },
+  {
+   "id": "3a7b2f41463ad03a",
+   "title": "DSA leader calls idea of Ocasio-Cortez presidency 'exciting,' says 2028 plans aren't settled",
+   "url": "https://thehill.com/homenews/campaign/6246240-dsa-ocasio-cortez-2028-potential-run/",
+   "summary": "A leader of the Democratic Socialists of America called the possibility of New York Democrat Rep. Alexandria Ocasio-Cortez\u2019s possible run for 2028 White House bid \u201cexciting.\u201d \u201cPeople across the country are so excited for the possibility of a president who is going to lead on transformative policies like Medicare for all, expanding worker rights, shifting...",
+   "published": "2026-11-28T20:36:01+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-28T21:45:50.107712+00:00"
+  },
+  {
+   "id": "26c07f6059fed66c",
+   "title": "Democratic Socialists leader says group is willing to work with Trump to pass Medicare for all",
+   "url": "https://www.foxnews.com/media/democratic-socialists-leader-says-group-willing-work-trump-pass-medicare-all",
+   "summary": "Democratic Socialists of America co-chair Ashik Siddique says the group would work with Donald Trump to pass Medicare for all, funded through taxes.",
+   "published": "2026-11-28T19:23:54+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-11-28T21:45:49.237631+00:00"
+  },
+  {
+   "id": "663c1d5bdcb0d7a2",
+   "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
+   "url": "https://www.foxnews.com/politics/melania-trump-urges-democratic-governors-put-children-above-politics-foster-care-initiative",
+   "summary": "Melania Trump says all Republican governors have backed Fostering the Future Accounts, urging Democratic holdouts to put children above politics.",
+   "published": "2026-11-28T19:16:35+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-11-28T21:45:49.174556+00:00"
+  },
+  {
+   "id": "17fe4b9360eb4616",
+   "title": "Trump administration's calls for $50 billion for air traffic control won't fix the system",
+   "url": "https://thehill.com/opinion/technology/6245399-us-air-traffic-reform/",
+   "summary": "Author Robert Poole argues that instead of the White House's proposed $50 billion investment in the air traffic control system, Congress should follow international models by separating the regulatory and operational roles within the FAA.",
+   "published": "2026-11-28T19:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-28T21:45:50.107734+00:00"
+  },
   {
    "id": "fe00536b08f9188c",
    "title": "5 people who could run for president as independents",
@@ -7844,72 +7910,6 @@
    "source_id": "foxnews-latest",
    "bias_note": "right-leaning",
    "first_seen": "2026-11-15T01:57:37.299817+00:00"
-  },
-  {
-   "id": "db94bcaaadab0c22",
-   "title": "With shifting Iran rhetoric following U.S. elections, Trump leaves Middle East in limbo about path ahead",
-   "url": "https://www.pbs.org/newshour/world/with-shifting-iran-rhetoric-following-u-s-elections-trump-leaves-middle-east-in-limbo-about-path-ahead",
-   "summary": "Trump's tonal shifts have only added to the uncertainty about what comes next in a war in which America's allies were not consulted before it was started but nonetheless struggle to deal with its economic ramifications.",
-   "published": "2026-11-14T21:17:42+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T01:57:38.684875+00:00"
-  },
-  {
-   "id": "fd50659ffbb43f29",
-   "title": "Blumenthal says Lutnick \u2018must go\u2019 following Nvidia scandal",
-   "url": "https://thehill.com/homenews/senate/6220891-blumenthal-calls-lutnick-resign-nvidia-scandal/",
-   "summary": "Democratic Sen. Richard Blumenthal (Conn.) called on Howard Lutnick, President Trump\u2019s Commerce secretary, to step down over reports the cabinet member shielded Nvidia from federal oversight \u2014 accusations which emerged after the tech giant's CEO resigned this week. Jensen Huang stepped down from Nvidia's chief role Thursday after claims came to light of his reported...",
-   "published": "2026-11-14T20:33:01+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-14T20:45:59.901756+00:00"
-  },
-  {
-   "id": "9eb64d4c1920b6ec",
-   "title": "Trump says he's working with bipartisan senators on film industry legislation",
-   "url": "https://thehill.com/business/6220886-trump-bipartisan-film-industry-bill/",
-   "summary": "President Trump announced plans to pursue legislation to boost the U.S. film industry alongside a group of Republican and Democratic senators, a show of bipartisanship as his party prepares to hand over both chambers of Congress in January. The president said Friday he will cooperate on the legislation with Democratic Sens. Adam Schiff (Calif.), Raphael...",
-   "published": "2026-11-14T20:29:07+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-14T20:45:59.901763+00:00"
-  },
-  {
-   "id": "08799de157b37f09",
-   "title": "Princess Diana\u2019s legendary White House dance with John Travolta almost didn\u2019t happen",
-   "url": "https://www.foxnews.com/entertainment/princess-diana-legendary-white-house-dance-john-travolta-almost-didnt-happen",
-   "summary": "Princess Diana danced with Clint Eastwood, Tom Selleck and Ronald Reagan that evening, but it took coaxing to get John Travolta onto the floor.",
-   "published": "2026-11-14T19:00:35+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-14T20:45:59.382269+00:00"
-  },
-  {
-   "id": "dc0b602001d6c5c7",
-   "title": "The MAGA-lomaniacs who could drag America into the abyss",
-   "url": "https://thehill.com/opinion/white-house/6219083-midterm-rebuke-trump-gop/",
-   "summary": "Recent midterm elections resulted in a significant rebuke of the Trump administration, prompting criticism of unfulfilled campaign promises from both former allies like Tucker Carlson and Vice President JD Vance.",
-   "published": "2026-11-14T19:00:00+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-14T20:45:59.901767+00:00"
-  },
-  {
-   "id": "816e51beebcd3235",
-   "title": "Johnson says 'we don\u2019t really need any investigation' on FAA ground stop",
-   "url": "https://thehill.com/policy/transportation/6220851-mike-johnson-faa-ground-stop/",
-   "summary": "House Speaker Mike Johnson (R-La.) said there is no need for an investigation into the ground stop issued by the Federal Aviation Administration (FAA) on Friday, instead highlighting the need for \u201cinvestment.\u201d \u201cWe don\u2019t really need any investigation \u2026 we need further investment,\u201d Johnson said during an interview with Fox News\u2019s Saturday in America. \u201cI...",
-   "published": "2026-11-14T18:56:40+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-14T20:45:59.901773+00:00"
   }
  ]
 }
