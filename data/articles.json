@@ -1,7 +1,40 @@
 {
- "updated": "2026-11-29T19:02:40.665479+00:00",
- "count": 708,
+ "updated": "2026-11-29T21:47:26.856414+00:00",
+ "count": 706,
  "articles": [
+  {
+   "id": "3099a6ceae98e7df",
+   "title": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
+   "url": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c",
+   "summary": "White House economic adviser Kevin Hassett defended the administration's actions on two television programs on Sunday, seeking to minimize the possible ramifications of Trump ally Jensen Huang being reinstated as Nvidia's CEO.",
+   "published": "2026-11-29T21:40:21+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T21:47:26.207950+00:00"
+  },
+  {
+   "id": "293e837bae8d5194",
+   "title": "GOP rep calls Huang scandal 'counterintelligence embarrassment'",
+   "url": "https://thehill.com/homenews/house/6247302-gop-rep-calls-huang-scandal-counterintelligence-embarrassment/",
+   "summary": "Rep. Brian Fitzpatrick (R-Pa.) on Sunday said the scandal involving Nvidia CEO Jensen Huang, who admitted to having an extramarital affair with an executive alleged to be a Chinese spy, has been a \"counterintelligence embarrassment\" for the U.S. Fitzpatrick told CBS News's chief White House correspondent Nancy Cordes on \"Face the Nation\" that at Huang's...",
+   "published": "2026-11-29T21:37:48+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T21:47:26.024386+00:00"
+  },
+  {
+   "id": "839168138ada7c54",
+   "title": "Nikki Haley says GOP does not 'want to go back to the days before Trump'",
+   "url": "https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms/",
+   "summary": "Nikki Haley, former U.S. ambassador to the United Nations, on Sunday said the Republican Party does not \"want to go back to the days before\" President Trump's MAGA movement following the party's sweeping losses in the 2026 midterm elections. NBC News's Kristen Welker asked Haley on \"Meet the Press\" if she sees the MAGA movement...",
+   "published": "2026-11-29T19:17:19+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T21:47:26.024464+00:00"
+  },
   {
    "id": "85d905da44f57490",
    "title": "Live updates: Trump returns to DC amid lame-duck legislative push; Israeli coalition talks heat up",
@@ -7734,61 +7767,6 @@
    "source_id": "thehill",
    "bias_note": "center",
    "first_seen": "2026-11-15T22:54:22.265749+00:00"
-  },
-  {
-   "id": "7ad55ec5488fe808",
-   "title": "Koh blames Trump for blocking Biden-era infrastructure, FAA funding",
-   "url": "https://thehill.com/homenews/house/6221559-koh-blames-trump-faa-funding/",
-   "summary": "Rep.-elect Dan Koh (D-Mass.) on Sunday blamed President Trump for blocking more than $1 trillion in Biden-era funding for infrastructure and funds toward the Federal Aviation Administration (FAA), referring to Friday's rare nationwide ground stop for all U.S. flights.  Koh joined the panel on MS NOW's \"The Weekend\" as part of a discussion on Trump's...",
-   "published": "2026-11-15T21:36:11+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T22:54:22.265755+00:00"
-  },
-  {
-   "id": "d5b59389d4f12758",
-   "title": "Texas prosecutor accuses Warren of targeting Trump associates with investigations",
-   "url": "https://thehill.com/homenews/senate/6221606-texas-prosecutor-warns-warren/",
-   "summary": "A federal prosecutor in Texas warned Sen. Elizabeth Warren (D-Mass.) on Sunday of potential legal consequences over her plans to investigate President Trump and his allies, demanding that she preserve documents related to her upcoming congressional oversight efforts. Aaron Reitz (R), the U.S. attorney for the Southern District of Texas, accused Warren of preparing to...",
-   "published": "2026-11-15T21:24:02+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T22:54:22.265758+00:00"
-  },
-  {
-   "id": "5c413c377f09fa0f",
-   "title": "DHS chief Mullin says Iran poses daily threat to Trump and his family amid drone concerns",
-   "url": "https://www.foxnews.com/media/dhs-chief-mullin-says-iran-poses-daily-threat-trump-his-family-amid-drone-concerns",
-   "summary": "Markwayne Mullin says Trump and his family are Iran&apos;s top target, revealing daily threat briefings as drone security gaps raise urgent concerns.",
-   "published": "2026-11-15T21:21:13+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-15T22:54:21.571648+00:00"
-  },
-  {
-   "id": "2fadd5964da098c9",
-   "title": "ICYMI: Secretary Duffy\u2019s Full Sunday Circuit Outlines Ground Stop Response and the Path Forward",
-   "url": "https://www.whitehouse.gov/releases/2026/11/icymi-secretary-duffys-full-sunday-circuit-outlines-ground-stop-response-and-the-path-forward/",
-   "summary": "This morning, Secretary of Transportation Sean Duffy appeared on all five Sunday shows to level with the American people about Friday\u2019s nationwide ground stop. Secretary Duffy laid out the Trump Administration\u2019s decisive actions to isolate the problem and restore the airspace and shared preliminary findings from the investigation. While Democrats shamefully lie and resist finishing [&#8230;]\nThe post ICYMI: Secretary Duffy\u2019s Full Sunday Circuit Outlines Ground Stop Response and the Path Forward appeared first on The White House.",
-   "published": "2026-11-15T21:07:34+00:00",
-   "source": "WhiteHouse.gov News",
-   "source_id": "whitehouse",
-   "bias_note": "official/primary-source",
-   "first_seen": "2026-11-15T22:54:21.649594+00:00"
-  },
-  {
-   "id": "9f8483996b1abdba",
-   "title": "Trump says Interior will appeal ruling delaying golf course renovations",
-   "url": "https://thehill.com/homenews/administration/6221569-east-potomac-park-legal-battle/",
-   "summary": "President Trump said on Sunday that the Interior Department will appeal a court ruling which barred the Trump administration from closing East Potomac Park this weekend. \u201cBiden appointed Judge Reyes has delayed, for yet another two weeks, the fix up and reconstruction, by the Department of the Interior, of one of the worst and most...",
-   "published": "2026-11-15T20:44:12+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T22:54:22.265764+00:00"
   }
  ]
 }
