@@ -1,7 +1,106 @@
 {
- "updated": "2026-11-29T03:04:28.905912+00:00",
- "count": 715,
+ "updated": "2026-11-29T13:28:25.256545+00:00",
+ "count": 714,
  "articles": [
+  {
+   "id": "f5dcc85523c0d090",
+   "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+   "summary": "Nvidia's CEO Jensen Huang faces tough questions from lawmakers this week. And will some Republicans back Democrats who want to blunt President Trump's tariffs?",
+   "published": "2026-11-29T13:06:18+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T13:28:23.928265+00:00"
+  },
+  {
+   "id": "30b9d9a31b50eb06",
+   "title": "Trump is using the IRS as a weapon in his relentless war on DEI",
+   "url": "https://thehill.com/opinion/education/6243177-trump-irs-dei-crackdown/",
+   "summary": "The new rules reflect a standard Trump administration tactic: use regulatory and financial agencies in unconventional ways to circumvent ordinary legal processes and punish institutions that resist its reactionary interpretation of discrimination.",
+   "published": "2026-11-29T13:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T13:28:24.414916+00:00"
+  },
+  {
+   "id": "1a9763a909ab2993",
+   "title": "Dem gov urges families to open Trump accounts: 'A very good idea'",
+   "url": "https://www.foxnews.com/politics/dem-gov-urges-families-open-trump-accounts-very-good-idea",
+   "summary": "Colorado Gov. Jared Polis says he set up Trump accounts for his kids, urging parents to claim a free $250 regardless of how they feel about Trump.",
+   "published": "2026-11-29T12:28:17+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-11-29T13:28:23.455872+00:00"
+  },
+  {
+   "id": "1f792f6b7ecb9e21",
+   "title": "Top Maga figures lead new rightwing group seeking recruits for \u2018cold civil war\u2019",
+   "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
+   "summary": "American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plotA new political nonprofit that aims to recruit \u201cfuture statesmen\u201d during what it calls America\u2019s \u201ccold civil war\u201d is led by a former Heritage Foundation chief of staff who resigned amid antisemitism allegations.The group, called American Ascent, is chaired and funded by Thomas Klingenstein, a rightwing megadonor who also bankrolls the Claremont Institute, which played a prominent role in contesting the 2020 election. Continue reading...",
+   "published": "2026-11-29T12:00:09+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-11-29T13:28:24.137107+00:00"
+  },
+  {
+   "id": "ccd2042ead64a2c5",
+   "title": "Buried church even bigger than White House unearthed in ancient Christian city",
+   "url": "https://www.foxnews.com/travel/buried-church-even-bigger-than-white-house-unearthed-ancient-christian-city",
+   "summary": "Earlier in November, archaeologists uncovered a hidden floor inside the Great Church of Jesus in Old Dongola, the largest church in medieval Nubia.",
+   "published": "2026-11-29T11:00:36+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-11-29T13:28:23.518007+00:00"
+  },
+  {
+   "id": "62fd998f06872c4a",
+   "title": "6 Trump Cabinet members facing intense scrutiny when Democrats take control",
+   "url": "https://thehill.com/homenews/administration/6243137-democrats-target-trump-cabinet-new-congress/",
+   "summary": "Democrats have signaled they plan to call Trump officials, including members of his Cabinet, up to testify on Capitol Hill next year as a part of the incoming congressional majority\u2019s investigations into the administration. \u201cSubpoenas,\u201d Sen. Ron Wyden (D-Ore.) wrote on election day, as the blue wave swept across the country. \u201cLAWYER UP,\u201d wrote Rep....",
+   "published": "2026-11-29T11:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T13:28:24.414925+00:00"
+  },
+  {
+   "id": "4b0934b3d7cfed14",
+   "title": "GOP, Trump on course to clash over chip export controls",
+   "url": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/",
+   "summary": "President Trump\u2019s extraordinary alliance with Nvidia CEO Jensen Huang is setting the stage for a lame-duck clash between Republicans in the Capitol and the White House over China policy, executive trade authority, and the global battle for AI dominance. Huang was reinstated as Nvidia\u2019s CEO last week after Trump intervened on his behalf. But the...",
+   "published": "2026-11-29T11:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T13:28:24.414929+00:00"
+  },
+  {
+   "id": "5bcc36e330dfc7d0",
+   "title": "The Vance v Rubio battle to lead Maga 2.0 is hotting up. One will be bad for the world: the other may be worse | Steve Bloomfield",
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/29/jd-vance-marco-rubio-battle-lead-maga-world-isolationism-imperialism",
+   "summary": "A battle between isolationism and imperialism is under way that could reshape global politics. Both dangerous, each represents a different kind of threatIf there is a single moment that demonstrates the difference between the US vice-president, JD Vance, and the secretary of state, Marco Rubio \u2013 the two men most likely to fight it out to be the next Republican nominee for president \u2013 it\u2019s the image of them sharing a sofa in the Oval Office during the ambush of Volodymyr Zelenskyy in February 2025.Vance, the America First devotee, can barely hide his glee as he berates the supposedly ungrateful",
+   "published": "2026-11-29T08:00:03+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-11-29T13:28:24.137142+00:00"
+  },
+  {
+   "id": "f7eccffe21cf45bd",
+   "title": "Trump says 'act of God' flooded DC golf course, continues to pressure federal judge to authorize his renovation",
+   "url": "https://thehill.com/homenews/administration/6246374-trump-pressures-judge-dc-golf/",
+   "summary": "President Trump ramped up his pressure campaign on Saturday against a federal judge who has blocked his attempts to close a federally-owned park in the nation's capital to construct a championship-level golf course on the land.  In a Truth Social post the morning that U.S. District Judge Ana C. Reyes\u2019s two-week pause was initially set...",
+   "published": "2026-11-29T02:43:56+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T13:28:24.414946+00:00"
+  },
   {
    "id": "75e6cedfa2f143ef",
    "title": "Sunday Shows preview: Huang's return rocks Capitol Hill; Congress has unfinished business before gaveling out",
@@ -7756,116 +7855,6 @@
    "source_id": "thehill",
    "bias_note": "center",
    "first_seen": "2026-11-15T17:14:12.339514+00:00"
-  },
-  {
-   "id": "5ddbb45e6fce5ffe",
-   "title": "In calling for an end to the Iran War, Vance walks a thin line with Trump",
-   "url": "https://www.npr.org/2026/11/15/nx-s1-6040447/in-calling-for-an-end-to-the-iran-war-vance-walks-a-thin-line-with-trump",
-   "summary": "A rift is opening up between President Trump and Vice President Vance when it comes to the Iran War. NPR's Ayesha Rascoe talks to Susan Glasser, staff writer at the New Yorker.",
-   "published": "2026-11-15T13:11:23+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:14:11.869822+00:00"
-  },
-  {
-   "id": "66ac70ca0fa6c681",
-   "title": "In calling for an end to the Iran War, Vance walks a fine line with Trump",
-   "url": "https://www.npr.org/2026/11/15/nx-s1-6040447/in-calling-for-an-end-to-the-iran-war-vance-walks-a-fine-line-with-trump",
-   "summary": "A rift is opening up between President Trump and Vice President Vance when it comes to the Iran War. NPR's Ayesha Rascoe talks to Susan Glasser, staff writer at the New Yorker.",
-   "published": "2026-11-15T13:11:23+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:36:16.078278+00:00"
-  },
-  {
-   "id": "435a59ff4a3a8633",
-   "title": "Politics chat: Duffy calls for more funding, Democrats plans for accountability",
-   "url": "https://www.npr.org/2026/11/15/nx-s1-6040041/politics-chat-duffy-calls-for-more-funding-democrats-plans-for-accountability",
-   "summary": "Transportation Secretary Sean Duffy demands more money for the country's air travel control systems. Democrats plan for accountability, but not enough of them showed up for an impeachment vote.",
-   "published": "2026-11-15T13:09:15+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:14:11.869828+00:00"
-  },
-  {
-   "id": "a0e17e8eed2cac70",
-   "title": "\u2018Shameless venality\u2019: how a flurry of lawsuits has thwarted Trump\u2019s self-enrichment schemes",
-   "url": "https://www.theguardian.com/us-news/2026/nov/15/trump-self-enrichment-lawsuits",
-   "summary": "Courts have issued stinging rebukes to president\u2019s \u2018blatant\u2019 financial ploys as pro-democracy groups defend \u2018government of laws, not of men\u2019 pillarDonald Trump\u2019s legal and political ploys to increase his wealth and boost Republican electoral prospects have fueled lawsuits by non-partisan groups, prompting federal judges to issue stinging rejections to some of the president\u2019s schemes.Several lawsuits were filed in 2026 against Trump\u2019s schemes to benefit his bottom line by reducing potential tax liabilities, boosting his Truth Social platform financially by offering big investors early access to",
-   "published": "2026-11-15T13:00:15+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-15T17:14:12.053659+00:00"
-  },
-  {
-   "id": "e816382067c246ff",
-   "title": "Trump's top officials retreat behind military gates as ex-FBI deputy points to what's fueling threats",
-   "url": "https://www.foxnews.com/politics/trumps-top-officials-retreat-behind-military-gates-ex-fbi-deputy-points-whats-fueling-threats",
-   "summary": "Scott Bessent joins Todd Blanche, Marco Rubio and Pete Hegseth at Washington D.C. military bases amid Iranian assassination threats.",
-   "published": "2026-11-15T13:00:14+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-15T17:14:11.266390+00:00"
-  },
-  {
-   "id": "13c7df27485986d9",
-   "title": "Trump administration planning to reimburse doctors treating vaccine \u2018injury\u2019",
-   "url": "https://www.theguardian.com/us-news/2026/nov/15/vaccine-policy-rfk-jr-trump-administration",
-   "summary": "Experts warn that sweeping changes elevate health secretary RFK Jr\u2019s anti-vaccine agenda and personal profitThe Trump administration is finalizing a rule to reimburse doctors who diagnose, treat and counsel patients with side effects from vaccines in what experts believe is an attempt to undermine trust in vaccines and to create an evidence base on their purported risks.Robert F Kennedy Jr, the secretary of the US Department of Health and Human Services (HHS), also announced the creation of a vaccine \u201cinjury\u201d research center at the National Institutes of Health and has sought to reshape the Va",
-   "published": "2026-11-15T12:00:15+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-15T17:14:12.053662+00:00"
-  },
-  {
-   "id": "2d96250c7d39dd0a",
-   "title": "Small town residents cry for help as immigrant influx fueled by trucking industry has unintended consequences",
-   "url": "https://www.foxnews.com/politics/small-town-residents-cry-help-immigrant-influx-fueled-trucking-industry-unintended-consequences",
-   "summary": "A Fox News Digital investigation reveals Hamilton Township&apos;s freight fraud crackdown yielded 561 traffic stops and 36 arrests in southwest Ohio.",
-   "published": "2026-11-15T10:00:51+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-15T17:14:11.266400+00:00"
-  },
-  {
-   "id": "6ca2c76ae8ae47a3",
-   "title": "A Cop Was Charged With Causing His Wife\u2019s Miscarriage. Alabama\u2019s Laws Came Down Harder on Pregnant Women Who Used Drugs.",
-   "url": "https://www.propublica.org/article/alabama-fetal-personhood-laws-punishment",
-   "summary": "The post A Cop Was Charged With Causing His Wife\u2019s Miscarriage. Alabama\u2019s Laws Came Down Harder on Pregnant Women Who Used Drugs. appeared first on ProPublica.",
-   "published": "2026-11-15T10:00:00+00:00",
-   "source": "ProPublica",
-   "source_id": "propublica",
-   "bias_note": "investigative",
-   "first_seen": "2026-11-15T17:14:12.836535+00:00"
-  },
-  {
-   "id": "08a11325ce59e8fc",
-   "title": "US judge blocks Trump\u2019s plan to renovate historic DC golf course",
-   "url": "https://www.theguardian.com/us-news/2026/nov/15/us-judge-blocks-trumps-plan-to-renovate-historic-dc-golf-course",
-   "summary": "Order by judge Ana Reyes is the latest instance of the federal judiciary pushing back against Trump\u2019s efforts to redesign the nation\u2019s capital A federal judge has ordered a temporary suspension of any work at a historic Washington public golf course, in the latest setback for US president Donald Trump\u2019s plan to turn it \u2060into a championship-level course.In a 30-page decision, US district judge Ana Reyes temporarily blocked the federal government from moving forward with a plan that would have closed East Potomac Park on Sunday. Trump said in an 18 \u2060October social media post that the closure wou",
-   "published": "2026-11-15T04:52:34+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-15T09:31:19.353048+00:00"
-  },
-  {
-   "id": "375d28637ad7a479",
-   "title": "Judge temporarily blocks Trump from moving ahead on Washington public golf course redevelopment",
-   "url": "https://www.npr.org/2026/11/14/nx-s1-6041152/judge-trump-golf-course-blocks",
-   "summary": "A federal judge on Saturday ordered a two-week delay to any work at a historic Washington public golf course not far from the White House.",
-   "published": "2026-11-15T04:28:45+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T09:31:19.250573+00:00"
   }
  ]
 }
