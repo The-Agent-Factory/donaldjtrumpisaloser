@@ -1,7 +1,128 @@
 {
- "updated": "2026-11-29T13:28:25.256545+00:00",
- "count": 714,
+ "updated": "2026-11-29T19:02:40.665479+00:00",
+ "count": 708,
  "articles": [
+  {
+   "id": "85d905da44f57490",
+   "title": "Live updates: Trump returns to DC amid lame-duck legislative push; Israeli coalition talks heat up",
+   "url": "https://thehill.com/homenews/administration/6246380-live-updates-trump-returns-to-dc-amid-lame-duck-legislative-push-israeli-coalition-talks-heat-up/",
+   "summary": "President Trump is set to return to the White House on Sunday after spending the Thanksgiving holiday at Mar-a-Lago. He comes back to Washington, D.C., as Congressional Republicans look to make one last legislative push during the lame-duck session before Democrats take control of both chambers in the new year. The agenda includes the Bipartisan...",
+   "published": "2026-11-29T18:49:09+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T19:02:39.666022+00:00"
+  },
+  {
+   "id": "bf556503a509171d",
+   "title": "Khanna says Democrats should 'try everything' to work with Trump on healthcare",
+   "url": "https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation/",
+   "summary": "Rep. Ro Khanna (D-Calif.) on Sunday said Democrats should \"try everything\" to work with President Trump to advance legislation on healthcare. NBC News's \"Meet the Press\" host Kristen Welker asked if the president's openness to work with Democrats on healthcare was \"realistic\" and if both sides will work together. \"Look, we should try everything because...",
+   "published": "2026-11-29T18:42:31+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T19:02:39.666029+00:00"
+  },
+  {
+   "id": "9edd5fb9e61cb71f",
+   "title": "Hassett says US can still 'win the race' despite chips getting into 'bad hands'",
+   "url": "https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race/",
+   "summary": "Kevin Hassett, the director of the National Economic Council (NEC), said Sunday that the U.S. can still win the AI race against China, downplaying concerns that some of Nvidia\u2019s most advanced chips may have reached China. In an interview with CNN\u2019s \u201cState of the Union,\u201d Hassett defended the Trump administration\u2019s handling of semiconductor export controls...",
+   "published": "2026-11-29T17:28:42+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T19:02:39.666053+00:00"
+  },
+  {
+   "id": "7379e2188a7a1ead",
+   "title": "Bream doubles down on saying 'AI' over 'SI' after Trump callout",
+   "url": "https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si/",
+   "summary": "\u201cFox News Sunday\u201d host Shannon Bream doubled down on using the term AI for the network\u2019s special on the emerging technology over President Trump\u2019s preferred term \u201cSuper Intelligence\u201d (SI), even after his public callout. At the start of the program, Bream stated, \u201ctensions over AI ramp up as Americans debate the rise of data centers....",
+   "published": "2026-11-29T17:17:23+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T19:02:39.666056+00:00"
+  },
+  {
+   "id": "c27d6964c8d81d5e",
+   "title": "GOP senators should stop digging and stand up to Trump\u2019s lawless attack on the GAO",
+   "url": "https://thehill.com/opinion/white-house/6245736-gop-trample-gao-law/",
+   "summary": "Senate Republicans are accused of violating law and precedent by attempting to fast-track the nomination of Eric Ueland for comptroller general without a standalone hearing or public input.",
+   "published": "2026-11-29T17:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T19:02:39.666074+00:00"
+  },
+  {
+   "id": "ed62ca39a105e384",
+   "title": "From Nixon\u2019s ping pong paddle to Obama\u2019s BlackBerry \u2013 a history of the US presidency in 20 objects",
+   "url": "https://www.theguardian.com/us-news/2026/nov/29/from-nixons-ping-pong-paddle-to-obamas-blackberry-a-history-of-the-us-presidency-in-20-objects",
+   "summary": "The eclectic items stored in the presidential libraries offer a unique insight into the former residents of the White House, found photographer Peter Adams. Here are some of the most intriguing \u2026Perhaps the least surprising revelation about the future Donald J Trump presidential library is that it will apparently contain next to no books. If the AI-generated video Trump posted in March, depicting the structure that will arise in Miami, Florida when he leaves office, is any guide, it will be a huge skyscraper, emblazoned with the Trump name in block capitals \u2013 a second Trump Tower. It will feat",
+   "published": "2026-11-29T16:30:13+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-11-29T19:02:39.390032+00:00"
+  },
+  {
+   "id": "7ff0fe9804563bdb",
+   "title": "Himes questions whether Trump's Nvidia holdings played a role in Huang's return",
+   "url": "https://thehill.com/homenews/house/6246593-himes-questions-trump-nvidia/",
+   "summary": "Rep. Jim Himes (D-Conn.) questioned whether President Trump\u2019s financial interests factored into his push to reinstate Nvidia CEO Jensen Huang, who resigned after an extramarital affair with a suspected Chinese spy sparked national security concerns. In a Sunday interview on CNN\u2019s \u201cState of the Union,\u201d the incoming House Intelligence Committee chair pointed to the president\u2019s...",
+   "published": "2026-11-29T16:19:28+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T19:02:39.666093+00:00"
+  },
+  {
+   "id": "2766acd135e343d4",
+   "title": "Democratic governor says he set up Trump accounts for his children",
+   "url": "https://thehill.com/homenews/state-watch/6246549-polis-signs-kids-trump-accounts/",
+   "summary": "Colorado Gov. Jared Polis (D) said he signed his children up for Trump accounts, which were launched earlier this year and are growing steadily in popularity among Americans. \u201cThis weekend we set up Trump accounts for our kids, and you should do the same,\u201d he wrote on Facebook. \u201cIt doesn\u2019t matter if you like President...",
+   "published": "2026-11-29T15:08:51+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T19:02:39.666102+00:00"
+  },
+  {
+   "id": "e2c7ce8c90e3ff10",
+   "title": "Exhaustion lingers after 2026 midterms \u2014 but the 2028 White House race is already underway",
+   "url": "https://www.foxnews.com/politics/exhaustion-lingers-after-2026-midterms-2028-white-house-race-already-underway",
+   "summary": "The 2028 White House race is underway in the early primary states, where GOP strategist Jim Merrill says contenders don&apos;t wait for January 2027 to run.",
+   "published": "2026-11-29T15:00:17+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-11-29T19:02:38.714248+00:00"
+  },
+  {
+   "id": "64080dd6141a3f11",
+   "title": "The Maga-lib meet-cute: the DC singles choosing to date across the political aisle",
+   "url": "https://www.theguardian.com/us-news/2026/nov/29/washington-dc-dating-politics-desert-5",
+   "summary": "In a city defined by politics, some young people are willing to put ideology aside in search of a mateDesert 5 Spot, Washington DC\u2019s newest country bar, is the perfect place for a bipartisan meet-cute. On a recent Saturday night, a mostly millennial crowd in boots and trucker hats danced to a live band playing Take It Easy on the ground floor, while gen Zers upstairs took pictures in the photo booth and turns on the mechanical bull. Any political talk was drowned out by loudspeakers and the clanking of beer-filled mason jars.Bartenders said it\u2019s just as common for a Democrat as it is for a con",
+   "published": "2026-11-29T14:00:13+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-11-29T19:02:39.390041+00:00"
+  },
+  {
+   "id": "b92e2fbf3d45b91d",
+   "title": "Utah Democrats\u2019 race to replace Mike Lee is on",
+   "url": "https://www.politico.com/news/2026/11/29/utah-democrats-challenge-mike-lee-2028-01183565",
+   "summary": "This year\u2019s blue wave gives Democrats in the ruby-red state hope they can oust a Trump ally. They already have ideas of who to recruit.",
+   "published": "2026-11-29T14:00:00+00:00",
+   "source": "Politico",
+   "source_id": "politico",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T19:02:39.505352+00:00"
+  },
   {
    "id": "f5dcc85523c0d090",
    "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
@@ -7668,193 +7789,6 @@
    "source_id": "thehill",
    "bias_note": "center",
    "first_seen": "2026-11-15T22:54:22.265764+00:00"
-  },
-  {
-   "id": "bc12733d8d9d5450",
-   "title": "Could Trump turn against the AI barons?",
-   "url": "https://thehill.com/opinion/technology/6220328-trump-ai-policy-shift/",
-   "summary": "Following recent election losses, Donald Trump signaled potential shifts in AI policy, including increased regulation of tech leaders and cooperation with Democrats on safety measures.",
-   "published": "2026-11-15T19:00:00+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T22:54:22.265799+00:00"
-  },
-  {
-   "id": "31f9953a2058ee85",
-   "title": "Senator-elect Scott Colom vows to ensure Trump follows through on his promises",
-   "url": "https://www.theguardian.com/us-news/2026/nov/15/scott-colom-mississippi-senate-trump",
-   "summary": "Mississippi Democrat points to commitments Trump made: lower prices, halt endless wars and release Epstein filesAfter recently becoming the first Mississippi Democrat elected to the US Senate in more than four decades, Scott Colom pledged to try to ensure Donald Trump \u201cfollows through on the commitments\u201d he made while successfully running for a second presidency in 2024.Colom, while being interviewed by CNN host Dana Bash on Sunday, alluded to various campaign promises made by Trump \u2013 including lowering consumer prices, halting the seemingly endless wars waged under other presidential administ",
-   "published": "2026-11-15T18:48:10+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-15T22:54:22.000404+00:00"
-  },
-  {
-   "id": "732f4ecc6e0d4ef9",
-   "title": "For Democrats, it is time to get serious",
-   "url": "https://thehill.com/opinion/congress-blog/6220053-hegseth-impeachment-vote-failed/",
-   "summary": "Democratic lawmakers failed to attend a pivotal House vote on the potential impeachment of Defense Secretary Pete Hegseth, allowing Republicans to bury the measure despite allegations of misconduct during unauthorized military operations.",
-   "published": "2026-11-15T18:00:00+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T22:54:22.265807+00:00"
-  },
-  {
-   "id": "6f2e5cbc55d62dfa",
-   "title": "Huckabee Sanders doesn't rule out future presidential bid",
-   "url": "https://thehill.com/homenews/campaign/6221423-sanders-leaves-presidential-run-open/",
-   "summary": "Arkansas Gov. Sarah Huckabee Sanders (R) on Sunday left open the possibility of a future presidential run, saying she is focused on leading her state but stopped short of ruling out a bid for the White House. In an interview with CNN\u2019s \u201cState of the Union\u201d on Sunday, Sanders was asked about her political future...",
-   "published": "2026-11-15T17:43:05+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T22:54:22.265821+00:00"
-  },
-  {
-   "id": "a2d31dc8176954ca",
-   "title": "Trump blasts judge's 2-week halt to his Washington golf project and says administration will appeal",
-   "url": "https://www.pbs.org/newshour/politics/trump-blasts-judges-2-week-halt-to-his-washington-golf-project-and-says-administration-will-appeal",
-   "summary": "\"It is in a terrible state of disrepair, as anybody can see by just looking at the pictures that are now circulating all over the Country, and in the Court,\" said Trump, who spent much of the weekend posting photos on his social media site of the golf course. \"They don't call it Trash Island for no reason!\"",
-   "published": "2026-11-15T17:39:22+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T22:54:22.421425+00:00"
-  },
-  {
-   "id": "31ae6bbb8e0e73bf",
-   "title": "Duffy says he \u2018can\u2019t cancel\u2019 contract with firm behind FAA outage",
-   "url": "https://thehill.com/policy/transportation/6221409-duffy-cannot-cancel-l3harris/",
-   "summary": "Transportation Secretary Sean Duffy says he \u201ccan\u2019t cancel\u201d control with L3Harris, the firm blamed for the Federal Aviation Administration\u2019s (FAA) outage on Friday that resulted in a nationwide ground stop.   \u201cThe reason is that L3Harris decades ago got the contract to run and own the network that operates communication for the FAA. They own the...",
-   "published": "2026-11-15T17:27:07+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:36:16.394072+00:00"
-  },
-  {
-   "id": "f36b16dc5e039106",
-   "title": "Trump breaks silence on nationwide ground stop and demands more money from Congress",
-   "url": "https://www.pbs.org/newshour/politics/trump-breaks-silence-on-nationwide-ground-stop-and-demands-more-money-from-congress",
-   "summary": "The president has been conspicuously quiet on the ground stop since it began Friday afternoon, instead issuing statements on social media about completely different topics as frustrated passengers were left stranded at airports and his government scrambled with airlines to restore normal travel.",
-   "published": "2026-11-15T16:32:43+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:14:12.591881+00:00"
-  },
-  {
-   "id": "a380ba6595dfee56",
-   "title": "Buttigieg takes swipe at Trump administration amid FAA flight chaos",
-   "url": "https://www.foxnews.com/politics/buttigieg-takes-swipe-trump-administration-amid-faa-flight-chaos",
-   "summary": "Former Transportation Secretary Pete Buttigieg joked he&apos;d help travelers rebook flights at a hotel bar after the FAA&apos;s nationwide ground stop Friday.",
-   "published": "2026-11-15T16:28:15+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-15T17:14:11.266373+00:00"
-  },
-  {
-   "id": "6b372b0320f8e0b1",
-   "title": "Judge temporarily blocks Trump from moving ahead on D.C. public golf course redevelopment",
-   "url": "https://www.pbs.org/newshour/politics/judge-temporarily-blocks-trump-from-moving-ahead-on-d-c-public-golf-course-redevelopment",
-   "summary": "U.S. District Judge Ana Reyes issued the temporary restraining order before the East Potomac Golf Links was due to close Sunday for 15 months.",
-   "published": "2026-11-15T16:20:54+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:14:12.591887+00:00"
-  },
-  {
-   "id": "77828ca2a56f6add",
-   "title": "Transportation secretary Sean Duffy blames prior presidents and Congress for flight stoppage",
-   "url": "https://www.theguardian.com/us-news/2026/nov/15/transportation-secretary-sean-duffy-faa-flight-stoppag",
-   "summary": "Democratic senator Chris Van Hollen says Trump administration hasn\u2019t properly invested existing fundsDonald Trump\u2019s administration on Sunday blamed the travel chaos stemming from Friday\u2019s four-hour nationwide flight stoppage on prior presidents as well as a lack of congressional funding \u2013 though a Democratic senator argued that the Trump administration hasn\u2019t properly invested all of the funds it has already been given to implement needed air travel infrastructure upgrades.\u201cI take responsibility for what was given to me by prior administrations,\u201d the US transportation secretary, Sean Duffy, to",
-   "published": "2026-11-15T16:18:49+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-15T17:14:12.053633+00:00"
-  },
-  {
-   "id": "ec6b2e790328d696",
-   "title": "Two planes collide on taxiway at Miami airport one day after national grounding",
-   "url": "https://www.theguardian.com/us-news/2026/nov/15/miami-airport-planes-collide",
-   "summary": "Two people injured after wingtip of Copa Airlines Boeing 737 struck nose of United Parcel Service Boeing 767Two planes collided with one another on a taxiway at Miami\u2019s international airport on Saturday night \u2013 a day after the Federal Aviation Administration (FAA) issued an hours-long nationwide ground stop due to communication issues affecting multiple air traffic control centers.In a statement, the Trump administration-led FAA said the wingtip of a Copa Airlines Boeing 737 struck the nose of a United Parcel Service Boeing 767 \u201cwhile the airplanes were taxiing at Miami International Airport\u201d.",
-   "published": "2026-11-15T15:40:04+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-15T17:14:12.053640+00:00"
-  },
-  {
-   "id": "60a141b1ff5ef455",
-   "title": "Trump calls on Congress to fund new air traffic control system",
-   "url": "https://thehill.com/policy/transportation/6221316-trump-requests-air-traffic-funding/",
-   "summary": "President Trump on Sunday asked Congress to fund a new air traffic control system following Friday\u2019s rare nationwide ground stop for all U.S. flights.  \u201cIf Congress approves the desperately needed money for Air Traffic Control, we can get it built quickly and efficiently. It will be the BEST SYSTEM anywhere in the World,\u201d the president...",
-   "published": "2026-11-15T15:25:50+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:14:12.339487+00:00"
-  },
-  {
-   "id": "0b57dc62c4604c01",
-   "title": "Trump's handpicked party chair faces a rebellion as midterm losses challenge president's grip on GOP",
-   "url": "https://abcnews.com/Politics/wireStory/trumps-handpicked-party-chair-faces-rebellion-midterm-losses-138155824",
-   "summary": "A rebellion is forming against President Donald Trump&rsquo;s handpicked chairman at the Republican National Committee",
-   "published": "2026-11-15T15:03:42+00:00",
-   "source": "ABC News Politics",
-   "source_id": "abc-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:14:13.090338+00:00"
-  },
-  {
-   "id": "bba0b3cc9c0cd343",
-   "title": "Poll: Midterm losses deepen divide between MAGA and non-MAGA Trump voters",
-   "url": "https://www.politico.com/news/2026/11/15/tpp-trump-coalition-maga-breaks-01164574",
-   "summary": "For a party that has spent the last decade united around a singular figure, new results from The POLITICO Poll reveal tension over where it should go next.",
-   "published": "2026-11-15T15:00:00+00:00",
-   "source": "Politico",
-   "source_id": "politico",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:14:12.221751+00:00"
-  },
-  {
-   "id": "344e1c96f2b5a905",
-   "title": "Trump moves to build his space legacy with NASA\u2019s help",
-   "url": "https://thehill.com/opinion/technology/6219046-trump-space-freedom-proclamation/",
-   "summary": "President Trump is about to do JFK one better.",
-   "published": "2026-11-15T15:00:00+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:14:12.339500+00:00"
-  },
-  {
-   "id": "4c7eee5e385e29ad",
-   "title": "Live updates: Trump cabinet talks Nvidia, FAA scandals; Democrats discuss Senate majority elections",
-   "url": "https://thehill.com/homenews/administration/6221144-live-trump-cabinet-faa-nvidia-alaska/",
-   "summary": "Treasury Secretary Sean Duffy on Sunday pinned Friday's nationwide ground stop on Congress's lack of funding. He appeared on CNN\u2019s \u201cState of the Union,\u201d Fox News\u2019s \u201cFox News Sunday,\u201d NBC News's \"Meet the Press,\" and CBS News's \"Face the Nation\" to discuss the cause of the ground stop, which is still not known, and the...",
-   "published": "2026-11-15T14:18:23+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:14:12.339502+00:00"
-  },
-  {
-   "id": "8b9119e272548991",
-   "title": "Security breaches, tarmac collision exacerbate FAA ground stop aftermath",
-   "url": "https://thehill.com/policy/transportation/6221273-faa-grounding-flights-delays-incidents/",
-   "summary": "Security breaches in Denver and Dallas and a tarmac collision in Miami are exacerbating the aftermath of the Federal Aviation Administration\u2019s (FAA) grounding of all flights Friday.\u00a0 The collision at Miami International Airport (MIA) occurred at 9:15 p.m. EST on Saturday when arriving and departing aircrafts made contact with each other at the intersection of...",
-   "published": "2026-11-15T14:10:50+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T17:14:12.339514+00:00"
   }
  ]
 }
