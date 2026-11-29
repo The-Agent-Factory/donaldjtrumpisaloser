@@ -1,7 +1,29 @@
 {
- "updated": "2026-11-28T21:45:51.265501+00:00",
- "count": 719,
+ "updated": "2026-11-29T03:04:28.905912+00:00",
+ "count": 715,
  "articles": [
+  {
+   "id": "75e6cedfa2f143ef",
+   "title": "Sunday Shows preview: Huang's return rocks Capitol Hill; Congress has unfinished business before gaveling out",
+   "url": "https://thehill.com/homenews/sunday-talk-shows/6246287-nvidia-ceo-jensen-huang-reinstated/",
+   "summary": "Nvidia CEO Jensen Huang returned this week to his top role at the AI company following an affair scandal that involved an alleged Chinese spy, drawing bipartisan scrutiny over national security concerns associated with this incident and questions about President Trump\u2019s possible role in his reinstatement.\u00a0 The AI company\u2019s board unanimously voted to bring Huang...",
+   "published": "2026-11-28T22:35:04+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T03:04:28.000137+00:00"
+  },
+  {
+   "id": "3b44ad71ce1e06ff",
+   "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+   "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+   "summary": "This week alone, Trump appeared to reject the kind of postelection pivot that presidents before him have made. Instead, he recommitted himself to tariffs, tech billionaires, and autocrats, and he did nothing to correct course and respond to the affordability pressures that caused voters to spurn Republicans.",
+   "published": "2026-11-28T22:29:03+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-11-29T03:04:28.193724+00:00"
+  },
   {
    "id": "1706dcf68e5d5ad8",
    "title": "Trump says SEC's Atkins will make the use of the term 'SI' mandatory",
@@ -7844,72 +7866,6 @@
    "source_id": "npr-politics",
    "bias_note": "center",
    "first_seen": "2026-11-15T09:31:19.250573+00:00"
-  },
-  {
-   "id": "1d5c73f83f19b4b2",
-   "title": "Federal judge blocks Trump's renovations of DC golf course hours before its closure",
-   "url": "https://www.foxnews.com/outkick-sports/federal-judge-blocks-trumps-renovations-dc-golf-course-hours-before-closure",
-   "summary": "A federal judge cited Donald Trump&apos;s Truth Social posts as key evidence when issuing a temporary restraining order on the East Potomac renovation.",
-   "published": "2026-11-15T03:00:05+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-15T09:31:18.856206+00:00"
-  },
-  {
-   "id": "adaff3c47ff7d1b6",
-   "title": "Federal judge temporarily blocks Trump administration from closing East Potomac Park",
-   "url": "https://thehill.com/regulation/court-battles/6221069-judge-blocks-east-potomac-park-closure/",
-   "summary": "A federal judge barred the Trump administration Saturday from closing East Potomac Park this weekend, ruling the closure could not go forward for at least another two weeks. It's a setback for President Trump, who said the park would close on Sunday so construction of an 18-hole, championship-length golf course designed by architect Tom Fazio...",
-   "published": "2026-11-15T02:02:59+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T09:31:19.597753+00:00"
-  },
-  {
-   "id": "6078d9073bde58e1",
-   "title": "Carney says he's 'making progress' with Trump on possible US-Canada trade deal",
-   "url": "https://thehill.com/policy/international/6221010-carney-trump-canada-us-trade-progress/",
-   "summary": "Canadian Prime Minister Mark Carney said Saturday trade negotiations between his government and the U.S. were progressing amid a monthslong tariff battle between the two countries.\u00a0 The leader told reporters in Manila he had a conversation with President Trump, U.S. Trade Representative Jamieson Greer, White House chief of staff Stephen Miller and other officials \"just...",
-   "published": "2026-11-15T00:26:46+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T01:57:38.490033+00:00"
-  },
-  {
-   "id": "c134eef1dd473870",
-   "title": "Sunday shows preview: Democrats gear Trump administration probes amid leadership disputes",
-   "url": "https://thehill.com/homenews/sunday-talk-shows/6220953-sunday-shows-trump-cabinet-democrats-congress/",
-   "summary": "Democrats are charting their political future and issuing warnings to exercise their oversight powers against the Trump administration after gaining control of Congress with sweeping midterm election wins. This week, more races were called in Democrats\u2019 favor in Mississippi and Colorado. The Alaska Senate race remains uncalled as of Saturday afternoon, but new ballot counts...",
-   "published": "2026-11-14T23:55:20+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-15T01:57:38.490041+00:00"
-  },
-  {
-   "id": "5b6aa32ea929462a",
-   "title": "Kai Trump opens up about relationship with Tiger Woods, her mother's boyfriend: 'I love him so much'",
-   "url": "https://www.foxnews.com/outkick-sports/kai-trump-opens-relationship-tiger-woods-mothers-boyfriend-love-him-so-much",
-   "summary": "Kai Trump revealed how Tiger Woods helps with her golf game, calling her mother Vanessa Trump&apos;s boyfriend &quot;the best&quot; in a Golfweek interview.",
-   "published": "2026-11-14T22:50:07+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-15T01:57:37.299795+00:00"
-  },
-  {
-   "id": "8f803c170f43c3d5",
-   "title": "Trump takes parting shot at DC golf course conditions one day before major overhaul begins",
-   "url": "https://www.foxnews.com/outkick-sports/trump-takes-parting-shot-dc-golf-course-conditions-one-day-before-major-overhaul-begins",
-   "summary": "Trump shared photos of what he calls &quot;Trash Island&quot; on Truth Social, blasting U.S. District Judge Ana Reyes for slowing the East Potomac overhaul.",
-   "published": "2026-11-14T21:55:15+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-15T01:57:37.299817+00:00"
   }
  ]
 }
