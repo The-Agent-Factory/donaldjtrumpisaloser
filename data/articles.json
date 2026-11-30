@@ -1,7 +1,194 @@
 {
- "updated": "2026-11-30T03:29:03.217497+00:00",
- "count": 704,
+ "updated": "2026-11-30T15:36:39.617534+00:00",
+ "count": 708,
  "articles": [
+  {
+   "id": "2beb843ef705bc92",
+   "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+   "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+   "summary": "North Korean leader could head to China by train on Monday amid speculation over Kim-Trump meetingThe North Korean leader, Kim Jong-un, will travel to China at Xi Jinping\u2019s invitation, state media in both countries reported, possibly leaving as soon as Monday, amid renewed speculation about a Trump-Kim meeting.Pyongyang\u2019s official Korean Central News Agency said Kim\u2019s trip to China would come \u201csoon\u201d, while China\u2019s state news agency, Xinhua, confirmed a state visit would take place, without giving a date or location within China. Continue reading...",
+   "published": "2026-11-30T15:10:33+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-11-30T15:36:37.323779+00:00"
+  },
+  {
+   "id": "78abb8bea19001f7",
+   "title": "Congress returns ahead of Nvidia hearings and Democrats\u2019 vote for Senate leader \u2013 US politics live",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+   "summary": "Lawmakers set for a busy week in Washington with Jensen Huang set for grillings in House and SenateSign up for the Breaking News US emailAhead of Melania Trump\u2019s event welcoming children adopted from foster care and military children later today, the press pool today got a preview of the first lady\u2019s Christmas decorations. This includes the customary gingerbread house, modelled as the White House. This time, however, it is also a tribute to the bee hive the first lady unveiled earlier this year. Continue reading...",
+   "published": "2026-11-30T15:08:01+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-11-30T15:36:37.323787+00:00"
+  },
+  {
+   "id": "7809615222014392",
+   "title": "Trump says he's 'working hard' on legislation to bolster US TV, film production",
+   "url": "https://thehill.com/homenews/6248387-trump-film-industry-revitalization-act/",
+   "summary": "President Trump said late Sunday that he's \u201cworking hard\u201d on legislation that would aim to increase the film industry\u2019s presence in the U.S. \u201cWorking hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the United States, where it belongs,\u201d he wrote on Truth Social. \u201cMoving along quickly!\u201d The president set his...",
+   "published": "2026-11-30T14:54:04+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-30T15:36:38.712405+00:00"
+  },
+  {
+   "id": "f1849624f3eb7715",
+   "title": "Watch live: Melania Trump hosts foster children, military families at White House",
+   "url": "https://thehill.com/homenews/administration/6248176-watch-live-melania-trump-foster-children-white-house-holiday-event/",
+   "summary": "First lady Melania Trump will welcome children from foster care and military families to the White House on Monday as the holiday season gets underway. The group will participate in a variety of holiday activities, including decorating oranges, personalizing honey jars, designing wooden challenge coins and creating floral bouquets. Santa Claus is also expected to...",
+   "published": "2026-11-30T14:50:47+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-30T15:36:38.712411+00:00"
+  },
+  {
+   "id": "eddf9c7856a18d18",
+   "title": "House Republican: Trump's Huang intervention a 'national security risk'",
+   "url": "https://thehill.com/homenews/house/6248055-michael-mccaul-donald-trump-jensen-huang-nvidia-comeback-national-security/",
+   "summary": "Rep. Michael McCaul (R-Texas) on Sunday said President Trump's intervention to reinstate Jensen Huang as Nvidia's CEO posed a \"national security risk,\" after the tech leader briefly stepped down following an extramarital affair with an alleged Chinese spy. \"I would not have done that,\" McCaul told ABC News's \"This Week\" host Martha Raddatz about Nvidia's...",
+   "published": "2026-11-30T14:46:35+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-30T15:36:38.712413+00:00"
+  },
+  {
+   "id": "ed17aa83d1cbdb7e",
+   "title": "Trump says Israel should form government before new strikes on Iran: Axios",
+   "url": "https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/",
+   "summary": "President Trump said he doesn\u2019t think Israel should launch new strikes against Iran until it has a stable government with a clear mandate, in an interview with Axios on Sunday evening.\u00a0 Opponents of Israeli Prime Minister Benjamin Netanyahu have warned him against launching strikes against Iran, saying the long-time Israeli leader does not have a...",
+   "published": "2026-11-30T14:44:55+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-30T15:36:38.712416+00:00"
+  },
+  {
+   "id": "59a9a72eb73034be",
+   "title": "Trump compares Nvidia's Jensen Huang to baseball great: 'We wanna protect our geniuses'",
+   "url": "https://www.foxnews.com/politics/trump-compares-nvidia-jensen-huang-baseball-great-protect-geniuses",
+   "summary": "President Donald Trump on Sunday drew a parallel between Nvidia co-founder and leader Jensen Huang and legendary baseball player Babe Ruth.",
+   "published": "2026-11-30T14:33:13+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-11-30T15:36:36.995170+00:00"
+  },
+  {
+   "id": "ccbb68c1d26555f5",
+   "title": "Vance joins Trump for rare round of golf together in Florida",
+   "url": "https://thehill.com/homenews/administration/6248180-vance-iran-war-comments/",
+   "summary": "Vice President Vance and President Trump shared a rare round of golf with each other over the weekend in Florida. The vice president and president spent Sunday morning playing a round of golf at Trump International Golf Club in West Palm Beach, Fla., The Associated Press reported. The president told reporters later Sunday that he...",
+   "published": "2026-11-30T14:18:49+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-30T15:36:38.712433+00:00"
+  },
+  {
+   "id": "3d41a291ba79443c",
+   "title": "First Lady Melania Trump Unveils \u201cAmerica in Bloom,\u201d a White House Christmas of American Independence",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
+   "summary": "First Lady Melania Trump unveils America in Bloom, a reimaging of the White House Christmas tradition inspired by our nation\u2019s natural beauty, ingenuity, and enduring spirit. \u201cThis highly detailed Christmas immersive experience brightens the White House during a time of reflection, hope, and love for Americans,\u201d shared First Lady Melania Trump. &#160; Through a garden-inspired [&#8230;]\nThe post First Lady Melania Trump Unveils \u201cAmerica in Bloom,\u201d a White House Christmas of American Independence appeared first on The White House.",
+   "published": "2026-11-30T14:00:00+00:00",
+   "source": "WhiteHouse.gov News",
+   "source_id": "whitehouse",
+   "bias_note": "official/primary-source",
+   "first_seen": "2026-11-30T15:36:37.126017+00:00"
+  },
+  {
+   "id": "61ca1622d6305317",
+   "title": "Melania Trump unveils White House holiday theme: See the photos",
+   "url": "https://thehill.com/blogs/in-the-know/6248129-white-house-america-bloom-decor/",
+   "summary": "The holidays are in full bloom at the White House, with this year's theme drawing inspiration from the garden, along with a few high-tech touches. \"America in Bloom,\" the theme of this year's holiday decor, is a \"highly detailed Christmas immersive experience\" that \"brightens the White House during a time of reflection, hope, and love...",
+   "published": "2026-11-30T14:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-30T15:36:38.712435+00:00"
+  },
+  {
+   "id": "7046ad7e8bc8679b",
+   "title": "Trump and the Democrats loathe each other but still need to cooperate",
+   "url": "https://thehill.com/opinion/congress-blog/politics/6243675-trump-democrats-legislative-dance/",
+   "summary": "The country could genuinely benefit from some semblance of a productive relationship.",
+   "published": "2026-11-30T13:30:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-11-30T15:36:38.712463+00:00"
+  },
+  {
+   "id": "39fd48201b0506c1",
+   "title": "After the blue tsunami, will progressives oust Chuck Schumer as Senate leader?",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/chuck-schumer-democrats-chris-van-hollen",
+   "summary": "Critics say he\u2019d be \u2018an albatross\u2019 \u2013 but the man who\u2019s led the party for nearly a decade remains the favorite against Chris Van HollenHe is more unpopular than Donald Trump. Critics portray him as the personification of a stale, out-of-touch establishment. Yet Chuck Schumer is widely expected to be chosen by Democrats on Tuesday for the tasks of uniting the party and keeping the US president in check.Democrats are riding high after huge gains in the midterm elections but face a test of party discipline when they hold their first contested Senate leadership race since 1994. Schumer, who has led",
+   "published": "2026-11-30T12:00:56+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-11-30T15:36:37.323791+00:00"
+  },
+  {
+   "id": "9869ce8a0de89eb6",
+   "title": "Melania Trump decks out White House for Christmas, revealing the inspiration behind this year's display",
+   "url": "https://www.foxnews.com/politics/melania-trump-decks-white-house-christmas-revealing-inspiration-years-display",
+   "summary": "Melania Trump&apos;s &quot;America in Bloom&quot; White House Christmas display features 56 trees, 8,800 icicles and an 18 \u00bd foot tree honoring Gold Star Families.",
+   "published": "2026-11-30T11:44:45+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-11-30T15:36:36.995207+00:00"
+  },
+  {
+   "id": "232b5b6b624938c7",
+   "title": "CIA accused of decades-long cover-up over JFK assassination in new House report",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report",
+   "summary": "Report on the heels of Trump administration document dump casts doubt on agency\u2019s Lee Harvey Oswald claimsThe Central Intelligence Agency (CIA) is accused of a decades-long cover-up over the assassination of John F Kennedy in a new congressional report obtained by the Guardian.The agency had gathered substantial intelligence on Lee Harvey Oswald over the four years before Kennedy\u2019s assassination in Dallas, Texas, in 1963, but senior officials subsequently misled the public by claiming Oswald had not been on its radar, the report says. Continue reading...",
+   "published": "2026-11-30T11:01:00+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-11-30T15:36:37.323794+00:00"
+  },
+  {
+   "id": "0c19818496f7d6f5",
+   "title": "Nvidia\u2019s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels",
+   "summary": "Nvidia CEO to answer questions from three House panels about chip smuggling to China, among other related topicsJensen Huang, the recently reinstated CEO of Nvidia, is set to face questions from lawmakers this week about his ties to a woman who is suspected of being a Chinese intelligence asset, amid concerns over national security. He will also likely face questions about the Trump administration\u2019s extensive efforts to reinstall him atop the company.Huang is scheduled to sit before three House panels \u2013 the House committee on foreign affairs, the select committee on the Chinese Communist party",
+   "published": "2026-11-30T11:00:58+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-11-30T15:36:37.323798+00:00"
+  },
+  {
+   "id": "9c0be3f5414dcef9",
+   "title": "EXCLUSIVE: Trump\u2019s DC crime crackdown tops 20,000 arrests as more Americans say capital is safe",
+   "url": "https://www.foxnews.com/politics/trumps-dc-crime-crackdown-tops-20000-arrests-more-americans-say-capital-safe",
+   "summary": "President Donald Trump&apos;s D.C. crime crackdown has topped 20,000 arrests, with 46 homicide suspects and 2,400 illegal firearms seized, per the White House.",
+   "published": "2026-11-30T11:00:47+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-11-30T15:36:36.995212+00:00"
+  },
+  {
+   "id": "9039f5b8a6df7e77",
+   "title": "How to Vet a Nonprofit Before You Donate",
+   "url": "https://www.propublica.org/article/how-to-research-nonprofit-charity-990",
+   "summary": "The post How to Vet a Nonprofit Before You Donate appeared first on ProPublica.",
+   "published": "2026-11-30T10:00:00+00:00",
+   "source": "ProPublica",
+   "source_id": "propublica",
+   "bias_note": "investigative",
+   "first_seen": "2026-11-30T15:36:39.058114+00:00"
+  },
   {
    "id": "5b3ad46fa1549b17",
    "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
@@ -7602,149 +7789,6 @@
    "source_id": "guardian-uspolitics",
    "bias_note": "left-leaning",
    "first_seen": "2026-11-16T18:37:58.329152+00:00"
-  },
-  {
-   "id": "d3579b517e67e0d5",
-   "title": "Trump's immigration olive branch threatens to open Pandora's box as experts warn of far-reaching fallout",
-   "url": "https://www.foxnews.com/politics/trumps-immigration-olive-branch-threatens-open-pandoras-box-experts-warn-far-reaching-fallout",
-   "summary": "Donald Trump&apos;s amnesty signal sparks fierce debate among immigration experts over rule of law, assimilation and the fiscal cost of legalization.",
-   "published": "2026-11-16T15:28:31+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-16T18:37:57.676116+00:00"
-  },
-  {
-   "id": "d0dbedcd31766ff2",
-   "title": "Trump tangles with reporter on beautifying White House: \u2018You\u2019re so pathetic\u2019",
-   "url": "https://www.foxnews.com/politics/trump-tangles-reporter-beautifying-white-house-youre-so-pathetic",
-   "summary": "President Donald Trump fired back at reporters over White House renovations and denied responsibility for the FAA&apos;s first full nationwide ground stop since 9/11.",
-   "published": "2026-11-16T14:46:13+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-16T18:37:57.676122+00:00"
-  },
-  {
-   "id": "6f1f9f63c7821305",
-   "title": "Trump's Asia reset: Deals in Manila and Shenzhen, then a rare nuclear summit with Xi and Putin",
-   "url": "https://www.pbs.org/newshour/politics/trumps-asia-reset-deals-in-manila-and-shenzhen-then-a-rare-nuclear-summit-with-xi-and-putin",
-   "summary": "President Donald Trump is preparing to depart for Asia on Monday, turning his focus to economic deals and historic three-way nuclear talks with Russia and China as his administration adjusts to a new political reality in Washington.",
-   "published": "2026-11-16T14:38:11+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-16T18:37:58.858611+00:00"
-  },
-  {
-   "id": "954ee0e9a685ea16",
-   "title": "\u2018Orwellian\u2019: HIV scientist\u2019s ordeal lays bare Trump officials\u2019 interference in grant-making",
-   "url": "https://www.theguardian.com/us-news/2026/nov/16/hiv-scientist-nih-grant-making-process",
-   "summary": "Researchers forced to scrap original studies as NIH rethinks grants not in \u2018alignment\u2019 with administration\u2019s prioritiesDr Jade Pagkas-Bather received her first grant from the National Institutes of Health (NIH) in June 2025 \u2013 a milestone in any researcher\u2019s career.She planned to study basic income as a medical intervention: her randomized control trial would test whether monthly grants of $500-cash helped poor, HIV-positive young people in Chicago stick with treatment. Her hypothesis was as straightforward as it was cutting. Continue reading...",
-   "published": "2026-11-16T13:00:01+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-17T13:32:28.166397+00:00"
-  },
-  {
-   "id": "dd0fd43506cb1b69",
-   "title": "FAA ground stop still affecting thousands of flights. And, Trump meets Xi, Putin in Asia",
-   "url": "https://www.npr.org/2026/11/16/g-s1-153841/up-first-newsletter-faa-ground-stop-democratic-leaders-congress-trump-asia-trip",
-   "summary": "U.S. Transportation Secretary Sean Duffy said that things could be back to normal at the end of Monday after an FAA ground stop disrupted flights. And, Trump heads to Asia for a high-profile trilateral summit.",
-   "published": "2026-11-16T12:08:14+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-16T18:37:58.192314+00:00"
-  },
-  {
-   "id": "370bc9884f9a8ddd",
-   "title": "Regulating AI will being a top priority for congressional Democrats in the new year",
-   "url": "https://www.npr.org/2026/11/16/nx-s1-6037801/regulating-ai-will-being-a-top-priority-for-congressional-democrats-in-the-new-year",
-   "summary": "A big priority for the incoming Congress will be regulating artificial intelligence. Democrats will face stiff opposition from the Trump administration and its hands-off policy towards AI.",
-   "published": "2026-11-16T11:38:50+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-16T18:37:58.192325+00:00"
-  },
-  {
-   "id": "2a9a2d442365eec6",
-   "title": "Corporations Are Using Trump\u2019s Tariff Refunds on Bonuses Rather Than Reimbursing Consumers",
-   "url": "https://www.propublica.org/article/trump-tariff-refunds-corporate-bonuses",
-   "summary": "The post Corporations Are Using Trump\u2019s Tariff Refunds on Bonuses Rather Than Reimbursing Consumers appeared first on ProPublica.",
-   "published": "2026-11-16T11:00:00+00:00",
-   "source": "ProPublica",
-   "source_id": "propublica",
-   "bias_note": "investigative",
-   "first_seen": "2026-11-16T18:37:59.024595+00:00"
-  },
-  {
-   "id": "d15260066362defe",
-   "title": "Democrats plot massive spending spree after midterm rout \u2014 and Trump could help them pull it off",
-   "url": "https://www.foxnews.com/politics/democrats-plot-massive-spending-spree-after-midterm-rout-trump-could-help-them-pull-off",
-   "summary": "After their resounding Election Night victory, Democrats plot massive Medicaid restoration, ACA tax credits expansion and housing assistance funding.",
-   "published": "2026-11-16T10:00:56+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-16T18:37:57.676166+00:00"
-  },
-  {
-   "id": "d01ce23ff84361d9",
-   "title": "Trump heads to Asia to meet with Xi and Putin amid Nvidia fallout",
-   "url": "https://www.npr.org/2026/11/16/nx-s1-6041738/trump-xi-and-putin-china-nvidia",
-   "summary": "The trip to China marks Trump's second time this year, and comes as the president and his party faced widespread backlash from voters in the recent midterm elections.",
-   "published": "2026-11-16T10:00:00+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-16T18:37:58.192327+00:00"
-  },
-  {
-   "id": "432270ec1aa94c8e",
-   "title": "Chicago Is $55 Billion in Debt, With No End in Sight. It\u2019s a Threat to City Services.",
-   "url": "https://www.propublica.org/article/chicago-debt-burden-public-health-safety",
-   "summary": "The post Chicago Is $55 Billion in Debt, With No End in Sight. It\u2019s a Threat to City Services. appeared first on ProPublica.",
-   "published": "2026-11-16T10:00:00+00:00",
-   "source": "ProPublica",
-   "source_id": "propublica",
-   "bias_note": "investigative",
-   "first_seen": "2026-11-16T18:37:59.024601+00:00"
-  },
-  {
-   "id": "6b70fc588096a5db",
-   "title": "Three of the Financial Sins That Left Chicago $55 Billion in Debt \u2014 and Counting",
-   "url": "https://www.propublica.org/article/chicago-debt-crisis-pensions-parking-meters-police-misconduct",
-   "summary": "The post Three of the Financial Sins That Left Chicago $55 Billion in Debt \u2014 and Counting appeared first on ProPublica.",
-   "published": "2026-11-16T09:55:00+00:00",
-   "source": "ProPublica",
-   "source_id": "propublica",
-   "bias_note": "investigative",
-   "first_seen": "2026-11-16T18:37:59.024603+00:00"
-  },
-  {
-   "id": "8c928c2cd9630a45",
-   "title": "Federal prosecutor warns Sen Warren of 'legal consequences' if records aren't preserved in Trump-linked probes",
-   "url": "https://www.foxnews.com/politics/federal-prosecutor-warns-sen-warren-legal-consequences-records-arent-preserved-trump-linked-probes",
-   "summary": "U.S. Attorney Aaron Reitz warned Elizabeth Warren of legal consequences over her plans to investigate people close to President Donald Trump.",
-   "published": "2026-11-16T07:52:27+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-16T18:37:57.676168+00:00"
-  },
-  {
-   "id": "3819d7e172a9d9c4",
-   "title": "Blanche says 'incoming freshmen' Democrats calling to probe Trump are 'acting like prosecutors'",
-   "url": "https://thehill.com/homenews/administration/6221872-todd-blanche-freshmen-democrats-acting-like-prosecutors/",
-   "summary": "Attorney General Todd Blanche on Sunday blasted \"incoming freshmen\" Democrats elected following the 2026 midterm elections for \"acting like prosecutors\" in joining lawmakers' calls to open investigations into President Trump and his administration. Fox News host Mark Levin asked Blanche on his show \"Life, Liberty &#38; Levin\" if Congress can act \"like a judiciary and...",
-   "published": "2026-11-16T03:53:37+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-16T06:40:34.543477+00:00"
   }
  ]
 }
