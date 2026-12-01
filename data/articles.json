@@ -1,7 +1,95 @@
 {
- "updated": "2026-11-30T23:56:58.829712+00:00",
- "count": 687,
+ "updated": "2026-12-01T06:57:06.602875+00:00",
+ "count": 690,
  "articles": [
+  {
+   "id": "67f6eb23d4227e39",
+   "title": "FAA leader to face Congress as contractor says incompatible routers caused nationwide ground stop",
+   "url": "https://abcnews.com/Politics/wireStory/faa-leader-face-congress-contractor-incompatible-routers-caused-138555152",
+   "summary": "More than two weeks after planes were grounded across the United States for more than four hours by a cascade of technical problems, the administrator of the Federal Aviation Administration is set to face questions from lawmakers on Capitol Hill",
+   "published": "2026-12-01T06:42:27+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-01T06:57:06.306942+00:00"
+  },
+  {
+   "id": "2fd10f916a864981",
+   "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
+   "url": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year",
+   "summary": "White House Chief of Staff Stephen Miller says Republicans must work nights and weekends to confirm nominees and advance the GOP legislative agenda.",
+   "published": "2026-12-01T05:06:58+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-01T06:57:04.849235+00:00"
+  },
+  {
+   "id": "f3752fb2970c648f",
+   "title": "Miller predicts next 2 years will be 'greatest we've had'",
+   "url": "https://thehill.com/homenews/administration/6250162-miller-predicts-greatest-trump-years/",
+   "summary": "White House chief of staff Stephen Miller offered a bullish outlook Monday for the remainder of President Trump\u2019s second term, predicting that the final two years would be the greatest in American history as Republicans reel from bruising midterm losses and growing divisions within the party. \u201cNext year, it\u2019s a whole new adventure, Sean, and...",
+   "published": "2026-12-01T03:57:27+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-01T06:57:05.700988+00:00"
+  },
+  {
+   "id": "64d4d968b5088605",
+   "title": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
+   "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+   "summary": "She recently served as the department\u2019s principal deputy commissioner before becoming a senior counselor to RFK JrSara Brenner, a self-described \u201cMaha Mom\u201d with ties to health secretary Robert F Kennedy Jr, has been named the temporary chair of the Food and Drug Administration (FDA).Brenner returns to the powerful health regulatory agency where she, until recently, served as the FDA\u2019s principal deputy commissioner, the agency\u2019s No 2 position, two weeks after Donald Trump pulled the nomination of Heidi Overton to the same post amid signs of wavering support among Senate Republicans. Continue re",
+   "published": "2026-12-01T02:39:19+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-01T06:57:05.491275+00:00"
+  },
+  {
+   "id": "d9381736f088528c",
+   "title": "Trump administration names self-described \u2018MAHA Mom\u2019 as acting FDA chief",
+   "url": "https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/",
+   "summary": "Health and Human Services (HHS) Secretary Robert F. Kennedy Jr. announced Monday that Dr. Sara Brenner will take over as acting commissioner of the Food and Drug Administration (FDA), two weeks after President Trump withdrew his nominee to permanently lead the agency. Brenner, an ally of Kennedy\u2019s \u201cMake America Healthy Again\u201d movement, is a preventive...",
+   "published": "2026-12-01T02:26:53+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-01T06:57:05.701010+00:00"
+  },
+  {
+   "id": "c34981a7975d9f54",
+   "title": "Nominations Sent to the Senate",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999/",
+   "summary": "NOMINATIONS SENT TO THE SENATE: &#160;&#160;&#160;&#160; Stephen P. Fahey, of Texas, to be United States District Judge for the Northern District of Texas, vice Jane J. Boyle, retired. &#160;&#160;&#160; James R. O&#8217;Neill, of North Carolina, to be United States District Judge for the Middle District of North Carolina, vice Thomas D. Schroeder, retiring. WITHDRAWAL SENT [&#8230;]\nThe post Nominations Sent to the Senate appeared first on The White House.",
+   "published": "2026-12-01T01:53:28+00:00",
+   "source": "WhiteHouse.gov News",
+   "source_id": "whitehouse",
+   "bias_note": "official/primary-source",
+   "first_seen": "2026-12-01T06:57:05.055535+00:00"
+  },
+  {
+   "id": "cd7711bdce322452",
+   "title": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
+   "url": "https://www.pbs.org/newshour/politics/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda",
+   "summary": "Brenner becomes acting commissioner of the powerful health regulatory agency, two weeks after President Donald Trump pulled the nomination of Dr. Heidi Overton for the FDA amid signs of wavering support among Senate Republicans.",
+   "published": "2026-12-01T00:31:49+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-01T06:57:05.921598+00:00"
+  },
+  {
+   "id": "34685edad325aa61",
+   "title": "One of America's oldest sports faces major shake-up as landmark bill heads to Trump's desk",
+   "url": "https://www.foxnews.com/politics/americas-oldest-sports-faces-major-shake-up-landmark-bill-heads-trumps-desk",
+   "summary": "Rep. Brian Jack&apos;s Muhammad Ali American Boxing Revival Act creates fighter pay floors, health insurance minimums, and a new path for boxing organizations.",
+   "published": "2026-11-30T23:56:53+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-01T06:57:04.849254+00:00"
+  },
   {
    "id": "5676c8a8f578c6cf",
    "title": "Trump administration warns of new 'significant' risks to US businesses in China",
@@ -7503,61 +7591,6 @@
    "source_id": "politico",
    "bias_note": "center",
    "first_seen": "2026-11-17T13:32:28.291075+00:00"
-  },
-  {
-   "id": "49b016b81cc9dcea",
-   "title": "Vance mocks Democrats for accusing Trump of being \u2018soft on China\u2019",
-   "url": "https://thehill.com/homenews/administration/6224034-vance-mocks-china-softness-accusations/",
-   "summary": "Vice President Vance mocked Democrats who accused President Trump of being \u201csoft on China\u201d amid criticism of the administration's handling of the Nvidia scandal.\u00a0 \u201cNow again, I find it just hysterical that the Democrats are accusing Donald Trump of being soft on China,\u201d Vance said during an interview with Fox News. \u201cWhen it comes to...",
-   "published": "2026-11-17T02:06:38+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-17T02:58:12.147949+00:00"
-  },
-  {
-   "id": "0cf8666ad8e0c56c",
-   "title": "Hillary Clinton picks a foreign politician she believes is now the \u2018leader of the free world\u2019",
-   "url": "https://www.foxnews.com/media/hillary-clinton-picks-foreign-politician-believes-leader-free-world",
-   "summary": "Former Secretary of State Hillary Clinton argued Canadian Prime Minister Mark Carney may be the current &quot;leader of the free world&quot; instead of President Donald Trump.",
-   "published": "2026-11-17T01:11:15+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-17T02:58:11.106373+00:00"
-  },
-  {
-   "id": "bb99722d9d342b62",
-   "title": "Trump appeals to state and federal courts to erase hush money criminal conviction",
-   "url": "https://www.pbs.org/newshour/politics/trump-appeals-to-state-and-federal-courts-to-erase-hush-money-criminal-conviction",
-   "summary": "A federal appeals court is weighing whether it can \u2014 or should \u2014 intervene in President Donald Trump's hush money case now that a New York State appellate court has heard arguments in his quest to erase the historic conviction.",
-   "published": "2026-11-17T00:48:19+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-17T02:58:12.340563+00:00"
-  },
-  {
-   "id": "f81848e536891d35",
-   "title": "Trump admin opens civil rights probes into 15 colleges over DEI grants",
-   "url": "https://www.foxnews.com/media/trump-admin-opens-civil-rights-probes-15-colleges-over-dei-grants",
-   "summary": "The Education Department&apos;s Office for Civil Rights opened probes into CUNY&apos;s NYC Men Teach program over alleged race- and sex-based discrimination.",
-   "published": "2026-11-17T00:23:40+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-17T02:58:11.106389+00:00"
-  },
-  {
-   "id": "1419918ed7022be4",
-   "title": "Air Force One rerouted over extreme weather",
-   "url": "https://thehill.com/homenews/administration/6223947-trump-reroutes-air-force-one/",
-   "summary": "Air Force One was rerouted Monday over extreme weather as President Trump and administration officials head to Asia to meet with Chinese President Xi Jinping and Russian President Vladimir Putin. \u201cDue to extreme weather conditions in Anchorage, Air Force One landed in Fairbanks in order to refuel under better climate conditions,\u201d a White House official...",
-   "published": "2026-11-17T00:08:34+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-17T02:58:12.147966+00:00"
   }
  ]
 }
