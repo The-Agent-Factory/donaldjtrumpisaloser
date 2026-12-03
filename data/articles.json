@@ -1,7 +1,106 @@
 {
- "updated": "2026-12-03T07:37:56.215901+00:00",
- "count": 615,
+ "updated": "2026-12-03T13:09:37.929592+00:00",
+ "count": 608,
  "articles": [
+  {
+   "id": "b4a9cb2124798846",
+   "title": "Republicans split with Trump as Huang returns to hot seat",
+   "url": "https://thehill.com/newsletters/morning-report/6256003-trump-huang-gop-divisions-supreme-court-ar-15s-vance-rubio-mlb/",
+   "summary": "In today's issue: \u25aa Huang in the hot seat \u25aa Court divided on AR-15 bans \u25aa Senate sends second Epstein bill to Trump \u25aa Rubio worries about Ukraine spillover Senate Republicans will put Nvidia CEO Jensen Huang in the hot seat this morning for his first public testimony since President Trump helped bring him back...",
+   "published": "2026-12-03T12:15:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-03T13:09:37.211890+00:00"
+  },
+  {
+   "id": "432221741f444f9f",
+   "title": "Make Europe great again: how the rising far right wants to emulate America",
+   "url": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis",
+   "summary": "Proposed tax and spending cuts based on a hostility to immigrants are right out of Trump\u2019s playbook. But will Europeans accept more threadbare states?France is in flames. Spain\u2019s far-right Vox party just got a shot at government. Germany\u2019s extreme Alternative f\u00fcr Deutschland (AfD) looks set to become the largest force in the Bundestag. Europe, it seems, is poised to be swept by the far right. And the standard-bearers for a bruised Maga United States are enjoying their schadenfreude: the Europeans had it coming.In Spain and across Europe, hostility towards immigrants and the aspiration to ethni",
+   "published": "2026-12-03T11:00:49+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-03T13:09:37.046328+00:00"
+  },
+  {
+   "id": "c1a23d047321b862",
+   "title": "The worst of the Trump years is still to come | Sidney Blumenthal",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/03/worst-of-trump-years-still-to-come",
+   "summary": "The Trump era may now be a ghost of itself, but that won\u2019t stop the president from pursuing his agenda with maximalist determinationDonald Trump\u2019s response to the historic repudiation of his presidency in the midterm elections has gone beyond thorough denial. The bedlam he has generated in the month since is also his vision of his final two years, inflaming conflict after conflict, issuing threat after threat, a preview of him racing from self-inflicted disaster to disaster.Post-2026, the president is a relic who has survived his extinction. He resembles in his impenetrable incapacity to adapt",
+   "published": "2026-12-03T11:00:49+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-03T13:09:37.046350+00:00"
+  },
+  {
+   "id": "4ba68d2631b933a2",
+   "title": "Trump\u2019s sweeping energy victory could save American families hundreds a year, but experts flag major caveat",
+   "url": "https://www.foxnews.com/politics/trumps-sweeping-energy-victory-could-save-american-families-hundreds-year-experts-flag-major-caveat",
+   "summary": "The White House claims BAAJA permitting reform will unlock up to $1.5 trillion in new investment, but the administration stayed silent on key questions.",
+   "published": "2026-12-03T11:00:32+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-03T13:09:36.247154+00:00"
+  },
+  {
+   "id": "42f93ed63daad37c",
+   "title": "Hung Cao advances, but confirmation hinges on Democratic support",
+   "url": "https://thehill.com/policy/defense/6255216-trump-nominee-faces-senate-hurdle/",
+   "summary": "President Trump\u2019s nominee to lead the Navy cleared an important hurdle this week by advancing out of the Senate Armed Services Committee, but Hung Cao still faces a tough path to being confirmed as Navy secretary because he needs a waiver blessed by both chambers of Congress.  Cao, a retired Navy captain, was voted out...",
+   "published": "2026-12-03T11:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-03T13:09:37.211927+00:00"
+  },
+  {
+   "id": "f862825ca7a2752b",
+   "title": "Incoming Democrats face a stark choice between legislating or \u2018getting Trump\u2019",
+   "url": "https://www.foxnews.com/opinion/incoming-democrats-face-stark-choice-legislating-getting-trump",
+   "summary": "Democrats arriving in Congress face a stark choice for the United States: negotiate bipartisan legislation with Donald Trump or pursue a third impeachment.",
+   "published": "2026-12-03T10:00:42+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-03T13:09:36.298203+00:00"
+  },
+  {
+   "id": "d2fdc7aa22c52f9b",
+   "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+   "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+   "summary": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.",
+   "published": "2026-12-03T10:00:00+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-03T13:09:36.924713+00:00"
+  },
+  {
+   "id": "f65f77df3d6878e6",
+   "title": "He Lost Everything Betting on Sports \u2014 Except for VIP Perks at DraftKings",
+   "url": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
+   "summary": "The post He Lost Everything Betting on Sports \u2014 Except for VIP Perks at DraftKings appeared first on ProPublica.",
+   "published": "2026-12-03T10:00:00+00:00",
+   "source": "ProPublica",
+   "source_id": "propublica",
+   "bias_note": "investigative",
+   "first_seen": "2026-12-03T13:09:37.522236+00:00"
+  },
+  {
+   "id": "4ee155125159834c",
+   "title": "Raskin previews oversight of Trump immigration in queries to ICE",
+   "url": "https://thehill.com/homenews/house/6255467-lawmakers-probe-ice-training/",
+   "summary": "House Judiciary Democrats fired off letters seeking information about deaths in immigration detention centers and an expedited training program for U.S. Immigration and Customs Enforcement (ICE) agents, signaling their top investigative priorities for the year ahead. The letters are the first the panel has sent on immigration since the midterms, focusing oversight on an issue...",
+   "published": "2026-12-03T09:45:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-03T13:09:37.211959+00:00"
+  },
   {
    "id": "828dc93562f68106",
    "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
@@ -6590,182 +6689,6 @@
    "source_id": "whitehouse",
    "bias_note": "official/primary-source",
    "first_seen": "2026-11-19T19:23:43.789991+00:00"
-  },
-  {
-   "id": "9f5b862ca7a1dbef",
-   "title": "China blocks Bloomberg reporter from Trump-Putin-Xi meeting over question to Trump",
-   "url": "https://www.foxnews.com/politics/china-blocks-bloomberg-reporter-trump-putin-xi-meeting-question-trump",
-   "summary": "Chinese officials barred Bloomberg&apos;s Annmarie Hordern from the meeting of President Donald Trump, Xi Jinping and Vladimir Putin after her earlier question.",
-   "published": "2026-11-19T12:10:11+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-19T19:23:43.643182+00:00"
-  },
-  {
-   "id": "79caf38409df8dce",
-   "title": "Top House Democrat questions what Trump accomplished in Xi-Putin summit",
-   "url": "https://www.npr.org/2026/11/19/nx-s1-6046487/gregory-meeks-trump-xi-putin-summit",
-   "summary": "Rep. Gregory Meeks raises concerns about U.S. alliances after Trump's summit with Xi and Putin. He also discusses Chinese espionage amid the Nvidia scandal.",
-   "published": "2026-11-19T11:20:37+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T03:25:16.916076+00:00"
-  },
-  {
-   "id": "a16f73d049f62b69",
-   "title": "Measles has come raging back in the US. Robert F Kennedy Jr should be impeached | Judith Levine",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/19/measles-robert-f-kennedy-jr-impeach",
-   "summary": "He is responsible for the health of the American people. On his watch, thousands have become seriously illAt least 11 Americans have died of measles since January 2025 \u2013 the month before Robert F Kennedy Jr became secretary of Health and Human Services.One of Friday\u2019s victims was a child, in Wisconsin, where a baby died of measles the week before. Pennsylvania has not disclosed the age of the other person. Continue reading...",
-   "published": "2026-11-19T11:00:25+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-19T19:23:44.023011+00:00"
-  },
-  {
-   "id": "4343ba189831bbe3",
-   "title": "The Trump DOJ Quietly Intervened to Ink a Huge Payout to a Trump Golf Pro",
-   "url": "https://www.propublica.org/article/irs-settlement-golf-pro-shelby-lowman",
-   "summary": "The post The Trump DOJ Quietly Intervened to Ink a Huge Payout to a Trump Golf Pro appeared first on ProPublica.",
-   "published": "2026-11-19T11:00:00+00:00",
-   "source": "ProPublica",
-   "source_id": "propublica",
-   "bias_note": "investigative",
-   "first_seen": "2026-11-19T19:23:44.393182+00:00"
-  },
-  {
-   "id": "c47940459445e02d",
-   "title": "A week of White House static",
-   "url": "https://www.politico.com/video/2026/11/19/a-week-of-white-house-static-2233252",
-   "summary": "",
-   "published": "2026-11-19T10:45:00+00:00",
-   "source": "Politico",
-   "source_id": "politico",
-   "bias_note": "center",
-   "first_seen": "2026-11-19T19:23:44.071758+00:00"
-  },
-  {
-   "id": "84b1f15cd029dcb1",
-   "title": "Trump's historic summit with Xi, Putin marks diplomatic milestone, but breakthroughs remain elusive",
-   "url": "https://www.foxnews.com/politics/trumps-historic-summit-xi-putin-marks-diplomatic-milestone-breakthroughs-remain-elusive",
-   "summary": "Donald Trump declares the U.S., China and Russia are &quot;really making history&quot; as nuclear arms reduction and an end to the Ukraine war anchor the summit.",
-   "published": "2026-11-19T10:35:34+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-19T19:23:43.643189+00:00"
-  },
-  {
-   "id": "979247516ab95aa4",
-   "title": "We\u2019re Publishing the Tariff Refunds the Government Has Refused to Disclose",
-   "url": "https://www.propublica.org/article/tariff-refund-database-cash-back",
-   "summary": "The post We\u2019re Publishing the Tariff Refunds the Government Has Refused to Disclose appeared first on ProPublica.",
-   "published": "2026-11-19T10:35:00+00:00",
-   "source": "ProPublica",
-   "source_id": "propublica",
-   "bias_note": "investigative",
-   "first_seen": "2026-11-19T19:23:44.393184+00:00"
-  },
-  {
-   "id": "6f125a48a92b5f2e",
-   "title": "See How Much Companies Are Getting in Tariff Refunds",
-   "url": "https://projects.propublica.org/trump-tariff-refund-ieepa/",
-   "summary": "The post See How Much Companies Are Getting in Tariff Refunds appeared first on ProPublica.",
-   "published": "2026-11-19T10:30:00+00:00",
-   "source": "ProPublica",
-   "source_id": "propublica",
-   "bias_note": "investigative",
-   "first_seen": "2026-11-19T19:23:44.393185+00:00"
-  },
-  {
-   "id": "4b52112310c45ee0",
-   "title": "Supreme Court urged to defang \u2018criminal trap\u2019 that has sent Trump officials to prison",
-   "url": "https://www.foxnews.com/politics/supreme-court-urged-defang-criminal-trap-sent-trump-officials-prison",
-   "summary": "Peter Navarro asks the Supreme Court to overturn his contempt of Congress convictions, arguing willfulness could make such prosecutions harder to prove.",
-   "published": "2026-11-19T10:00:50+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-19T10:26:34.471672+00:00"
-  },
-  {
-   "id": "1d005fbcaa3155ee",
-   "title": "Elected Somali daycare owner with fraud ties now revealed to also be married to illegal immigrant",
-   "url": "https://www.foxnews.com/politics/elected-somali-daycare-owner-fraud-ties-revealed-married-illegal-immigrant",
-   "summary": "Fox News Digital confirmed Minnesota DFL Rep. Abdi Daisane&apos;s wife, Ayaan Aydid, is in the U.S. illegally after crossing the southern border in 2023.",
-   "published": "2026-11-19T10:00:22+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-19T10:26:34.471685+00:00"
-  },
-  {
-   "id": "44ba0f1d83e178ea",
-   "title": "4 essential lessons we learned from the government\u2019s dangerous war on \u2018disinformation\u2019",
-   "url": "https://www.foxnews.com/opinion/4-essential-lessons-learned-government-dangerous-war-disinformation",
-   "summary": "The White House once pressed platforms to curb speech; Trump&apos;s executive order reversed it, but new report warns oversight gaps could allow a repeat.",
-   "published": "2026-11-19T10:00:09+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-19T10:26:34.490506+00:00"
-  },
-  {
-   "id": "f51d572214befb91",
-   "title": "This Counselor Faces Trial for Sexually Abusing 15 Students. California Has Been Warned About Him for Years.",
-   "url": "https://www.propublica.org/article/california-educator-licenses-sexual-abuse-criminal-charges",
-   "summary": "The post This Counselor Faces Trial for Sexually Abusing 15 Students. California Has Been Warned About Him for Years. appeared first on ProPublica.",
-   "published": "2026-11-19T10:00:00+00:00",
-   "source": "ProPublica",
-   "source_id": "propublica",
-   "bias_note": "investigative",
-   "first_seen": "2026-11-19T10:26:35.356927+00:00"
-  },
-  {
-   "id": "7073f2bce7e23030",
-   "title": "Trump, Xi and Putin meet as global alliances hang in the balance",
-   "url": "https://www.npr.org/2026/11/18/nx-s1-6040432/trump-xi-and-putin-shenzhen-china-russia-usa",
-   "summary": "President Trump, China's Xi Jinping and Russia's Vladimir Putin have gathered in Shenzhen, China, for a historic trilateral meeting, with Ukraine, Iran and nuclear disarmament on the agenda.",
-   "published": "2026-11-19T09:44:40+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-19T19:23:43.985384+00:00"
-  },
-  {
-   "id": "fede7ce46f386a34",
-   "title": "Trump's China trip: Historic Xi-Putin talks, 'superintelligence' boast and other top moments",
-   "url": "https://www.foxnews.com/politics/trumps-china-trip-historic-xi-putin-talks-superintelligence-boast-other-top-moments",
-   "summary": "President Donald Trump declared the US the world leader in &quot;superintelligence&quot; at the APEC summit in Shenzhen, staking a tech claim amid the AI rivalry.",
-   "published": "2026-11-19T09:12:39+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-19T10:26:34.471688+00:00"
-  },
-  {
-   "id": "f65396026b0fbe61",
-   "title": "Is Donald Trump beyond caricature? Not at all \u2013 here\u2019s his hilarious origin story",
-   "url": "https://www.theguardian.com/stage/2026/nov/19/donald-review-trump-ustinov-studio-bath",
-   "summary": "Ustinov Studio, Bath Elliot Cowan is scarily convincing as the budding Potus in Donald, a high-speed, three-actor comedy from the playwright behind The Lehman TrilogyHis manner and actions often seeming like improbable caricature, the current US president sets a challenge for satire, any comic exaggeration likely to be trumped by reality. Mike Bartlett\u2019s play The 47th (2022), staged between Trump\u2019s administrations, pursued wild fantasies about the politician\u2019s future career that were soon superseded by odder events. Ali Abbasi\u2019s movie The Apprentice (2024) more sensibly focused on the period f",
-   "published": "2026-11-19T09:00:22+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-19T10:26:34.896784+00:00"
-  },
-  {
-   "id": "c189a49335f5d24e",
-   "title": "Trump's massive DC triumphal arch project dealt another blow by federal judge",
-   "url": "https://www.foxnews.com/politics/trumps-massive-dc-triumphal-arch-project-dealt-another-blow-federal-judge",
-   "summary": "A federal judge extended her order blocking construction of President Donald Trump&apos;s triumphal arch in Washington, D.C., putting the project on hold until at least Dec. 3.",
-   "published": "2026-11-19T08:00:30+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-19T10:26:34.471692+00:00"
   }
  ]
 }
