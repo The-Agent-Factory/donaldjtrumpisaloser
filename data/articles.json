@@ -1,7 +1,161 @@
 {
- "updated": "2026-12-04T17:03:51.053541+00:00",
- "count": 576,
+ "updated": "2026-12-04T19:38:13.079044+00:00",
+ "count": 575,
  "articles": [
+  {
+   "id": "dddabba3d5230737",
+   "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+   "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+   "published": "2026-12-04T19:33:51+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:11.831598+00:00"
+  },
+  {
+   "id": "b06f7f2411aca139",
+   "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
+   "summary": "Bolton became a political enemy of Trump after serving under him and had pleaded guilty in JuneJohn Bolton, the former US national security adviser who became a political enemy of Donald Trump after serving under him, has been sentenced to six months in prison for mishandling classified information.US district judge Theodore Chuang sentenced Bolton, 78, for violating the Espionage Act for keeping notes taken from classified national security meetings on a home computer and sending those notes to his wife and daughter over email. Bolton pleaded guilty in June to a charge of mishandling classifi",
+   "published": "2026-12-04T19:20:09+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-04T19:38:11.873108+00:00"
+  },
+  {
+   "id": "a598d4316e129045",
+   "title": "Watch live: Trump helps break ground on Arizona chip factory",
+   "url": "https://thehill.com/homenews/administration/6259996-watch-live-donald-trump-arizona-groundbreaking-semiconductor-factory/",
+   "summary": "President Trump will deliver remarks in Phoenix on Friday afternoon at a groundbreaking ceremony for the multibillion-dollar expansion of Taiwan Semiconductor Manufacturing Company's Arizona campus. The project is expected to support more than 21,000 direct and indirect jobs, according to a White House official. Trump\u2019s trip to chip country comes amid mounting scrutiny of Nvidia...",
+   "published": "2026-12-04T19:09:19+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:12.054708+00:00"
+  },
+  {
+   "id": "c1320fb25d986e66",
+   "title": "Trump defends Jensen Huang after brutal US Senate hearing \u2013 video",
+   "url": "https://www.theguardian.com/technology/video/2026/dec/04/trump-defends-jensen-huang-after-brutal-us-senate-hearing-video",
+   "summary": "After Jensen Huang's grueling Senate hearing on Thursday, the US president continued to defend the Nvidia CEO by underscoring the importance of Huang in the AI industry, but said he had told Republicans they 'have to do what you want to do' Continue reading...",
+   "published": "2026-12-04T19:08:08+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-04T19:38:11.873214+00:00"
+  },
+  {
+   "id": "19d608ba68f6fcba",
+   "title": "John Bolton sentenced to 6 months in prison in classified documents case",
+   "url": "https://thehill.com/regulation/court-battles/6259064-john-bolton-sentenced-prison-sensitive-documents/",
+   "summary": "Former national security adviser John Bolton will not avoid prison time after pleading guilty this summer to retaining sensitive national defense information after leaving the White House, a federal judge in Maryland decided on Friday.  Bolton, 78, was sentenced to six months in prison and ordered to pay a $2.25 million fine. He must also forfeit...",
+   "published": "2026-12-04T18:40:03+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:12.054721+00:00"
+  },
+  {
+   "id": "484800c1eec5663f",
+   "title": "Live updates: John Bolton sentenced to 6 months in prison; US labor market stalls",
+   "url": "https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/",
+   "summary": "John Bolton, the former national security adviser for President Trump, received a sentence of six months in prison on Friday after pleading guilty in June to one count of retaining national defense information. Bolton, 78,\u00a0will be sentenced in federal court in Greenbelt, Md.\u00a0 The former national security adviser sent emails that contained information from classified...",
+   "published": "2026-12-04T18:32:46+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:12.054727+00:00"
+  },
+  {
+   "id": "50852cfbd3fcb889",
+   "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+   "url": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board",
+   "summary": "The decision comes days before the Kennedy Center Honors ceremony on Monday, Dec. 7. The ceremony has already been scheduled to take place at the Capital One Arena in Washington D.C.",
+   "published": "2026-12-04T18:25:38+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:12.522732+00:00"
+  },
+  {
+   "id": "5715220599cb9124",
+   "title": "GOP rep calls DC leaders 'cowards' as he urges Trump DOJ to crack down on gangs flaunting crimes online",
+   "url": "https://www.foxnews.com/politics/gop-rep-calls-dc-leaders-cowards-urges-trump-doj-crack-down-gangs-flaunting-crimes-online",
+   "summary": "Rep. Pat Fallon urges federal prosecutors to target four D.C. gangs he says post crimes on social media, citing the Youth Rehabilitation Act as a barrier.",
+   "published": "2026-12-04T17:56:34+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-04T19:38:11.166469+00:00"
+  },
+  {
+   "id": "28b33c4220d4c58e",
+   "title": "Federal judge rules Kennedy Center can close for renovations, lifting block",
+   "url": "https://thehill.com/regulation/court-battles/6259760-judge-reverses-kennedy-center-closure/",
+   "summary": "A federal judge on Friday allowed the Trump administration to proceed with its plans to partially close the Kennedy Center for two years for planned renovations.   U.S. District Judge Christopher Cooper\u2019s order reverses his May decision to prevent the administration from closing down the center\u2019s main building for a $250 million construction project.  \u201cIn deciding...",
+   "published": "2026-12-04T17:45:03+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:12.054775+00:00"
+  },
+  {
+   "id": "6903b530b7024263",
+   "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+   "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+   "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted \u2014 and the FBI interviewed some of the staffers cited.",
+   "published": "2026-12-04T17:42:40+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:11.831608+00:00"
+  },
+  {
+   "id": "8052830da6d95525",
+   "title": "Trump\u2019s timely trip to chip country",
+   "url": "https://thehill.com/newsletters/1230-report/6259739-donald-trump-arizona-chip-factory-nvidia-fallout-jensen-huang-russia-ukraine-dc/",
+   "summary": "Presented by American Resort Development Association \u2014 Plus: \ud83d\udc40 Putin to skip G20 summit {beacon} &#8202; It\u2019s Friday. We\u2019ve been waiting all morning for former national security adviser John Bolton\u2019s sentencing for sharing classified information with his family. We think it\u2019s coming soonish, so keep an eye out for that on TheHill.com. &#8202; In today's...",
+   "published": "2026-12-04T17:40:16+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:12.054781+00:00"
+  },
+  {
+   "id": "17f03edd65cf058f",
+   "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+   "url": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project",
+   "summary": "A second federal judge late Thursday blocked President Donald Trump's proposed memorial arch, putting up an additional legal barrier against one of the administration's most contentious projects meant to reshape the nation's capital.",
+   "published": "2026-12-04T17:31:26+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:12.522738+00:00"
+  },
+  {
+   "id": "4ad806ed787cc483",
+   "title": "Trump backs Baghdad's push for state control. What happens to Erbil?",
+   "url": "https://thehill.com/opinion/international/6258278-trump-supports-iraqi-centralization/",
+   "summary": "President Trump's endorsement of Prime Minister al-Zaidi's efforts to consolidate state authority suggests a shift in U.S. policy toward prioritizing a centralized Iraqi government over traditional Kurdish autonomy.",
+   "published": "2026-12-04T17:30:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:12.054783+00:00"
+  },
+  {
+   "id": "fd2f9c6f0baabfcb",
+   "title": "Ty Cobb: Jensen Huang controversy could lead to Trump impeachment",
+   "url": "https://thehill.com/homenews/administration/6259675-ty-cobb-predicts-trump-impeachment/",
+   "summary": "A former lawyer for President Trump in his first term predicted Thursday that the ongoing Nvidia scandal would lead to the president\u2019s third impeachment. In an interview late Thursday, Ty Cobb, who served as a lawyer for Trump\u2019s White House during the post-2016 special counsel investigation, drew a line between Trump\u2019s pardon of dozens of...",
+   "published": "2026-12-04T17:11:35+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-04T19:38:12.054794+00:00"
+  },
   {
    "id": "76adb432d097e24a",
    "title": "Trump is destroying protections for trafficking survivors: Congress must act",
@@ -12,6 +166,17 @@
    "source_id": "thehill",
    "bias_note": "center",
    "first_seen": "2026-12-04T17:03:50.042510+00:00"
+  },
+  {
+   "id": "b1814777d8ec75bd",
+   "title": "Vance faces scrutiny over role in Huang\u2019s return as Nvidia CEO",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate",
+   "summary": "US vice-president reached out to Huang to help quell Nvidia board\u2019s fears about CEO being national security riskWhat\u2019s next for Nvidia and its beleaguered CEO Jensen Huang?JD Vance is facing growing scrutiny over the role he played in the return of Jensen Huang as Nvidia CEO after key details emerged during a bruising Senate hearing.The US vice-president reached out to Huang on behalf of the administration to help quell the Nvidia board of directors\u2019 fears about Huang being a national security risk, Huang testified, after it was revealed the tech executive had an extramarital affair with a wom",
+   "published": "2026-12-04T16:57:13+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-04T19:38:11.873143+00:00"
   },
   {
    "id": "8453ee712ebb7159",
@@ -210,6 +375,17 @@
    "source_id": "foxnews-politics",
    "bias_note": "right-leaning",
    "first_seen": "2026-12-04T17:03:49.387028+00:00"
+  },
+  {
+   "id": "68ede5a883b6d23b",
+   "title": "Trans women allege abuse and isolation while detained in men\u2019s ICE facilities: \u2018I am always afraid of being assaulted\u2019",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/trans-women-ice-detention-centers",
+   "summary": "Trans detainees recount being denied gender-affirming care and facing violent conditions in immigration centers under Trump, Guardian investigation findsTransgender women locked in immigration detention centers nationwide are speaking out about alleged sexual abuse and harassment, prolonged isolation in solitary cells and denial of gender-affirming care \u2013 all while being held in men\u2019s facilities or the men\u2019s sections of mixed facilities under the Trump administration.One woman alleges that she was continually humiliated by guards who insisted on using her birth name and treating her like a man",
+   "published": "2026-12-04T12:00:51+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-04T19:38:11.873173+00:00"
   },
   {
    "id": "07b331cc818092a7",
@@ -6150,193 +6326,6 @@
    "source_id": "whitehouse",
    "bias_note": "official/primary-source",
    "first_seen": "2026-11-20T21:50:58.318364+00:00"
-  },
-  {
-   "id": "37dac1e3b87e33b0",
-   "title": "Watch live: Trump, Dana White host helipad reception honoring Marine Band",
-   "url": "https://thehill.com/homenews/administration/6233969-live-dana-white-trump-helipad-reception/",
-   "summary": "President Trump and UFC CEO Dana White will host a reception Friday honoring the United States Marine Band on the White House's newly renovated helipad. The president and White are expected to announce a combined $200,000 personal donation to the band, which also performed at the UFC 250 fight over the summer. Taxpayer dollars will...",
-   "published": "2026-11-20T19:34:54+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T21:50:58.839897+00:00"
-  },
-  {
-   "id": "33f9377951773fae",
-   "title": "Vance deflects on whether Iran war worth political price",
-   "url": "https://thehill.com/homenews/administration/6233999-vance-iran-war-midterm-elections/",
-   "summary": "Vice President Vance dodged the question on Friday of whether he thought the Iran war was worth Republicans losing big in the midterm elections earlier this month. \u201cThe president is the one who makes the decision, and the president has said he would do it again,\u201d Vance said at a press briefing alongside President Trump...",
-   "published": "2026-11-20T19:32:18+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T21:50:58.839900+00:00"
-  },
-  {
-   "id": "d7424e2ccf32023a",
-   "title": "Trump opens door to deals with Democrats on healthcare, Hollywood, college sports",
-   "url": "https://thehill.com/homenews/administration/6233986-trump-open-democrat-cooperation-healthcare/",
-   "summary": "President Trump left the door open to working with Democrats on issues such as healthcare, Hollywood and college sports regulations during his news conference on Friday.\u00a0 \u201cI am open to great healthcare. Now, can it be what they want? No, but it can be a combination of what we all want. We could end up...",
-   "published": "2026-11-20T19:26:49+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T21:50:58.839906+00:00"
-  },
-  {
-   "id": "c4a363783a718037",
-   "title": "WATCH: After calling Putin his friend, Trump 'can't speak to' whether Putin is a friend to America",
-   "url": "https://www.pbs.org/newshour/politics/trump-defends-calling-putin-a-friend-saying-they-have-a-very-good-personal-relationship",
-   "summary": "President Donald Trump doubled down Friday on his description of Vladimir Putin as a friend but said he \"can't speak\" to whether the Russian president is a friend to the U.S.",
-   "published": "2026-11-20T19:09:45+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T21:50:59.053954+00:00"
-  },
-  {
-   "id": "7a65904af0ba1b33",
-   "title": "\u2018Worth fighting for\u2019: senators vow to restore financial watchdog agency after Guardian investigation",
-   "url": "https://www.theguardian.com/us-news/2026/nov/20/senators-consumer-financial-protection-bureau",
-   "summary": "Democrats \u2013 including incoming banking chair and both majority leader candidates \u2013 said wealthy interests were prioritized over the needs of working AmericansIn response to a Guardian investigation, four US Senate Democrats say they will work to resurrect a financial watchdog agency that has abandoned dozens of enforcement actions under the second Trump administration.The Guardian found that after the Consumer Financial Protection Bureau (CFPB) dropped more than 20 lawsuits against banks and corporations accused of a range of financial misconduct, complaints against those firms rose by an aver",
-   "published": "2026-11-20T18:51:16+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-20T21:50:58.582287+00:00"
-  },
-  {
-   "id": "5733aa2a7beb0744",
-   "title": "Lauren Boebert says Trump \u2018did some things to hurt\u2019 her constituents",
-   "url": "https://www.theguardian.com/us-news/2026/nov/20/lauren-boebert-trump-midterms",
-   "summary": "Controversial Colorado Republican narrowly lost House seat in midterms but says \u2018I\u2019m not mad at the president\u2019Lauren Boebert says Donald Trump \u201cdid some things that hurt\u201d her constituents before they voted the pugnacious Colorado Republican out of her US House seat during midterm elections, which saw her and the president\u2019s party lose control of Congress.\u201cThis could be a referendum on President Trump,\u201d Boebert said to the Associated Press in an interview published on Friday. \u201cIt could be the referendum on Congress or the Republican party. I think it\u2019s all of it. Continue reading...",
-   "published": "2026-11-20T18:51:09+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-20T21:50:58.582294+00:00"
-  },
-  {
-   "id": "a3bd6dfb21e97489",
-   "title": "Justice Department taps new attorney to lead controversial review of Trump probes",
-   "url": "https://thehill.com/homenews/6233875-essayli-doj-florida-investigation/",
-   "summary": "The Justice Department (DOJ) has tapped Bill Essayli, an embattled federal prosecutor in California, to additionally take on a sprawling Florida-based probe into the past investigations of President Trump. Essayli was found last month to be unlawfully serving in his post as First Assistant U.S. Attorney for the Central District of California beyond the 120...",
-   "published": "2026-11-20T18:47:38+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T18:59:23.106123+00:00"
-  },
-  {
-   "id": "118da2a04a942c41",
-   "title": "Dozens of FBI and DOJ personnel are investigating Peltola's Alaska victory",
-   "url": "https://www.foxnews.com/politics/dozens-fbi-doj-personnel-investigating-peltolas-alaska-victory",
-   "summary": "At least 50 FBI agents and over a dozen DOJ lawyers are probing Sen.-elect Mary Peltola over the alleged &quot;Decoy Dan&quot; scheme, with 200 subpoenas sent.",
-   "published": "2026-11-20T18:42:29+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-20T18:59:20.521677+00:00"
-  },
-  {
-   "id": "577accc6d1be5029",
-   "title": "Live updates: Trump, Vance and Rubio brief reporters on China summit; GOP at odds over reconciliation",
-   "url": "https://thehill.com/homenews/administration/6232240-live-updates-trump-asia-trip-putin-xi-summit-gop-reconciliation-defense-spending/",
-   "summary": "President Trump, fresh from his trip to Asia, is briefing reporters on his trilateral meeting with Chinese President Xi Jinping and Russian President Vladimir Putin. Vice President Vance and Secretary of State Marco Rubio are also joining the president for Friday's briefing. Trump touted the rare summit as \"Great and Highly Consequential\" in a post...",
-   "published": "2026-11-20T18:27:04+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T18:59:23.106130+00:00"
-  },
-  {
-   "id": "f025997d1ccc5b2d",
-   "title": "What to know about the US permitting bill, from datacenters to Trump\u2019s arch",
-   "url": "https://www.theguardian.com/us-news/2026/nov/20/what-to-know-permitting-bill-energy-passed",
-   "summary": "Environmental groups are aghast, but supporters say bill might be only chance to speed up clean energy projectsThe US Senate has passed a bill to fast-track energy and datacenter projects by removing environmental and legal guardrails. The legislation has caused a fraught divide among Democrats and green groups over whether this will help or hinder the effort to tackle the climate crisis.The sweeping bill, called the Bipartisan American Affordability and Jobs Act (or Baaja), is now set for passage in the Republican-controlled House of Representatives before being signed by Donald Trump, who ha",
-   "published": "2026-11-20T18:26:08+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-20T18:59:21.619387+00:00"
-  },
-  {
-   "id": "b96eb16e4758d7f1",
-   "title": "A second judge blocks Trump's arch, saying it's unlikely to succeed in court",
-   "url": "https://www.npr.org/2026/11/20/nx-s1-6048675/trump-arch-blocked-arlington",
-   "summary": "A federal judge in Virginia said she will issue a preliminary injunction against Trump's arch, going a step further than the D.C. federal judge who temporarily blocked construction earlier this week.",
-   "published": "2026-11-20T18:25:09+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T18:59:21.548002+00:00"
-  },
-  {
-   "id": "4b3cbf0f08d11b19",
-   "title": "Tillis blocks Trump cybersecurity nominee who refused to acknowledge Jan. 6 attack",
-   "url": "https://thehill.com/homenews/senate/6233790-tillis-blocks-cisa-nominee/",
-   "summary": "Sen. Thom Tillis (R-N.C.) says he won\u2019t allow President Trump\u2019s nominee to serve as director of the Cybersecurity and Infrastructure Agency (CISA) to advance because he refused in a hearing to acknowledge the Jan. 6, 2021, attack on the United States Capitol. Tillis said the question of whether the Capitol was attacked on Jan. 6...",
-   "published": "2026-11-20T18:18:35+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T18:59:23.106135+00:00"
-  },
-  {
-   "id": "1b03632f32bcce9f",
-   "title": "Trump seeks curbs on US companies building data centers overseas",
-   "url": "https://thehill.com/homenews/administration/6233765-trump-threatens-data-center-tax-overseas/",
-   "summary": "President Trump said Friday he will not allow U.S. companies to build data centers outside of the country, threatening a \u201ctremendous tax\" on firms that don't comply. \u201cWe're not going to allow our companies to build data centers outside of our country,\u201d Trump said at a White House press briefing. \u201cWe're not going to allow...",
-   "published": "2026-11-20T18:16:33+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T18:59:23.106138+00:00"
-  },
-  {
-   "id": "42495b5626aba044",
-   "title": "Tillis holds up Trump nominee for top watchdog post",
-   "url": "https://thehill.com/homenews/senate/6233748-senate-undecided-eric-ualand-gao/",
-   "summary": "Retiring Sen. Thom Tillis (R-N.C.) is holding up Eric Ueland, President Trump\u2019s nominee to lead the Government Accountability Office (GAO), which serves as Congress\u2019s watchdog for the executive branch, over concerns about Ueland\u2019s independence.\u00a0 Tillis told The Hill on Friday that he\u2019s insisting Ueland not be included in a larger \u201cen bloc\u201d package of nominations,...",
-   "published": "2026-11-20T18:06:50+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T18:59:23.106141+00:00"
-  },
-  {
-   "id": "77843d0733586cc6",
-   "title": "Melania Trump details hands-on role in Ukraine ceasefire that evacuated nearly 800 civilians",
-   "url": "https://www.foxnews.com/media/melania-trump-details-hands-on-role-ukraine-ceasefire-evacuated-nearly-800-civilians",
-   "summary": "First lady Melania Trump says she handled every detail of the Ukraine ceasefire, from evacuation routes and hospitals to demining plans, calling it a &quot;great success.&quot;",
-   "published": "2026-11-20T17:48:14+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-20T18:59:20.561416+00:00"
-  },
-  {
-   "id": "021abc929c23ea29",
-   "title": "Jared Kushner failed to disclose crucial investment: Report",
-   "url": "https://thehill.com/opinion/lindseys-lens/6233662-atlantic-report-kushner-conflict-interests/",
-   "summary": "Kushner is helping negotiate conflicts involving Iran, Ukraine and the Middle East, his investment firm is expanding its interests in the defense sector.",
-   "published": "2026-11-20T17:47:32+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T18:59:23.106165+00:00"
-  },
-  {
-   "id": "f865cf067b83c37f",
-   "title": "Trump debriefs on Asia trip with Rubio, Vance by his side",
-   "url": "https://thehill.com/newsletters/1230-report/6233642-donald-trump-asia-summit-xi-putin-meeting-gop-infighting-army-lead-detonations/",
-   "summary": "Presented by American Resort Development Association \u2014 Plus: \ud83e\udd4aGOP infighting heats up {beacon} &#8202; It\u2019s Friday. Should the Christmas decorations go up before or after Thanksgiving?  &#8202; In today's issue: Trump touts China summit Tech outage questions linger Republicans clash on Capitol Hill Army\u2019s Iowa detonations paused Programming note: Hello! We are Colin Meyn and...",
-   "published": "2026-11-20T17:40:27+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-20T18:59:23.106168+00:00"
   }
  ]
 }
