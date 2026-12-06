@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-06T19:05:38.185598+00:00",
- "count": 546,
+ "updated": "2026-12-06T21:55:17.958623+00:00",
+ "count": 541,
  "articles": [
+  {
+   "id": "d739efd6d575daa0",
+   "title": "Zelensky questions G20 exclusion: 'Who is the boss, Trump or Putin?'",
+   "url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/",
+   "summary": "Ukrainian President Volodymyr Zelensky on Sunday questioned his country's exclusion from the Group of 20 (G20) summit in Florida, asking who \"is the boss,\" President Trump or Russian President Vladimir Putin. \"President Trump represents America at the G20,\" Zelensky wrote on the social platform X, referring to comments he made in an interview with Newsmax....",
+   "published": "2026-12-06T21:23:32+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-06T21:55:17.028154+00:00"
+  },
+  {
+   "id": "7953859d667d4ad0",
+   "title": "Blanche says DOJ doesn't have evidence of Nvidia breaking laws",
+   "url": "https://thehill.com/homenews/administration/6262198-todd-blanche-no-evidence-nvidia-breaking-law/",
+   "summary": "Attorney General Todd Blanche said the Department of Justice (DOJ) doesn\u2019t have any evidence that Nvidia broke U.S. export controls amid growing calls from lawmakers to issue a criminal referral for CEO Jensen Huang. During an appearance on NBC News\u2019s \u201cMeet the Press\u201d Sunday, Blanche said his department had \u201cmultiple ongoing investigations\u201d into how companies...",
+   "published": "2026-12-06T19:56:40+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-06T21:55:17.028234+00:00"
+  },
   {
    "id": "f2bf1b5ab17d658b",
    "title": "Chuck Schumer aims to use the next two years to usher in \u2018Rooseveltian\u2019 era",
@@ -5930,83 +5952,6 @@
    "source_id": "guardian-uspolitics",
    "bias_note": "left-leaning",
    "first_seen": "2026-11-23T02:51:42.624850+00:00"
-  },
-  {
-   "id": "81fbc1e9870b4b4f",
-   "title": "El-Sayed would pass Medicare for All as 'TrumpCare': 'I don't really care what it's called'",
-   "url": "https://thehill.com/homenews/senate/6235945-abdul-el-sayed-trumpcare-medicare-all/",
-   "summary": "Sen.-elect Abdul El-Sayed (D-Mich.) on Sunday said he would pass a single-payer healthcare bill \u2014 commonly referred to as \u201cMedicare for All\u201d \u2014 with the name \u201cTrumpCare,\u201d adding that he does not \u201creally care what it\u2019s called.\u201d During El-Sayed\u2019s interview with NBC News\u2019s \u201cMeet the Press\u201d on Sunday, host Kristen Welker noted that President Trump...",
-   "published": "2026-11-22T21:24:40+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-23T02:51:42.803741+00:00"
-  },
-  {
-   "id": "2922fb2a65ce7bac",
-   "title": "Hakeem Jeffries calls Trump chief of staff Stephen Miller a \u2018stone-cold racist,\u2019 refuses to sit down with him",
-   "url": "https://www.foxnews.com/media/hakeem-jeffries-calls-trump-chief-staff-stephen-miller-stone-cold-racist-refuses-sit-down-him",
-   "summary": "Hakeem Jeffries said he refuses to meet Stephen Miller, calling him a &quot;stone-cold racist&quot; and slamming his role in the Trump administration&apos;s mass deportation agenda.",
-   "published": "2026-11-22T21:24:17+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-23T02:51:41.839223+00:00"
-  },
-  {
-   "id": "16bb4b229baf69d1",
-   "title": "US intelligence chief says he trusts Trump\u2019s description of Putin as \u2018my friend\u2019",
-   "url": "https://www.theguardian.com/us-news/2026/nov/22/intelligence-chief-jay-clayton-trump-putin-my-friend",
-   "summary": "Jay Clayton was pressed on Trump\u2019s characterization of Putin during media appearances on SundayJay Clayton, the US director of national intelligence, said he trusts Donald Trump \u201ccompletely\u201d after the US president called Vladimir Putin \u201ca friend\u201d during their recent meeting in China.Clayton made the remarks on Sunday, where he was pressed during media appearances on Trump\u2019s warm characterization of the Russian president \u2013 who is viewed as a chief US adversary \u2013 following his trilateral summit with Putin and China\u2019s Xi Jinping. After a backlash at home and aboard, Trump doubled down on Saturday",
-   "published": "2026-11-22T20:55:33+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-23T02:51:42.624859+00:00"
-  },
-  {
-   "id": "9f3a9007bf7a8682",
-   "title": "Democrats clinch historic House majority as Chuck Hubbard defeats longtime GOP Rep. Virginia Foxx",
-   "url": "https://www.foxnews.com/politics/democrats-clinch-historic-house-majority-chuck-hubbard-defeats-longtime-gop-rep-virginia-foxx",
-   "summary": "Democrats secured their largest House majority since 1992, setting up clashes with Trump over investigations, health care and Republican policies.",
-   "published": "2026-11-22T20:34:07+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-22T20:44:40.347731+00:00"
-  },
-  {
-   "id": "fb61cc4234e2e4e6",
-   "title": "Jensen Huang\u2019s reported affair was \u2018most expensive sex since Helen of Troy\u2019, US senator says",
-   "url": "https://www.theguardian.com/us-news/2026/nov/22/jensen-huang-nvidia-john-kennedy",
-   "summary": "John Kennedy looks to Trump leaders as he asks how China evidently bypassed export controls for Nvidia\u2019s top AI chipsInvoking Greek mythology, US senator John Kennedy has characterized former Nvidia chief executive officer Jensen Huang\u2019s reported affair with a suspected Chinese spy as \u201cthe most expensive sex since Helen of Troy\u201d.The Louisiana Republican\u2019s allusion to the legendary figure whose desirability was such that it caused the mythic Trojan war came during an interview on NBC\u2019s Meet the Press on Sunday. Host Kristen Welker asked Kennedy, known for his colloquialisms, if US national secu",
-   "published": "2026-11-22T20:23:36+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-22T20:44:41.013974+00:00"
-  },
-  {
-   "id": "6b73b8836b3e8175",
-   "title": "Trump blames $6T stock market slide on Democrats' midterm wins",
-   "url": "https://thehill.com/homenews/administration/6236127-trump-blames-market-drop/",
-   "summary": "President Trump blames the stock market\u2019s $6 trillion slide on the Democratic party\u2019s wins nationwide that saw it take control of both the House and Senate.  \u201cThe Market is down more than 6 Trillion Dollars since the Democrats\u2019 rather strange \u2018win\u2019 on November 3rd,\u201d Trump wrote on Truth Social. \u201cNASDAQ, by itself, is down 20%....",
-   "published": "2026-11-22T19:46:02+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-22T20:44:41.211636+00:00"
-  },
-  {
-   "id": "e1de8a9341eea70a",
-   "title": "Democrats capture at least 258 House seats in largest sweep since 1992",
-   "url": "https://www.theguardian.com/us-news/2026/nov/22/house-democrats-historic-sweep",
-   "summary": "Milestone reached Sunday, after Democrat Chuck Hubbard defeated Republican Virginia Foxx in North CarolinaHouse Democrats have secured their best general election result in decades, winning at least 258 seats in a midterm election sweep unseen since 1992 that creates not only vast opportunities to govern but also intense pressure to deliver on campaign promises and priorities.Democrats have gained 44 House seats so far, four more than the 40 they picked up in Donald Trump\u2019s first midterm in 2018. Continue reading...",
-   "published": "2026-11-22T19:17:56+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-22T20:44:41.013983+00:00"
   }
  ]
 }
