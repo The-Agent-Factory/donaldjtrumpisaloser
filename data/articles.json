@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-06T13:37:24.790967+00:00",
- "count": 548,
+ "updated": "2026-12-06T19:05:38.185598+00:00",
+ "count": 546,
  "articles": [
+  {
+   "id": "f2bf1b5ab17d658b",
+   "title": "Chuck Schumer aims to use the next two years to usher in \u2018Rooseveltian\u2019 era",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-senate-retirement",
+   "summary": "Incoming Senate majority leader will seek to transform America into the \u2018shining city on the hill\u2019 before retiringChuck Schumer pledged to spend the next two years working to elect Democratic supermajorities in Congress and a Democratic president to replace Donald Trump even as the incoming majority Senate leader announced his own retirement in 2028.Schumer, 76, announced he would leave his job just days after he won a bid to return as the party\u2019s leader in the Senate, staving off a progressive-backed challenger. The New York senator has been a huge force in American politics for decades, who ",
+   "published": "2026-12-06T18:36:15+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-06T19:05:36.048302+00:00"
+  },
+  {
+   "id": "458366fe3bfe9eb1",
+   "title": "Pair of bipartisan veteran lawmakers expresses concern over Trump defense spending ask",
+   "url": "https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending/",
+   "summary": "Sen. Joni Ernst (R-Iowa) and Rep. Jason Crow (D-Colo.), both veterans, expressed concerns with a defense spending request from the Trump administration. \u201cThe president hasn't made the case to the American people. And there are people who want more defense spending, but they want it spent on the right things, smart defense,\u201d Crow told \u201cFox...",
+   "published": "2026-12-06T18:20:36+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-06T19:05:37.228792+00:00"
+  },
+  {
+   "id": "15dd7353ff7a9751",
+   "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran",
+   "url": "https://www.pbs.org/newshour/world/cia-chief-says-russia-wont-end-ukraine-war-this-winter-touts-trumps-strategic-patience-on-iran",
+   "summary": "In a rare, wide-ranging interview, the American spy chief said he personally delivered a warning of military action from Trump to Cuba's leaders, noted that U.S. intelligence knows exactly what Iran is doing with its nuclear program and revealed that he doesn't trust the word of the leaders of the nation's top adversaries.",
+   "published": "2026-12-06T17:52:24+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-06T19:05:37.555160+00:00"
+  },
+  {
+   "id": "c3ec5a5cddd2c506",
+   "title": "Incoming press secretary Mike Waltz vows to bring \u2018fighter\u2019 mentality to briefing room",
+   "url": "https://www.foxnews.com/media/incoming-press-secretary-mike-waltz-vows-bring-fighter-mentality-press-briefing-room",
+   "summary": "Mike Waltz says Trump wants a fighter in the White House briefing room as he compares handling reporters to confronting North Korea, Iran and terrorists.",
+   "published": "2026-12-06T17:22:06+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-06T19:05:35.238270+00:00"
+  },
+  {
+   "id": "48c9564070f12b34",
+   "title": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
+   "url": "https://www.pbs.org/newshour/politics/mike-waltz-vows-to-be-a-fighter-for-trump-as-the-next-press-secretary",
+   "summary": "Waltz, speaking at the Reagan National Defense Forum, said his time in Congress and the United Nations has prepared him for a job that will make him one of the most visible representatives of a president who is facing promises of intense scrutiny from a new Congress controlled by Democrats.",
+   "published": "2026-12-06T17:08:54+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-06T19:05:37.555167+00:00"
+  },
+  {
+   "id": "b6642fb930d5b4f5",
+   "title": "ICC\u2019s trial of Trump ally reverberates in US war on suspected narco-boats",
+   "url": "https://thehill.com/policy/international/6259445-trump-duterte-icc-trial-impact/",
+   "summary": "President Trump once praised former Philippine President Rodrigo Duterte as doing an \u201cunbelievable job\u201d in his deadly campaign against suspected drug traffickers. The International Criminal Court (ICC) has labeled Duterte\u2019s actions as crimes against humanity, with an estimated 30,000 victims of murder and attempted murder. As his trial begins this week in the Hague, legal...",
+   "published": "2026-12-06T17:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-06T19:05:37.228826+00:00"
+  },
+  {
+   "id": "cdc244d60ee10660",
+   "title": "Waltz: Idea that Trump hasn't been tough on Russia 'kind of ridiculous'",
+   "url": "https://thehill.com/policy/international/6262044-waltz-trump-russia-ukraine-war/",
+   "summary": "Mike Waltz, the soon-to-be White House press secretary, pushed back against the idea that President Trump \u201chasn't been tough on Russia,\u201d despite the president\u2019s historic coziness with Moscow. \u201cThis notion that President Trump hasn't been tough on Russia, but also trying to end this war, is kind of ridiculous,\u201d Waltz, the U.S. ambassador to the...",
+   "published": "2026-12-06T16:44:45+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-06T19:05:37.228856+00:00"
+  },
+  {
+   "id": "8acfe05546521630",
+   "title": "RFK Jr loyalist as acting FDA chief is \u2018bad sign\u2019 for political meddling, experts say",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/fda-sara-brenner-rfk-jr-maha",
+   "summary": "\u2018Maha mom\u2019 Brenner\u2019s appointment is worrisome development for scientific independence, experts sayA loyalist of health secretary Robert F Kennedy Jr is expected to return to the role of acting Food and Drug Administration (FDA) commissioner Monday, an appointment public health and legal experts said was a worrisome development for the agency\u2019s scientific independence.Dr Sara Brenner has spent the last two years as a close adviser to Kennedy and shown a willingness to work on one of his personal priorities: vaccine policy. It is Brenner\u2019s second time in the role, as she served as acting directo",
+   "published": "2026-12-06T14:01:00+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-06T19:05:36.048341+00:00"
+  },
   {
    "id": "f167cb303124ab60",
    "title": "Trump\u2019s former casino town didn\u2019t buy into \u2018defund the police,\u2019 betting on ex-cons to fight crime 5 years on",
@@ -5919,116 +6007,6 @@
    "source_id": "guardian-uspolitics",
    "bias_note": "left-leaning",
    "first_seen": "2026-11-22T20:44:41.013983+00:00"
-  },
-  {
-   "id": "20baa5925c3edf02",
-   "title": "U.S. intelligence chief says Trump's description of Putin as a 'friend' is 'entirely appropriate'",
-   "url": "https://www.pbs.org/newshour/world/u-s-intelligence-chief-says-trumps-description-of-putin-as-a-friend-is-entirely-appropriate",
-   "summary": "Clayton defended comments that Democrats have characterized as a betrayal of American values after Trump met with Putin and Chinese President Xi Jinping for rare three-way talks.",
-   "published": "2026-11-22T18:37:06+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-22T20:44:41.395780+00:00"
-  },
-  {
-   "id": "9262e5fe5f547f12",
-   "title": "Hakeem Jeffries willing to cross political aisle to work on Democrats\u2019 agenda",
-   "url": "https://www.theguardian.com/us-news/2026/nov/22/hakeem-jeffries-democrats-agenda",
-   "summary": "Incoming House speaker says party focused on affordability and fixing \u2018broken\u2019 healthcare and immigration systemsThe incoming US House speaker, Hakeem Jeffries, has said he and his fellow Democrats are focused on affordability, expanding healthcare and fixing the \u201cbroken\u201d immigration system in the country \u2013 and willing to cross the political aisle to do so.Jeffries laid out that agenda in an interview on Sunday with CBS News\u2019s Face the Nation, less than three weeks after Democrats seized control of Congress during the 3 November midterms for the latter half of Donald Trump\u2019s second presidency.",
-   "published": "2026-11-22T18:25:42+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-22T20:44:41.013988+00:00"
-  },
-  {
-   "id": "86b3fcf538a0a0e2",
-   "title": "Scientists are fighting for their halted funds. Trust of Black communities may be harder to win back",
-   "url": "https://www.pbs.org/newshour/health/scientists-are-fighting-for-their-halted-funds-trust-of-black-communities-may-be-harder-to-win-back",
-   "summary": "The study was among broader research into why Black Americans are twice as likely as their white peers to develop Alzheimer's, but the Trump administration abruptly halted it in its final stretch.",
-   "published": "2026-11-22T18:02:55+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-22T18:18:42.801955+00:00"
-  },
-  {
-   "id": "9aa8b431487c9113",
-   "title": "Trump warns of new strikes against Iran after new year, calls negotiators \u2018professional tap dancers\u2019",
-   "url": "https://www.foxnews.com/politics/trump-warns-new-strikes-against-iran-after-new-year-calls-negotiators-professional-tap-dancers",
-   "summary": "",
-   "published": "2026-11-22T17:52:35+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-22T18:18:41.706180+00:00"
-  },
-  {
-   "id": "0b4f0d7826ec3aec",
-   "title": "Director of National Intelligence: Putin is 'not America's friend in Ukraine'",
-   "url": "https://thehill.com/homenews/administration/6235931-clayton-defends-trump-putin-friendship/",
-   "summary": "Director of National Intelligence Jay Clayton defended President Trump\u2019s use of the word \u201cfriend\u201d to describe his relationship with Russian President Vladimir Putin, but drew a distinction between the two leaders\u2019 personal relationship and that of the country\u2019s. In an interview with ABC\u2019s \u201cThis Week,\u201d Clayton told co-anchor Jonathan Karl that the word \u201cfriend\u201d was...",
-   "published": "2026-11-22T17:19:23+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-22T18:18:42.489685+00:00"
-  },
-  {
-   "id": "6e8f4d7d75c90582",
-   "title": "Trump says it would be 'hard' to work with Chuck Schumer: 'He will fail again'",
-   "url": "https://www.foxnews.com/politics/trump-says-hard-work-chuck-schumer-fail-again",
-   "summary": "President Donald Trump says it will be &quot;hard&quot; to work with Chuck Schumer as Senate majority leader, claiming the Democratic leader will &quot;fail again.&quot;",
-   "published": "2026-11-22T17:18:57+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-22T18:18:41.706189+00:00"
-  },
-  {
-   "id": "275fbea67a34dc0f",
-   "title": "Trump hates wind power. A bill he supports may help it get built",
-   "url": "https://thehill.com/policy/energy-environment/6234642-trump-wind-power-permitting-reform/",
-   "summary": "While President Trump vows not to approve wind energy, a bill he could sign into law may have his administration moving these projects forward. Trump has been a longtime opponent of wind energy, calling it \u201cworthless.\" However, he\u2019s also encouraging Congress to approve the Bipartisan American Affordability and Jobs Act (BAAJA), which seeks to help...",
-   "published": "2026-11-22T17:00:00+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-22T18:18:42.489714+00:00"
-  },
-  {
-   "id": "63f7e3fe636b2458",
-   "title": "Clayton says he trusts Trump 'completely' after calling Putin a friend",
-   "url": "https://thehill.com/homenews/administration/6235771-clayton-trusts-trump-putin/",
-   "summary": "Director of National Intelligence Jay Clayton on Sunday said he trusts President Trump \"completely\" after he called Russian President Vladimir Putin, a perceived U.S. adversary, a friend. CNN's Dana Bash on \"State of the Union\" showed Clayton two Truth Social posts from the president referring to Putin and Chinese President Xi Jinping as his friends,...",
-   "published": "2026-11-22T15:48:15+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-22T18:18:42.489737+00:00"
-  },
-  {
-   "id": "483d8f6c1df05f55",
-   "title": "Live updates: Leadership fight ramps up; Clayton calls Trump's trilateral talks 'remarkable'",
-   "url": "https://thehill.com/homenews/administration/6235588-live-updates-congress-leadership-fight-ramps-up/",
-   "summary": "Lawmakers left Capitol Hill and headed home for the Thanksgiving recess this weekend after a jam-packed week of moving bills and confirming appointments, as the 119th Congress comes to a close and Democrats take control of both chambers in the new year. Director of National Intelligence Jay Clayton on Sunday said he trusts President Trump...",
-   "published": "2026-11-22T15:43:23+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-22T18:18:42.489739+00:00"
-  },
-  {
-   "id": "72f09eb75d786607",
-   "title": "Trump says it will be \u2018very hard\u2019 to work with Schumer as Senate majority leader",
-   "url": "https://thehill.com/homenews/administration/6235788-trump-critiques-schumer-senate/",
-   "summary": "President Trump said Sunday that it would be \u201cvery hard\u201d for him to work with Senate Minority Leader Chuck Schumer (D-N.Y.) if he becomes majority leader next year, as the New York Democrat faces a challenge to his leadership post when Democrats take control of the chamber in January. \u201cIt is going to be very...",
-   "published": "2026-11-22T15:19:09+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-22T18:18:42.489741+00:00"
   }
  ]
 }
