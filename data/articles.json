@@ -1,7 +1,106 @@
 {
- "updated": "2026-12-06T21:55:17.958623+00:00",
- "count": 541,
+ "updated": "2026-12-07T03:33:34.488759+00:00",
+ "count": 544,
  "articles": [
+  {
+   "id": "59ca2ae69bcb0f07",
+   "title": "Trump administration using $300M TikTok settlement to fund arch: Report",
+   "url": "https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/",
+   "summary": "The Trump administration is planning to use funds from the $300 million settlement TikTok reached with the Department of Justice (DOJ) to pay for President Trump's triumphal arch and other construction projects across Washington, D.C., according to a new report. The Washington Post on Sunday reported that the plan to channel funds toward the projects...",
+   "published": "2026-12-07T03:03:05+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-07T03:33:33.489412+00:00"
+  },
+  {
+   "id": "17cc4c8b728c662d",
+   "title": "'Who is the boss, Trump or Putin?' Zelenskyy dares Russian leader to meet him after G20 snub",
+   "url": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub",
+   "summary": "Volodymyr Zelenskyy dared Vladimir Putin to attend the Florida G20 summit and offered to meet if invited, questioning why President Trump left Ukraine off the guest list.",
+   "published": "2026-12-07T02:47:51+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-07T03:33:32.404377+00:00"
+  },
+  {
+   "id": "040589218361d3af",
+   "title": "'West Wing' actor Timothy Busfield breaks silence after child sex abuse charges dropped",
+   "url": "https://www.foxnews.com/entertainment/west-wing-actor-timothy-busfield-breaks-silence-after-child-sex-abuse-charges-dropped",
+   "summary": "Timothy Busfield says he&apos;s &quot;happy&quot; a judge dismissed the indictment on child sex abuse charges, as his attorney calls the case &quot;fundamentally unsound.&quot;",
+   "published": "2026-12-07T01:37:46+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-07T03:33:32.404419+00:00"
+  },
+  {
+   "id": "fcf71cc8e221c13a",
+   "title": "Trump offers immediate federal intervention in NYC following 42-year-old chef's fatal subway beating",
+   "url": "https://www.foxnews.com/politics/trump-offers-immediate-federal-intervention-nyc-following-42-year-old-chefs-fatal-subway-beating",
+   "summary": "President Donald Trump is offering NYC Mayor Zohran Mamdani immediate federal intervention to address subway crime after a 42-year-old man was beaten to death.",
+   "published": "2026-12-07T01:15:32+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-07T03:33:32.308145+00:00"
+  },
+  {
+   "id": "f9d2afb7d36e8e4b",
+   "title": "Trump blames Fed for \u2018dead\u2019 housing market, demands immediate major rate cut",
+   "url": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/",
+   "summary": "President Trump on Sunday blamed the Federal Reserve for a \u201cdead\u201d housing market and called for an immediate major rate cut ahead of the central bank\u2019s meeting this week, when it is likely to raise its benchmark again to tackle inflation. \u201cU.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT!\u201d Trump...",
+   "published": "2026-12-07T00:33:38+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-07T03:33:33.489423+00:00"
+  },
+  {
+   "id": "4be836117e0b4554",
+   "title": "Ambassador Waltz, Attorney General Blanche Take President Trump\u2019s Winning Record to the Sunday Shows",
+   "url": "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/",
+   "summary": "This morning, UN Ambassador Mike Waltz and Attorney General Todd Blanche took President Trump\u2019s historic record straight to the American people on the Sunday shows. Ambassador Waltz spoke about his recent appointment as Press Secretary and laid out how this Administration is bringing industry home and showing strength abroad. Attorney General Blanche made clear that [&#8230;]\nThe post Ambassador Waltz, Attorney General Blanche Take President Trump\u2019s Winning Record to the Sunday Shows appeared first on The White House.",
+   "published": "2026-12-06T23:41:50+00:00",
+   "source": "WhiteHouse.gov News",
+   "source_id": "whitehouse",
+   "bias_note": "official/primary-source",
+   "first_seen": "2026-12-07T03:33:32.655916+00:00"
+  },
+  {
+   "id": "61a0c2021cc5bf2a",
+   "title": "Ex-Raptors forward Jontay Porter admits betting $500 million, rigging his own NBA props for mafia creditors",
+   "url": "https://www.foxnews.com/outkick-sports/ex-raptors-forward-jontay-porter-admits-betting-500-million-rigging-nba-props-mafia-creditors",
+   "summary": "Jontay Porter told &quot;60 Minutes&quot; he bet roughly $500 million, fueling debts to mob creditors and a wire fraud conviction tied to fixed Raptors player props.",
+   "published": "2026-12-06T23:37:25+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-07T03:33:32.404469+00:00"
+  },
+  {
+   "id": "e3dd6cf31917d013",
+   "title": "Rubio quietly aligns with China hawks as Nvidia scandal splits Trump World",
+   "url": "https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/",
+   "summary": "Secretary of State Marco Rubio is striking a delicate balance between his China hawk roots and loyalty to the Trump administration as the scandal surrounding Nvidia CEO Jensen Huang sharply divides the president and Republicans in Congress.   Rubio commissioned the memo that alerted President Trump to the potential risks of Jensen Huang\u2019s close relationship with...",
+   "published": "2026-12-06T22:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-07T03:33:33.489484+00:00"
+  },
+  {
+   "id": "cd9d17422c6ac48e",
+   "title": "The Hitchhiker\u2019s Guide to how Schumer\u2019s retirement is really about Ocasio-Cortez",
+   "url": "https://www.foxnews.com/politics/hitchhikers-guide-how-schumers-retirement-really-about-ocasio-cortez",
+   "summary": "Chuck Schumer&apos;s retirement sets up a 2028 dilemma for Alexandria Ocasio-Cortez: run for his New York Senate seat or launch a White House bid.",
+   "published": "2026-12-06T21:50:49+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-07T03:33:32.308161+00:00"
+  },
   {
    "id": "d739efd6d575daa0",
    "title": "Zelensky questions G20 exclusion: 'Who is the boss, Trump or Putin?'",
@@ -5886,72 +5985,6 @@
    "source_id": "propublica",
    "bias_note": "investigative",
    "first_seen": "2026-11-23T14:47:32.067398+00:00"
-  },
-  {
-   "id": "50401644216751b1",
-   "title": "Trump's Thanksgiving turkeys arrive at luxury DC hotel as Americans vote on their names",
-   "url": "https://www.foxnews.com/politics/trumps-thanksgiving-turkeys-arrive-luxury-dc-hotel-americans-vote-names",
-   "summary": "Two turkeys raised on a West Virginia farm strutted a red carpet at the Willard InterContinental Washington, D.C., ahead of Tuesday&apos;s pardon.",
-   "published": "2026-11-23T02:48:57+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-23T14:47:29.751741+00:00"
-  },
-  {
-   "id": "e2be825e0d55bb5f",
-   "title": "Trump hosts third crypto gala for meme coin amid conflict of interest outcry",
-   "url": "https://www.theguardian.com/us-news/2026/nov/22/trump-cryptocurrency-gala-meme-coin",
-   "summary": "Virginia dinner comes as Democrats accuse president of improperly profiting from his cryptocurrency venturesDonald Trump is scheduled to headline his third cryptocurrency gala on \u2060Sunday night at his \u200bcountry club in Virginia, rewarding top holders of his own meme coin as Democrats accuse the president of improperly profiting from his crypto ventures.The dinner, set to take place at the Trump National Golf Club in Sterling, Virginia, will include meet-and-greets with Trump supporters including the boxing champion Floyd Mayweather, Shark Tank investor Kevin O\u2019Leary, NBA champion Tristan Thompso",
-   "published": "2026-11-23T00:31:31+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-23T02:51:42.624836+00:00"
-  },
-  {
-   "id": "cd04c6f477f554eb",
-   "title": "Trump says Iran unleashed missile, drone surge after midterms",
-   "url": "https://www.foxnews.com/world/trump-says-iran-unleashed-missile-drone-surge-after-midterms",
-   "summary": "President Donald Trump says Iran launched more missiles and drones over the past week than at any point in over a year, and all were knocked down with no damage.",
-   "published": "2026-11-22T23:33:06+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-23T02:51:41.839167+00:00"
-  },
-  {
-   "id": "5e1c746cff1fe406",
-   "title": "Trump dares Iran to breach US port blockade as Tehran reportedly readies 14 oil tankers",
-   "url": "https://www.foxnews.com/world/trump-dares-iran-breach-us-port-blockade-tehran-reportedly-readies-14-oil-tankers",
-   "summary": "Iran reportedly positioned 14 tankers at Kharg Island to breach the U.S. blockade, as President Donald Trump dared Tehran to test American naval forces in the Gulf.",
-   "published": "2026-11-22T22:43:24+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-23T02:51:41.839189+00:00"
-  },
-  {
-   "id": "0c0d08d135ec1c19",
-   "title": "Tehran threatens to 'break legs' as 'Trump corridor' prepares to launch on Iran's border",
-   "url": "https://www.foxnews.com/world/tehran-threatens-break-legs-trump-corridor-prepares-launch-irans-border",
-   "summary": "Armenia launches the U.S.-backed Trump Route corridor despite Iran&apos;s stark warning it would &quot;break their legs&quot; if Trump crossed its red line.",
-   "published": "2026-11-22T22:13:15+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-23T02:51:41.839206+00:00"
-  },
-  {
-   "id": "6d237cbadb79f401",
-   "title": "Abdul El-Sayed doubles down on \u2018TrumpCare\u2019 health plan, urging president to \u2018get it done\u2019",
-   "url": "https://www.theguardian.com/us-news/2026/nov/22/abdul-el-sayed-trump-care-health-proposal-name",
-   "summary": "Democratic senator-elect reiterates suggestion to rename Medicare for All after Trump if president allows bill to passMichigan US senator-elect Abdul El-Sayed on Sunday doubled down on naming healthcare reform legislation after Donald Trump as long as it meant the president would not impede its passage.\u201cIf he\u2019s open to the conversation, I am open to it, too,\u201d El-Sayed said of Trump on Sunday. \u201cIf the president is opening to signing that bill, let\u2019s get it done.\u201d Continue reading...",
-   "published": "2026-11-22T22:01:17+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-23T02:51:42.624850+00:00"
   }
  ]
 }
