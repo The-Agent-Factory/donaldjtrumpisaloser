@@ -1,7 +1,161 @@
 {
- "updated": "2026-12-08T18:39:52.248687+00:00",
- "count": 529,
+ "updated": "2026-12-08T22:15:07.707175+00:00",
+ "count": 533,
  "articles": [
+  {
+   "id": "b1b562faac82841f",
+   "title": "Ocasio-Cortez crushes dreams of progressives with Senate decision",
+   "url": "https://thehill.com/homenews/campaign/6267137-democrats-react-aoc-presidential-exit/",
+   "summary": "Progressive dreams of capturing the White House in 2028 were upended Tuesday when Rep. Alexandria Ocasio-Cortez (D-N.Y.) announced she would run for the Senate, leaving many on the left stunned, deeply disappointed and scrambling for a new presidential standard-bearer.\u00a0 For months, progressives had envisioned the New York congresswoman as the candidate who could carry their...",
+   "published": "2026-12-08T21:33:15+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T22:15:06.968561+00:00"
+  },
+  {
+   "id": "9e95cb37d4568ba9",
+   "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children\u2019s National Hospital",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
+   "summary": "First Lady Melania Trump visited Children\u2019s National Hospital in Washington DC today, continuing her annual holiday tradition. She spent time with children in the Cardiac Intensive Care Unit and offered support and encouragement to their families. First Lady Melania Trump said, \u201cAcross America, families whose children are receiving medical care during the holiday season place [&#8230;]\nThe post First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children\u2019s National Hospital appeared first on The White House.",
+   "published": "2026-12-08T21:31:59+00:00",
+   "source": "WhiteHouse.gov News",
+   "source_id": "whitehouse",
+   "bias_note": "official/primary-source",
+   "first_seen": "2026-12-08T22:15:06.490372+00:00"
+  },
+  {
+   "id": "f4398ee51a7b7cb5",
+   "title": "AOC\u2019s Senate bid has the progressive left scrambling",
+   "url": "https://www.politico.com/news/2026/12/08/alexandria-ocasio-cortez-progressive-scramble-01199440",
+   "summary": "Her absence has kicked off a search to find another big progressive name. It's also reshaping how other potential White House candidates are approaching their bids.",
+   "published": "2026-12-08T21:26:50+00:00",
+   "source": "Politico",
+   "source_id": "politico",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T22:15:06.890829+00:00"
+  },
+  {
+   "id": "8810743ec5e97762",
+   "title": "Johnson on Trump using TikTok settlement for arch: 'I have not seen that'",
+   "url": "https://thehill.com/homenews/administration/6267126-trump-tiktok-settlement-arch/",
+   "summary": "House Speaker Mike Johnson (R-La.) said that he wasn't aware that President Trump is using funds from a settlement with TikTok toward the construction of his triumphal arch. \u201cAre you okay with the White House using three hundred million dollars of this TikTok settlement money to pay for the president's beautification projects around D.C.?\u201d CNN\u2019s...",
+   "published": "2026-12-08T21:20:45+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T22:15:06.968583+00:00"
+  },
+  {
+   "id": "eb4d435fcafffe57",
+   "title": "Steven Cheung to step down as Trump\u2019s White House communications director",
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
+   "summary": "Cheung, who had similar role in Trump\u2019s 2024 campaign, says he will focus on \u2018private sector and outside projects\u2019Steven Cheung, the White House communications director and one of Donald Trump\u2019s key allies, has said that he is leaving the administration.Cheung, who has been in Trump\u2019s orbit since his 2016 presidential run, was also the communications director for his 2024 campaign. He also served as a White House staffer during Trump\u2019s term in office. Continue reading...",
+   "published": "2026-12-08T21:08:57+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-08T22:15:06.804244+00:00"
+  },
+  {
+   "id": "3222e52a5cd07ea3",
+   "title": "Obama recounts 2015 warning from Musk on AI",
+   "url": "https://thehill.com/policy/technology/6266903-obama-remembers-musk-ai-warning/",
+   "summary": "Former President Obama said that tech mogul Elon Musk warned him about artificial intelligence (AI) a little over a decade ago during a White House discussion. \u201cIn 2015, Elon Musk calls, and this is obviously pre-MAGA, pre-DOGE Elon. This is SpaceX and Tesla and clean energy Elon,\u201d Obama told The New York Times\u2019s Ezra Klein...",
+   "published": "2026-12-08T20:42:24+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T22:15:06.968618+00:00"
+  },
+  {
+   "id": "eb30c35f3b250c80",
+   "title": "LISTEN LIVE: Supreme Court considers 3rd-country deportations under Trump",
+   "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump",
+   "summary": "About 30,000 people have been deported to countries other than their own since President Donald Trump returned to the White House last year. The Supreme Court is set to hear arguments Wednesday on the practice, which is a key piece of his administration's deportation strategy.",
+   "published": "2026-12-08T20:38:29+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T22:15:07.273967+00:00"
+  },
+  {
+   "id": "88f3d606dacf198d",
+   "title": "Obama judge with long history of Trump rulings halts release of more USAID files",
+   "url": "https://www.foxnews.com/politics/obama-judge-long-history-trump-rulings-halts-release-more-usaid-files",
+   "summary": "Judge Amit P. Mehta, rebuked by the Supreme Court in President Donald Trump&apos;s records fight, issued an emergency order pausing USAID file releases.",
+   "published": "2026-12-08T20:35:09+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-08T22:15:06.360006+00:00"
+  },
+  {
+   "id": "f607892ea3778848",
+   "title": "Trump assistant Natalie Harp faces scrutiny over cancer claims in new report",
+   "url": "https://www.theguardian.com/us-news/2026/dec/08/trump-assistant-natalie-harp-medical-history-claims",
+   "summary": "President\u2019s close aide has claimed diagnoses of leukemia and bone cancer, and said Right to Try Act saved her lifeNatalie Harp, Donald Trump\u2019s executive assistant, is facing renewed scrutiny following allegations that her past accounts of her medical history and cancer diagnosis are \u201cinconsistent\u201d and \u201ccontradictory\u201d.The accusations were outlined in a report published in New York Magazine on Monday, which examined Harp\u2019s statements over the years about her health and the role Trump\u2019s policies may have played in her treatment. Continue reading...",
+   "published": "2026-12-08T20:28:57+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-08T22:15:06.804253+00:00"
+  },
+  {
+   "id": "b33341dfffc05c62",
+   "title": "Trump declares 2009 Fort Hood shooting an 'Act of Terrorism,' updates death toll to 14",
+   "url": "https://www.foxnews.com/politics/trump-declares-2009-fort-hood-shooting-act-terrorism-updates-death-toll-14",
+   "summary": "President Donald Trump announced on Truth Social Tuesday afternoon that he is declaring the Nov. 5, 2009, Fort Hood shooting an &quot;Act of Terrorism.&quot;",
+   "published": "2026-12-08T20:28:16+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-08T22:15:06.360015+00:00"
+  },
+  {
+   "id": "bfc5f105e7f0eefb",
+   "title": "Warren blasts 'risky' Labor Department rule on retirement accounts",
+   "url": "https://thehill.com/homenews/senate/6266755-warren-slams-labor-department-rule/",
+   "summary": "Sen. Elizabeth Warren (D-Mass.) on Tuesday slammed the Trump administration for opening up 401(k) accounts to alternative investments. Warren said in a statement the administration \u201cgranted private equity billionaires their greatest wish: access to Americans\u2019 retirement accounts,\u201d in the form of a final rule from the Department of Labor (DOL). \u201cNow, private equity\u2019s risky investment...",
+   "published": "2026-12-08T20:07:33+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T22:15:06.968673+00:00"
+  },
+  {
+   "id": "f4cc877083d96329",
+   "title": "Watch live: Blanche, Mullin detail crackdown on drug cartels",
+   "url": "https://thehill.com/homenews/administration/6266605-blanche-mullin-operation-hydra-houston-conference/",
+   "summary": "Attorney General Todd Blanche and Homeland Security Secretary Markwayne Mullin will speak with reporters in Houston on Tuesday afternoon to highlight the Trump administration\u2019s efforts to disrupt drug cartel operations. The officials are expected to detail the latest developments in Operation Hydra, a federal initiative targeting international supply chains used to manufacture and distribute illicit...",
+   "published": "2026-12-08T20:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T22:15:06.968678+00:00"
+  },
+  {
+   "id": "30fa879e99c12037",
+   "title": "Steven Cheung to leave White House for private sector at start of new year",
+   "url": "https://www.foxnews.com/politics/steven-cheung-leave-white-house-private-sector-start-new-year",
+   "summary": "Longtime Trump aide and White House Communications Director Steven Cheung announced on X that he is stepping down at the beginning of the new year to pursue outside projects in the private sector",
+   "published": "2026-12-08T19:33:10+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-08T22:15:06.360036+00:00"
+  },
+  {
+   "id": "64d19c4ed1d77f7d",
+   "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children\u2019s National Hospital",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
+   "summary": "First Lady Melania Trump visited Children\u2019s National Hospital in Washington, DC, today, continuing her annual holiday tradition as First Lady bringing Christmas cheer to young patients and their families. Mrs. Trump spent time with children receiving care in the hospital\u2019s Cardiac Intensive Care Unit, sharing in the spirit of the season with patients and their [&#8230;]\nThe post First Lady Melania Trump Continues Holiday Tradition with Visit to Children\u2019s National Hospital appeared first on The White House.",
+   "published": "2026-12-08T19:27:48+00:00",
+   "source": "WhiteHouse.gov News",
+   "source_id": "whitehouse",
+   "bias_note": "official/primary-source",
+   "first_seen": "2026-12-08T22:15:06.490380+00:00"
+  },
   {
    "id": "6295d74c8463a956",
    "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
@@ -265,6 +419,17 @@
    "source_id": "abc-politics",
    "bias_note": "center",
    "first_seen": "2026-12-08T18:39:51.965911+00:00"
+  },
+  {
+   "id": "47ff4a5877b0badc",
+   "title": "A presidential serenade in a sports arena: Trump appears at a Kennedy Center Honors like no other",
+   "url": "https://www.theguardian.com/culture/2026/dec/08/a-presidential-serenade-in-a-sports-arena-trump-appears-at-a-kennedy-center-honors-like-no-other",
+   "summary": "Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell receive their congratulations while the Kennedy Center itself lies empty and fenced off On his first tour of the John F Kennedy Center for the Performing Arts in Washington last year, Donald Trump promised \u201cwe\u2019re going to make a lot of changes\u201d and \u201cwe\u2019re going to make it great, just like we\u2019re going to make the country great\u201d.The US president certainly delivered change. First artists fled the Kennedy Center. Then audiences fled the Kennedy Center. And on Monday even the prestigious Kennedy Center Honors fled the Kennedy Ce",
+   "published": "2026-12-08T06:51:54+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-08T22:15:06.804340+00:00"
   },
   {
    "id": "6f2ded75550d0c9a",
@@ -5699,127 +5864,6 @@
    "source_id": "foxnews-latest",
    "bias_note": "right-leaning",
    "first_seen": "2026-11-25T00:49:26.453991+00:00"
-  },
-  {
-   "id": "ffb20ae15e7cb03e",
-   "title": "Jennings: Talarico, Colom should run for White House",
-   "url": "https://thehill.com/homenews/campaign/6241202-scott-jennings-urges-talarico-colom/",
-   "summary": "Political commentator Scott Jennings encouraged Democratic Sens.-elect James Talarico (Texas) and Scott Colom (Miss.) to run for president, as speculation rises about possible 2028 candidates. \u201cYou want Scott\u2019s political consulting? I\u2019ll give you some. If I were Talarico or especially the guy in Mississippi, Colom \u2026 I would just go ahead and run for president,\u201d...",
-   "published": "2026-11-24T21:59:47+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-25T00:49:27.079263+00:00"
-  },
-  {
-   "id": "90d0d2dd7fd17b91",
-   "title": "Obama judge's Omar warrant unsealing directly contradicts his own decision in Trump case, DOJ says",
-   "url": "https://www.foxnews.com/politics/obama-judges-omar-warrant-unsealing-directly-contradicts-his-own-decision-trump-case",
-   "summary": "Justice Department lawyers say Judge James Boasberg contradicted his ruling by unsealing search warrant records in Rep. Ilhan Omar&apos;s Washington, D.C. case.",
-   "published": "2026-11-24T21:45:21+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-25T00:49:26.415833+00:00"
-  },
-  {
-   "id": "dcd44121797bbe77",
-   "title": "Trump pauses turkey pardon to salute US troops guarding Strait of Hormuz: 'Watch over and protect'",
-   "url": "https://www.foxnews.com/politics/trump-pauses-turkey-pardon-salute-us-troops-guarding-strait-hormuz-watch-over-protect",
-   "summary": "President Donald Trump paused the White House turkey pardon to thank U.S. troops enforcing what he called the greatest naval blockade against Iran.",
-   "published": "2026-11-24T21:29:14+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-25T00:49:26.415841+00:00"
-  },
-  {
-   "id": "03242b7fd138a8b4",
-   "title": "DOJ apologizes to House\u2019s top lawyer for dispute about Omar home search",
-   "url": "https://thehill.com/regulation/court-battles/6241076-doj-apologizes-house-lawyer-berry/",
-   "summary": "The Department of Justice (DOJ) apologized to the House\u2019s top lawyer, Matthew Berry, for claims he sided with the Trump administration as it sought to obtain a warrant to search Rep. Ilhan Omar\u2019s (D-Minn.) home, according to new court filings. DOJ prosecutors previously stated in filings to a federal judge that Berry \u201crefused to be...",
-   "published": "2026-11-24T21:23:36+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-25T00:49:27.079289+00:00"
-  },
-  {
-   "id": "b80586171f037f98",
-   "title": "Trump cautions Thanksgiving travelers about  'antiquated' air traffic control system",
-   "url": "https://thehill.com/homenews/administration/6240880-thanksgiving-travel-faa-groundstop/",
-   "summary": "President Trump warned travelers of \u201cslow motion\u201d air traffic on Tuesday ahead of the Thanksgiving holiday week.  \u201cFor those traveling on the roads this holiday season, as you know, we have a very antiquated system, and we're going to rebuild it for the airports,\u201d Trump said, speaking at the annual White House turkey pardoning ceremony.\u00a0...",
-   "published": "2026-11-24T20:31:45+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-24T21:01:09.471817+00:00"
-  },
-  {
-   "id": "99505fadfe658849",
-   "title": "Stephen A Smith's anti-White commentary exposes his fraudulence | BOBBY BURACK",
-   "url": "https://www.foxnews.com/outkick-sports/stephen-smith-anti-white-commentary-exposes-fraudulence-bobby-burack",
-   "summary": "Stephen A. Smith tells Clay Travis he won&apos;t apologize for rooting for Black athletes, his fourth defense of his Los Angeles Lakers remarks in four weeks.",
-   "published": "2026-11-24T20:25:59+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-24T21:01:07.516398+00:00"
-  },
-  {
-   "id": "e7dc1b8d905ad325",
-   "title": "Democrat Victoria Broderick unseats eight-term Republican incumbent in Tennessee to win election",
-   "url": "https://www.theguardian.com/us-news/2026/nov/24/democrat-victoria-broderick-election-win-tennesee-midterms",
-   "summary": "Victory expands Democrats\u2019 House majority, its largest advantage in three decadesDemocrat Victoria Broderick has won Tennessee\u2019s fourth congressional district, unseating eight-term Republican incumbent Scott DesJarlais in one of the biggest House upsets of the cycle. The victory expands Democrats\u2019 historic House majority in the 120th Congress to 259 seats, the party\u2019s largest advantage in three decades, and flips a seat that Donald Trump carried by more than 20 points in 2024.Broderick, 34, a former technology and logistics professional who previously ran for Congress in 2024, told the Guardia",
-   "published": "2026-11-24T20:20:24+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-24T21:01:07.744037+00:00"
-  },
-  {
-   "id": "4772a9f7221f16b7",
-   "title": "Live updates: Huang's Nvidia return faces backlash; Iowa governor backs Army's lead detonation date",
-   "url": "https://thehill.com/homenews/administration/6238916-live-updates-jensen-huang-nvidia-donald-trump-administration-reconciliation-spending-bill-debate/",
-   "summary": "Lawmakers have expressed frustration with the Trump administration Tuesday following Nvidia co-founder Jensen Huang's reinstatement as the company\u2019s CEO \u2014 a dramatic reversal by the chipmaker\u2019s board following his resignation amid an affair scandal involving an alleged Chinese spy. Huang returned to the company\u2019s headquarters Monday to cheers from employees. He vowed, in a video...",
-   "published": "2026-11-24T19:57:38+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-24T21:01:09.471846+00:00"
-  },
-  {
-   "id": "9885a3e4ebbd5f6d",
-   "title": "Leavitt chides Ms. Rachel over visit with children in immigration court",
-   "url": "https://thehill.com/blogs/in-the-know/6240550-leavitt-ms-rachel-lander-new-york-immigration-court/",
-   "summary": "Former White House press secretary Karoline Leavitt on Tuesday chided YouTube children\u2019s creator Ms. Rachel for meeting with families and children facing deportation at a federal youth immigration court in Lower Manhattan in New York City. \"If Ms. Rachel truly cares about all children, she should visit the Angel Family kids who lost their mom...",
-   "published": "2026-11-24T19:56:06+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-24T21:01:09.471851+00:00"
-  },
-  {
-   "id": "7309aaac92009118",
-   "title": "Schumer slams Trump for circumventing process in picking government watchdog head",
-   "url": "https://thehill.com/homenews/senate/6240637-chuck-schumer-eric-ueland-gao-criticism/",
-   "summary": "Senate Democratic Leader Chuck Schumer (N.Y.) on Tuesday slammed President Trump for not consulting with Democrats on Capitol Hill in nominating Eric Ueland to serve a 15-year term as comptroller general and head of the Government Accountability Office (GAO). \u201cNo president should get to pick the person who polices their power,\" Schumer said in a...",
-   "published": "2026-11-24T19:45:52+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-24T21:01:09.471866+00:00"
-  },
-  {
-   "id": "3b7d129e209a0d28",
-   "title": "Zelensky seeks reinforcements from Democrats if Trump's diplomacy falters",
-   "url": "https://thehill.com/policy/international/6240565-zelensky-seeks-democratic-reinforcements/",
-   "summary": "Ukrainian President Volodymyr Zelensky is seeking reinforcement against his country\u2019s conflict with Russia from Democrats in the new year if President Trump\u2019s diplomacy falters.\u00a0 Zelensky has been vocal about pursuing tougher sanctions against Russia but asked Ukrainian allies to \u201ccover our needs for at least the whole of December\u201d in an interview with Bloomberg on...",
-   "published": "2026-11-24T19:35:47+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-24T21:01:09.471880+00:00"
   }
  ]
 }
