@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-08T00:22:36.401584+00:00",
- "count": 533,
+ "updated": "2026-12-08T05:06:16.457549+00:00",
+ "count": 540,
  "articles": [
+  {
+   "id": "6f2ded75550d0c9a",
+   "title": "Trump calls Liang Jie Cai's killer an 'animal' who should 'pay a much bigger price'",
+   "url": "https://thehill.com/homenews/administration/6264907-trump-calls-subway-attacker-animal/",
+   "summary": "President Trump called the three killers of a Chinese immigrant, who died after being brutally attacked on a Brooklyn subway platform in November, an \u201canimal\u201d who should \u201cpay a much bigger price\u201d after Brooklyn prosecutors announced they would be pursuing upgraded murder charges. \u201cI think it's terrible. I think it's terrible. I think it's really...",
+   "published": "2026-12-08T04:26:14+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T05:06:15.701265+00:00"
+  },
+  {
+   "id": "dd20c21aac1ff469",
+   "title": "Trump attends first Kennedy Center Honors held at different venue",
+   "url": "https://thehill.com/homenews/6264914-trump-attends-kennedy-center-honors/",
+   "summary": "President Trump attended the 49th Kennedy Center Honors on Monday, marking the first time in history the event was not hosted at the venue bearing its name.\u00a0 Unlike last year, Trump did not host the annual event but walked the red carpet with first lady Melania Trump.\u00a0 The awards come at a tumultuous time for...",
+   "published": "2026-12-08T04:20:32+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T05:06:15.701273+00:00"
+  },
+  {
+   "id": "8f6031d48900bae3",
+   "title": "Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'",
+   "url": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
+   "summary": "Speaking at the Kennedy Center Honors, President Trump demanded &quot;retribution&quot; after prosecutors upgraded charges to murder in the fatal NYC subway beating of chef Jie Cai &quot;Jacky&quot; Liang.",
+   "published": "2026-12-08T03:06:44+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-08T05:06:15.070034+00:00"
+  },
+  {
+   "id": "a5cbb38db4cdae20",
+   "title": "Former Amazon employee admits to bilking company out of $24M in major embezzlement scheme",
+   "url": "https://www.foxnews.com/us/former-amazon-employee-admits-bilking-company-24m-major-embezzlement-scheme",
+   "summary": "Federal prosecutors say Brian Flanagan of Redondo Beach, California, used shell companies to defraud Amazon and spent the proceeds on gambling and options trading.",
+   "published": "2026-12-08T03:01:06+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-08T05:06:15.107203+00:00"
+  },
+  {
+   "id": "cc95abddd4834ca5",
+   "title": "Federal judge blocks Trump from releasing more unredacted USAID documents",
+   "url": "https://thehill.com/regulation/court-battles/6264845-federal-judge-blocks-trump-from-releasing-more-unredacted-usaid-documents/",
+   "summary": "A federal judge blocked President Trump and his administration from releasing more unredacted documents related to the now-eliminated U.S. Agency for International Development (USAID). U.S. District Judge Amit Mehta, an Obama-era appointee, asserted in a temporary restraining order that former employees of USAID would \u201csuffer immediate and irreparable harm\u201d with the release of more files,...",
+   "published": "2026-12-08T02:45:49+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T05:06:15.701289+00:00"
+  },
+  {
+   "id": "7a0bc4d8ac354e5b",
+   "title": "Trump says he\u2019s \u2018entitled\u2019 to use TikTok settlement money for triumphal arch",
+   "url": "https://thehill.com/homenews/administration/6264820-trump-tiktok-settlement-arch/",
+   "summary": "President Trump said Monday that he\u2019s \u201centitled\u201d to use the TikTok settlement money for his planned triumphal arch and other D.C. projects. \"I made $10 billion for the country with that, and I'm entitled to use it for the enhancement of Washington and the triumphal arch would be a tremendous enhancement,\" Trump said on the...",
+   "published": "2026-12-08T01:38:06+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T05:06:15.701293+00:00"
+  },
+  {
+   "id": "423ddda289d8a495",
+   "title": "Nigerian president warned of 'unpredictable' Trump at G20 as attacks on Christians mount",
+   "url": "https://www.foxnews.com/world/nigerian-president-warned-unpredictable-trump-g20-attacks-christians-mount",
+   "summary": "Nigerian President Bola Tinubu was warned Trump&apos;s tongue &quot;can be unpredictable&quot; before their first G20 meeting, as CSW reports 90 killed in Plateau state.",
+   "published": "2026-12-08T01:03:14+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-08T05:06:15.107261+00:00"
+  },
+  {
+   "id": "e3d0d66fc9bdecb8",
+   "title": "Blumenthal questions Huang over alleged pay-to-play White House ballroom donation",
+   "url": "https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/",
+   "summary": "Sen. Richard Blumenthal (D-Conn.), the incoming chair of the Senate Permanent Subcommittee on Investigations, announced a probe into whether President Trump granted Nvidia favorable export policies in exchange for the company\u2019s donation to the new White House ballroom. Blumenthal sent a letter to Huang that included records showing Nvidia making two contributions, totaling $25 million,...",
+   "published": "2026-12-08T00:34:15+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T05:06:15.701317+00:00"
+  },
   {
    "id": "9bfb8e4833ba05c7",
    "title": "Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs",
@@ -144,6 +232,17 @@
    "source_id": "npr-politics",
    "bias_note": "center",
    "first_seen": "2026-12-08T00:22:35.199885+00:00"
+  },
+  {
+   "id": "56235f943b2c02f4",
+   "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+   "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+   "summary": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
+   "published": "2026-12-07T21:38:10+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-08T05:06:15.402538+00:00"
   },
   {
    "id": "2313045795721140",
@@ -5842,28 +5941,6 @@
    "source_id": "foxnews-politics",
    "bias_note": "right-leaning",
    "first_seen": "2026-11-24T14:56:07.683212+00:00"
-  },
-  {
-   "id": "4d0ce2ca7f35420e",
-   "title": "Trump targets Newsom and Democrats in Justice Department speech focused on violent crime",
-   "url": "https://abcnews.com/Politics/wireStory/trump-targets-newsom-democrats-justice-department-speech-focused-138377258",
-   "summary": "President Donald Trump has condemned California Governor Gavin Newsom's decision to commute hundreds of death sentences",
-   "published": "2026-11-24T03:08:56+00:00",
-   "source": "ABC News Politics",
-   "source_id": "abc-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-24T14:56:09.842387+00:00"
-  },
-  {
-   "id": "1da81273e6aee8d7",
-   "title": "Trump urges justice department to speed up federal executions in dig at Gavin Newsom",
-   "url": "https://www.theguardian.com/us-news/2026/nov/23/trump-justice-department-federal-executions-gavin-newsom",
-   "summary": "President, in partisan speech, targeted California governor\u2019s decision to commute death sentences of 548 prisonersDonald Trump on Monday urged the Department of Justice to speed up federal executions, in a partisan speech that targeted the California governor\u2019s decision to spare the lives of all prisoners on death row in the state.Speaking at the justice department, Trump assailed Gavin Newsom, a frequent Democratic critic who is considering a White House bid, and ordered the attorney general to expedite federal executions despite a recent outcry over a series of botched executions. Continue r",
-   "published": "2026-11-24T01:55:36+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-24T02:55:29.959071+00:00"
   }
  ]
 }
