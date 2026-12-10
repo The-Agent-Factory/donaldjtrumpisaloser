@@ -1,7 +1,150 @@
 {
- "updated": "2026-12-10T01:20:16.450835+00:00",
- "count": 542,
+ "updated": "2026-12-10T10:28:17.240562+00:00",
+ "count": 550,
  "articles": [
+  {
+   "id": "355b10a9bed983cb",
+   "title": "Rubio deputy teams up with Trump\u2019s economic lieutenant in push to oust DEI from iconic American art museum",
+   "url": "https://www.foxnews.com/politics/rubio-deputy-teams-trump-economic-lieutenant-push-oust-dei-iconic-american-art-museum",
+   "summary": "Sarah Rogers says she and Scott Bessent are steering the National Gallery of Art toward &quot;artistic excellence&quot; and away from DEI ahead of America 250.",
+   "published": "2026-12-10T10:00:11+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-10T10:28:15.521609+00:00"
+  },
+  {
+   "id": "01eabbc8a9f280ea",
+   "title": "Republicans say \u2018no amnesty.\u2019 We asked them what that means.",
+   "url": "https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863",
+   "summary": "We asked dozens of top Republican lawmakers, former and current Trump administration officials and activists about where they draw the line on future immigration policy.",
+   "published": "2026-12-10T10:00:00+00:00",
+   "source": "Politico",
+   "source_id": "politico",
+   "bias_note": "center",
+   "first_seen": "2026-12-10T10:28:16.339073+00:00"
+  },
+  {
+   "id": "eced69ef2fe4e20b",
+   "title": "A Tartan Suit. A Leather Satchel. I Knew What to Look For on the D.C. Metro. But I Wasn\u2019t Sure Who.",
+   "url": "https://www.propublica.org/article/smithsonian-overhaul-metro-reporting-story",
+   "summary": "The post A Tartan Suit. A Leather Satchel. I Knew What to Look For on the D.C. Metro. But I Wasn\u2019t Sure Who. appeared first on ProPublica.",
+   "published": "2026-12-10T10:00:00+00:00",
+   "source": "ProPublica",
+   "source_id": "propublica",
+   "bias_note": "investigative",
+   "first_seen": "2026-12-10T10:28:16.735398+00:00"
+  },
+  {
+   "id": "5d34e419025dde29",
+   "title": "Trump administration strips American Bar Association's authority to accredit law schools",
+   "url": "https://abcnews.com/Politics/wireStory/trump-administration-strips-american-bar-associations-authority-accredit-138805753",
+   "summary": "The U.S. Department of Education has stripped the American Bar Association&rsquo;s authority to accredit law schools, claiming the organization lacked independence and failed to comply with federal law",
+   "published": "2026-12-10T07:25:57+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-10T10:28:16.951106+00:00"
+  },
+  {
+   "id": "62d46e7053b2e4a8",
+   "title": "Trump invites two Democrats who bucked their party over Israel to White House Hanukkah receptions",
+   "url": "https://abcnews.com/Politics/wireStory/trump-invites-democrats-bucked-party-israel-white-house-138806003",
+   "summary": "President Donald Trump hosted two Democratic lawmakers who he's tried to convince to join the GOP at the White House on Wednesday",
+   "published": "2026-12-10T07:21:13+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-10T10:28:16.951103+00:00"
+  },
+  {
+   "id": "f58fda3c95f852b1",
+   "title": "Trump to be named honorary FBI special agent at Quantico graduation ceremony",
+   "url": "https://www.foxnews.com/politics/trump-named-honorary-fbi-special-agent-quantico-graduation-ceremony",
+   "summary": "President Donald Trump will be named an honorary FBI special agent at Quantico, joining past honorees like George W. Bush and Shaquille O&apos;Neal.",
+   "published": "2026-12-10T06:31:41+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-10T10:28:15.521617+00:00"
+  },
+  {
+   "id": "5f85e7dfdad4d86a",
+   "title": "Gretchen Whitmer shuts the door on presidential bid and explains how she started working with Trump",
+   "url": "https://abcnews.com/Politics/wireStory/gretchen-whitmer-shuts-door-presidential-bid-explains-started-138808198",
+   "summary": "Michigan Gov. Gretchen Whitmer is preparing to step away from the spotlight after two terms often defined by her relationship with President Donald Trump",
+   "published": "2026-12-10T05:25:49+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-10T10:28:16.951097+00:00"
+  },
+  {
+   "id": "317cae313491529f",
+   "title": "Trump rejects calls to take troops out of Iran conflict",
+   "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/",
+   "summary": "President Trump on Wednesday rejected calls to pull U.S. troops out of the Iran war, as Democratic lawmakers seek to include a proposal to defund offensive military operations against Iran as part of a potential deal to fund the government and prevent a shutdown later in the week. \"We\u2019re in the process of winning the...",
+   "published": "2026-12-10T03:50:08+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-10T10:28:16.421985+00:00"
+  },
+  {
+   "id": "f7b1b0bf9c961c42",
+   "title": "Trump honors heroic Israeli plumber who helped save 174 lives in touching Hanukkah celebration",
+   "url": "https://www.foxnews.com/politics/trump-honors-heroic-israeli-plumber-helped-save-174-lives-touching-hanukkah-celebration",
+   "summary": "Israeli plumber Yaniv Hayoun, who helped save 174 lives on Flydubai Flight 1073, got a White House tribute from Donald Trump at the Hanukkah celebration.",
+   "published": "2026-12-10T03:24:16+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-10T10:28:15.521634+00:00"
+  },
+  {
+   "id": "a6838ffe95e146d7",
+   "title": "Spain\u2019s right-wing party vows to end new citizenship law after over 600,000 applications are approved",
+   "url": "https://www.foxnews.com/world/spains-right-wing-party-vows-end-new-citizenship-law-600000-applications-approved",
+   "summary": "Vox vows to repeal Spain&apos;s Democratic Memory Law, alleging fraud in the Grandchildren Law program that approved over 600,000 citizenship applications.",
+   "published": "2026-12-10T02:27:27+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-10T10:28:15.562668+00:00"
+  },
+  {
+   "id": "10ebd932455a200c",
+   "title": "Former Obama aide admits country isn't ready for far-left president after AOC skips 2028 White House race",
+   "url": "https://www.foxnews.com/media/former-obama-aide-admits-country-isnt-ready-far-left-president-after-aoc-skips-2028-white-house-race",
+   "summary": "Obama alumni on &quot;Pod Save America&quot; say the 2028 Democratic nominee will likely be more economically populist yet slightly more culturally conservative.",
+   "published": "2026-12-10T02:08:39+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-10T10:28:15.562681+00:00"
+  },
+  {
+   "id": "b6670e004c0ea8d8",
+   "title": "Republican senator calls decision to convict Trump \u2018the best vote I ever took\u2019 in emotional farewell speech",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/bill-cassidy-trump-impeachment-vote-farewell-speech",
+   "summary": "Bill Cassidy stood by his vote to impeach Trump after the January 6 attack, ultimately costing him his Louisiana Senate seatIn an emotional farewell speech on the Senate floor on Wednesday, Republican senator Bill Cassidy stood unapologetically behind his impeachment vote to convict Donald Trump after the January 6 Capitol attack \u2013 a decision that ultimately cost him his seat \u2013 calling it \u201cthe best vote I ever took in my life\u201d.Earlier this year, Cassidy lost his bid for a third term after the president returned to office and launched a campaign of retribution against Republicans who had crosse",
+   "published": "2026-12-10T01:42:24+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-10T10:28:16.234462+00:00"
+  },
+  {
+   "id": "898de8e5c145c503",
+   "title": "Closed-door hearing in Ilhan Omar case could decide what documents are revealed to public amid investigation",
+   "url": "https://www.foxnews.com/politics/obama-appointed-judge-rules-unsealing-warrant-documents-ilhan-omar-case",
+   "summary": "The Trump DOJ previously accused the Obama-appointed judge of departing from his own precedent in special counsel Jack Smith&apos;s investigation into Trump.",
+   "published": "2026-12-10T01:16:52+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-10T10:28:15.521653+00:00"
+  },
   {
    "id": "24641b9a33354c94",
    "title": "Trump administration removes American Bar Association as official accreditor of law schools",
@@ -5908,61 +6051,6 @@
    "source_id": "thehill",
    "bias_note": "center",
    "first_seen": "2026-11-26T13:57:52.855674+00:00"
-  },
-  {
-   "id": "e972052d7bfca986",
-   "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
-   "url": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
-   "summary": "A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
-   "published": "2026-11-26T05:23:18+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-26T13:57:52.578355+00:00"
-  },
-  {
-   "id": "2c907c668e1d8eff",
-   "title": "Judge sides against Democrats on taxpayer-funded pro-Trump ads",
-   "url": "https://thehill.com/regulation/court-battles/6244361-judge-denies-dnc-ad-challenge/",
-   "summary": "A federal judge sided against the Democratic National Committee (DNC) in their case regarding the administration\u2019s taxpayer-funded pro-President Trump advertisements that played earlier this year, according to new court filings. The DNC previously argued that the ads would affect the outcome of November\u2019s midterm election. A federal judge issued a temporary restraining order that required...",
-   "published": "2026-11-26T03:09:54+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-26T04:11:20.709431+00:00"
-  },
-  {
-   "id": "63f428a0367ce5ac",
-   "title": "FedEx cargo jet overshoots runway at Miami International Airport and stops just short of busy road",
-   "url": "https://www.foxnews.com/us/fedex-cargo-jet-overshoots-runway-miami-international-airport-stops-just-short-busy-road",
-   "summary": "The Federal Aviation Administration issued a ground stop at Miami International Airport after a FedEx cargo jet overran the runway, causing Thanksgiving flight delays.",
-   "published": "2026-11-26T02:46:04+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-26T04:11:20.033010+00:00"
-  },
-  {
-   "id": "01f779c381afdeba",
-   "title": "Netanyahu declares corruption trial has 'fallen apart' after judges question key charges",
-   "url": "https://www.foxnews.com/world/netanyahu-declares-corruption-trial-fallen-apart-judges-question-key-charges",
-   "summary": "Israeli Prime Minister Benjamin Netanyahu declared his corruption trial &quot;fell apart&quot; as judges urged prosecutors to rethink the bribery and fraud cases.",
-   "published": "2026-11-26T02:26:48+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-26T04:11:20.033029+00:00"
-  },
-  {
-   "id": "20924f302da690d7",
-   "title": "Musk appeals $2.6B Twitter fraud verdict: Report",
-   "url": "https://thehill.com/regulation/court-battles/6244265-musk-appeals-twitter-fraud-verdict-report/",
-   "summary": "Elon Musk is asking a federal appeals court to overturn a jury verdict that found he defrauded Twitter shareholders ahead of his $44 billion acquisition of the social media company in 2022 by driving down its stock price. In a brief filed Monday night with the U.S. Court of Appeals for the 9th Circuit, Musk\u2019s...",
-   "published": "2026-11-26T01:31:35+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-26T04:11:20.709460+00:00"
   }
  ]
 }
