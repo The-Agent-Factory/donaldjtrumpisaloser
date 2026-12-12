@@ -1,7 +1,139 @@
 {
- "updated": "2026-12-11T23:39:41.883259+00:00",
- "count": 575,
+ "updated": "2026-12-12T03:59:23.217433+00:00",
+ "count": 587,
  "articles": [
+  {
+   "id": "acd1a726d2a433a2",
+   "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
+   "url": "https://www.foxnews.com/world/members-cuban-regime-turn-trump-safe-passage-official-says-us-intervention-threat",
+   "summary": "Regime members have approached Washington about safe passage as exile offers in Turkey surface for Miguel D\u00edaz-Canel and Ra\u00fal Castro, according to a U.S. official.",
+   "published": "2026-12-12T02:07:09+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T03:59:21.971493+00:00"
+  },
+  {
+   "id": "3f042ab4c3a80934",
+   "title": "US Senate passes short-term measure to avoid government shutdown",
+   "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+   "summary": "Bill continuing government operations until March passed Senate by a bipartisan 82-14 vote after House approved it earlier this weekThe US government narrowly dodged a shutdown on Friday, after the Senate passed a short-term measure that will keep funding flowing for the next three months and hand future spending battles off to the Democrats who will soon take control of Congress.The bill continuing government operations until 19 March passed the Senate by a bipartisan 82-14 vote. The House of Representatives approved the bill on Wednesday, and Donald Trump is expected to quickly sign it. Cont",
+   "published": "2026-12-12T02:00:15+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-12T03:59:22.457466+00:00"
+  },
+  {
+   "id": "40ac931af0a7e05d",
+   "title": "Senate passes bill to avoid government shutdown hours before deadline",
+   "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/",
+   "summary": "The Senate on Friday night approved a stripped-down bill to fund the government until March 19, taking a critical step to avoid a government shutdown only hours before funding was due to lapse at midnight. The Senate\u2019s action sends the stopgap funding measure, which passed the House on Wednesday, to President Trump\u2019s desk. Trump is...",
+   "published": "2026-12-12T01:58:02+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-12T03:59:22.574730+00:00"
+  },
+  {
+   "id": "6d4aac8ba498e076",
+   "title": "Biden jokes: 'I think I'm going to run again'",
+   "url": "https://thehill.com/homenews/campaign/6276382-biden-jokes-2028-presidential-election-run/",
+   "summary": "Former President Biden jokingly said he would run for president again as speculation continues to grow about who is going to be the Democratic Party\u2019s White House pick for 2028. \u201cI think I\u2019m going to run again,\u201d Biden quipped when asked which Democrat he thinks should run for president in 2028 during an impromptu interview...",
+   "published": "2026-12-12T01:35:48+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-12T03:59:22.574741+00:00"
+  },
+  {
+   "id": "84d1a5ab30ac919f",
+   "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
+   "url": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
+   "summary": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an &quot;insult.&quot;",
+   "published": "2026-12-12T00:53:12+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T03:59:21.971523+00:00"
+  },
+  {
+   "id": "41ed040567ff218c",
+   "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
+   "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+   "summary": "Volodymyr Zelenskyy invited President Donald Trump to visit Ukraine after a 50-minute call, hoping he would hear firsthand that Ukrainians seek peace.",
+   "published": "2026-12-12T00:23:59+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T03:59:21.971526+00:00"
+  },
+  {
+   "id": "ceaedc917be53231",
+   "title": "Huffman says ballroom will be a Day 1 issue for Dems",
+   "url": "https://thehill.com/newsletters/energy-environment/6276332-huffman-says-ballroom-will-be-a-day-1-issue-for-dems/",
+   "summary": "{beacon} Energy &#038; Environment Energy &#038; Environment &#8202; The Big Story  Huffman says ballroom will be a Day 1 issue for Dems Rep. Jared Huffman (D-Calif.), who will become the chairman of the House Natural Resources Committee next year, said Friday that Democrats will take on President Trump\u2019s White House ballroom on \u201cday one\u201d of...",
+   "published": "2026-12-12T00:17:59+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-12T03:59:22.574747+00:00"
+  },
+  {
+   "id": "3cbf4aaa21624d16",
+   "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
+   "url": "https://www.foxnews.com/us/family-slain-subway-victim-jacky-liang-arrives-nyc-trump-approves-visas-mamdani-says",
+   "summary": "Jie Cai &quot;Jacky&quot; Liang&apos;s family arrived in New York City from China after Donald Trump approved their U.S. visas, Mayor Zohran Mamdani said Friday.",
+   "published": "2026-12-12T00:10:13+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T03:59:21.971528+00:00"
+  },
+  {
+   "id": "ec68a644cbae61ca",
+   "title": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
+   "url": "https://www.foxnews.com/politics/trump-plays-santa-gives-federal-workers-early-christmas-present-executive-order",
+   "summary": "President Donald Trump&apos;s executive order gives federal workers a four-day Christmas weekend, closing agencies Dec. 24 with OPM handling pay and leave.",
+   "published": "2026-12-12T00:00:30+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T03:59:21.917023+00:00"
+  },
+  {
+   "id": "43da4eb01ac01ae3",
+   "title": "Democrats ran on affordability. How much can they do to actually bring costs down?",
+   "url": "https://www.pbs.org/newshour/politics/democrats-ran-on-affordability-how-much-can-they-do-to-actually-bring-costs-down",
+   "summary": "Democrats are returning to power in Congress after a campaign in which they pledged to address affordability. But they may run into the same problem as Joe Biden and Donald Trump \u2014 there are limits to what the federal government can do to lower prices and lots of ways for leaders to make the problem worse.",
+   "published": "2026-12-12T00:00:20+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-12T03:59:22.776678+00:00"
+  },
+  {
+   "id": "36eae22ec40f6616",
+   "title": "Incoming House committee chair says Democrats will take on Trump's ballroom on day 1",
+   "url": "https://thehill.com/policy/energy-environment/6276284-trump-white-house-ballroom-house-natural-resources/",
+   "summary": "Rep. Jared Huffman (D-Calif.), who will become the chair of the House Natural Resources Committee next year,\u00a0said Friday that Democrats will take on President Trump\u2019s White House ballroom on \u201cday one\" of their new congressional majorities. \u201cI can give you an example of something that just has to be a day one effort, and that...",
+   "published": "2026-12-11T23:47:12+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-12T03:59:22.574760+00:00"
+  },
+  {
+   "id": "b20ce6728a37c340",
+   "title": "What's at stake for the world's major economies at the G20 summit",
+   "url": "https://www.pbs.org/newshour/show/whats-at-stake-for-the-worlds-major-economies-at-the-g20-summit",
+   "summary": "Correction: In this segment we misstated Microsoft President Brad Smith's title. We regret the error.\n\nPresident Trump is preparing to welcome world leaders to the G20 summit, a gathering that comes at a moment of deep divisions over trade, global security and America's role in the world. The two-day summit begins Monday at the president's own golf resort near Miami. Liz Landers has a preview.",
+   "published": "2026-12-11T23:45:50+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-12T03:59:22.776684+00:00"
+  },
   {
    "id": "a7764126a9d4f95a",
    "title": "Trump holds up Saudi nuclear deal over Israel: Wall Street Journal",
@@ -254,6 +386,17 @@
    "source_id": "guardian-uspolitics",
    "bias_note": "left-leaning",
    "first_seen": "2026-12-11T23:39:40.650057+00:00"
+  },
+  {
+   "id": "64df2c48b05b6804",
+   "title": "Senate blasts through infighting with an assist from Trump to halt shutdown as midnight deadline loomed",
+   "url": "https://www.foxnews.com/politics/senate-blasts-through-infighting-assist-from-trump-halt-shutdown",
+   "summary": "The Senate thwarted a Christmas shutdown with hours to spare, but will return Monday with major agenda items unfinished, and little time to complete them.",
+   "published": "2026-12-11T17:31:38+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T03:59:21.917054+00:00"
   },
   {
    "id": "010cecc1e35164c9",
@@ -6315,17 +6458,6 @@
    "source_id": "guardian-uspolitics",
    "bias_note": "left-leaning",
    "first_seen": "2026-11-28T13:08:50.328124+00:00"
-  },
-  {
-   "id": "c129d64911f14f70",
-   "title": "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership",
-   "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-trumps-new-tariffs-nvidias-future-and-democratic-leadership",
-   "summary": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join Nick Schifrin to discuss the week in politics, including President Trump's relationship with Russia's Vladimir Putin, Jensen Huang's return to Nvidia and sweeping new tariffs on China, Europe and others.",
-   "published": "2026-11-27T23:40:22+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-28T02:44:39.010744+00:00"
   }
  ]
 }
