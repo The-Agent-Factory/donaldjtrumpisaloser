@@ -1,7 +1,139 @@
 {
- "updated": "2026-12-12T03:59:23.217433+00:00",
- "count": 587,
+ "updated": "2026-12-12T14:52:42.294067+00:00",
+ "count": 595,
  "articles": [
+  {
+   "id": "3083a3abdffd4290",
+   "title": "Which Democrats might run for president in 2028?",
+   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/12/democrats-presidential-run-2028",
+   "summary": "While the debates and primaries are months away, the Guardian has put together an early and imperfect guide of who might run and what their positioning might beThey were devastated by Kamala Harris\u2019s defeat in 2024. Two years later, they were overjoyed by a landslide victory in the midterm elections. Now Democrats are determined to regain the White House and consign the Donald Trump era to history.Although none has formally declared, in recent months an array of potential candidates have been making the familiar early moves of presidential hopefuls: courting donors, publishing books, raising t",
+   "published": "2026-12-12T14:00:36+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-12T14:52:41.368025+00:00"
+  },
+  {
+   "id": "71ad0033f6874d0c",
+   "title": "Live updates: Trump attends Army-Navy game; Government funding bill passes Senate",
+   "url": "https://thehill.com/homenews/6276512-live-trump-army-navy-government-shutdown/",
+   "summary": "Lawmakers passed the last-minute budget resolution late Friday night, averting a shutdown just hours before federal funding was set to expire. Senators passed the stopgap measure, which the House had already approved earlier in the week, by a vote of 82-14 \u2014 with 10 Democrats and four Republicans voting against the legislation. But the GOP...",
+   "published": "2026-12-12T14:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-12T14:52:41.499729+00:00"
+  },
+  {
+   "id": "17f44193b8c1b6f5",
+   "title": "AOC pushes back on Trump\u2019s National Guard approach in wake of deadly NYC subway attack: \u2018Challenging dynamic\u2019",
+   "url": "https://www.foxnews.com/politics/aoc-pushes-back-trumps-national-guard-approach-wake-deadly-nyc-subway-attack-challenging-dynamic",
+   "summary": "Alexandria Ocasio-Cortez says local police, not the National Guard, should handle NYC crime after the subway murder of Brooklyn chef Jacky Jie Cai Liang.",
+   "published": "2026-12-12T13:44:13+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T14:52:40.954976+00:00"
+  },
+  {
+   "id": "cc67f22f9fa38723",
+   "title": "Bringing up baby \u2026 in the White House? AOC decided the US may not be ready",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/pregnancy-white-house-congress-alexandria-ocasio-cortez",
+   "summary": "In a country that hasn\u2019t even had a female president, lack of parental leave, stigma and demanding hours continue to raise barriers to motherhoodThere has never been a female president of the United States, and there has definitely never been a woman who has gotten pregnant and had a baby while campaigning for the White House.Alexandria Ocasio-Cortez\u2019s decision on Tuesday to run for US Senate and not president in 2028  has brought into focus the difficult questions the New York congresswoman likely weighed as a woman in her late 30s who has publicly shared her experiences freezing her eggs to ",
+   "published": "2026-12-12T13:00:37+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-12T14:52:41.368031+00:00"
+  },
+  {
+   "id": "9670a1d29f49e325",
+   "title": "Broadcast networks can't resist censoring how Biden\u2019s USAID targeted Americans",
+   "url": "https://www.foxnews.com/opinion/broadcast-networks-cant-resist-censoring-biden-usaid-targeted-americans",
+   "summary": "Trump administration published over 400 unredacted USAID documents exposing censorship pressure, while ABC, CBS, NBC and PBS ignored the story.",
+   "published": "2026-12-12T13:00:19+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T14:52:40.978653+00:00"
+  },
+  {
+   "id": "3f39a8aef2d76fec",
+   "title": "How AI could affect your holiday return refunds",
+   "url": "https://www.foxnews.com/tech/how-ai-could-affect-holiday-return-refunds",
+   "summary": "Happy Returns CEO David Sobie reveals how AI and robots inspect holiday returns, flagging fraud like empty boxes while humans make the final refund call.",
+   "published": "2026-12-12T12:39:16+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T14:52:40.978677+00:00"
+  },
+  {
+   "id": "9c4317398ccc9e4d",
+   "title": "Muhammad Ali\u2019s grandson makes political splash with Trump-signed law contribution, taking stand against Iran",
+   "url": "https://www.foxnews.com/outkick-sports/muhammad-ali-grandson-makes-political-splash-trump-signed-law-contribution-taking-stand-iran",
+   "summary": "Nico Ali Walsh helped reshape the Muhammad Ali American Boxing Revival Act, winning shorter contracts and a path for fighters to still become undisputed.",
+   "published": "2026-12-12T12:36:08+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T14:52:40.978680+00:00"
+  },
+  {
+   "id": "d1d485f4aa4c175b",
+   "title": "Stephen Miller\u2019s lifelong conservative fight and rise to White House chief of staff: \u2018unwaveringly loyal\u2019",
+   "url": "https://www.foxnews.com/politics/stephen-miller-lifelong-conservative-fight-rise-white-house-chief-staff-unwaveringly-loyal",
+   "summary": "Long before his White House chief of staff role, Stephen Miller defended the Duke lacrosse players in 2006, defying 88 faculty members who condemned them.",
+   "published": "2026-12-12T11:30:17+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T14:52:40.954995+00:00"
+  },
+  {
+   "id": "441ade6841b72828",
+   "title": "Who goes next? Trump\u2019s Cabinet faces exit pressure before Dem Senate takeover",
+   "url": "https://www.foxnews.com/politics/trump-cabinet-faces-exit-pressure-dem-senate-takeover",
+   "summary": "Donald Trump is eyeing a replacement for Pete Hegseth as Venezuela strikes and prolonged Iran engagement raise questions about the Defense secretary.",
+   "published": "2026-12-12T11:00:06+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-12T14:52:40.955004+00:00"
+  },
+  {
+   "id": "a681f5f367fde013",
+   "title": "She Listened to Misinformation About Vitamin K Shots. Then Her Son\u2019s Brain Started Bleeding.",
+   "url": "https://www.propublica.org/article/vitamin-k-shots-maha-misinformation-influencers",
+   "summary": "The post She Listened to Misinformation About Vitamin K Shots. Then Her Son\u2019s Brain Started Bleeding. appeared first on ProPublica.",
+   "published": "2026-12-12T11:00:00+00:00",
+   "source": "ProPublica",
+   "source_id": "propublica",
+   "bias_note": "investigative",
+   "first_seen": "2026-12-12T14:52:41.972967+00:00"
+  },
+  {
+   "id": "79aca02825096886",
+   "title": "Is the world still on the menu for Trump at the G20 after his loss of grip at home?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/12/donald-trump-foreign-policy-era-coming-to-an-end",
+   "summary": "At Mar-a-Lago, leaders will face a president who can still do plenty of deals \u2013 as well as mischief \u2013 on his way out of officeDonald Trump may be losing his grip on the US, but he\u2019ll hold court next week amid the glittering chandeliers and gilded columns of his Mar-a-Lago ballroom with another constituency that is stuck with him for two more years: the world\u2019s leaders.With Trump\u2019s domestic agenda upset by the Democratic rout of Republicans in the November elections, the G20 will reflect on his enduring control of US foreign policy. Continue reading...",
+   "published": "2026-12-12T10:00:31+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-12T14:52:41.368049+00:00"
+  },
+  {
+   "id": "a51b332cb21cb616",
+   "title": "She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her Younger Sisters.",
+   "url": "https://www.propublica.org/article/immigration-third-country-deportation-family-story",
+   "summary": "The post She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her Younger Sisters. appeared first on ProPublica.",
+   "published": "2026-12-12T10:00:00+00:00",
+   "source": "ProPublica",
+   "source_id": "propublica",
+   "bias_note": "investigative",
+   "first_seen": "2026-12-12T14:52:41.972972+00:00"
+  },
   {
    "id": "acd1a726d2a433a2",
    "title": "Members of Cuban regime turn to Trump for 'safe passage' amid US intervention threat, official says",
@@ -6414,50 +6546,6 @@
    "source_id": "thehill",
    "bias_note": "center",
    "first_seen": "2026-11-28T18:42:39.668706+00:00"
-  },
-  {
-   "id": "734fe82d3ce83b80",
-   "title": "ACLU sues Trump administration over investigations into online ICE critics",
-   "url": "https://thehill.com/regulation/court-battles/6245957-aclu-lawsuit-trump-anonymous-users/",
-   "summary": "The American Civil Liberties Union (ACLU) is seeking to stop the Trump administration from investigating anonymous social media users who have been critical of government agencies, namely Immigration and Customs Enforcement. ACLU lawyers filed a class action lawsuit in federal court Friday on behalf of four unnamed social media users who claimed their identities had...",
-   "published": "2026-11-28T13:38:00+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-28T18:42:39.668734+00:00"
-  },
-  {
-   "id": "94608fe76bf6e3ff",
-   "title": "Mamdani eyes 2028 kingmaker role as expert warns socialist movement could gain power even in defeat",
-   "url": "https://www.foxnews.com/politics/mamdani-eyes-2028-kingmaker-role-expert-warns-socialist-movement-could-gain-power-even-defeat",
-   "summary": "Zohran Mamdani is reportedly meeting with labor leaders to build a socialist coalition capable of winning the White House in the 2028 election.",
-   "published": "2026-11-28T13:00:06+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-28T18:42:39.337160+00:00"
-  },
-  {
-   "id": "509276d54536f572",
-   "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
-   "url": "https://www.npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
-   "summary": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
-   "published": "2026-11-28T12:39:24+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-11-28T13:08:50.246731+00:00"
-  },
-  {
-   "id": "f111a86a58f8a869",
-   "title": "US oligarchs enriched by \u2018transactional\u2019 Trump face fierce scrutiny in new Congress",
-   "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
-   "summary": "Democrats pledge aggressive investigations into Trump-allied billionaires and how president\u2019s policies have boosted their bottom linesFor an elite circle of Donald Trump billionaire allies who lavished tens of millions of dollars on his campaign, vanity projects and crypto ventures, his second administration has boosted their bottom lines through lax oversight, tax breaks, federal contracts and other perks.But with Democrats winning control of Congress in the midterms, House and Senate investigations are being planned for 2027 into several Maga oligarchs in hi-tech and crypto industries, exami",
-   "published": "2026-11-28T12:00:39+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-11-28T13:08:50.328124+00:00"
   }
  ]
 }
