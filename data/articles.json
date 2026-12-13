@@ -1,7 +1,40 @@
 {
- "updated": "2026-12-13T02:36:40.656020+00:00",
- "count": 601,
+ "updated": "2026-12-13T06:28:10.670342+00:00",
+ "count": 603,
  "articles": [
+  {
+   "id": "4a7966f0a6c5fa60",
+   "title": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture",
+   "url": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture",
+   "summary": "State Rep. Gabe Firment&apos;s projected win over state Rep. Pat Moore in Louisiana&apos;s 5th Congressional District hands Republicans a late boost ahead of the 2028 election.",
+   "published": "2026-12-13T03:47:35+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-13T06:28:09.005977+00:00"
+  },
+  {
+   "id": "b9129bc35079073f",
+   "title": "Trump says Putin will join G20 via Zoom",
+   "url": "https://thehill.com/homenews/administration/6277092-putin-to-join-g20-summit-virtually/",
+   "summary": "President Trump said Saturday evening that Russian President Vladimir Putin would join the upcoming Group of 20 (G20) Leaders\u2019 Summit virtually, after previously indicating the leader would likely skip the annual meeting.  \u201cPresident Putin will be working, will be going through Zoom,\u201d the president told members of the media after landing in West Palm Beach,...",
+   "published": "2026-12-13T03:37:17+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-13T06:28:09.809701+00:00"
+  },
+  {
+   "id": "c2a37409f3290b17",
+   "title": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown",
+   "url": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown",
+   "summary": "State Sen. Blake Miguez defeated Democrat Chauna Banks in Louisiana&apos;s 6th Congressional District runoff, boosting Republicans ahead of the House minority in January.",
+   "published": "2026-12-13T03:36:44+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-13T06:28:09.005993+00:00"
+  },
   {
    "id": "6525151466047cf2",
    "title": "Vance draws Trump-Reagan economic parallels, says globalism era 'is over'",
@@ -6601,17 +6634,6 @@
    "source_id": "guardian-uspolitics",
    "bias_note": "left-leaning",
    "first_seen": "2026-11-29T13:28:24.137142+00:00"
-  },
-  {
-   "id": "f7eccffe21cf45bd",
-   "title": "Trump says 'act of God' flooded DC golf course, continues to pressure federal judge to authorize his renovation",
-   "url": "https://thehill.com/homenews/administration/6246374-trump-pressures-judge-dc-golf/",
-   "summary": "President Trump ramped up his pressure campaign on Saturday against a federal judge who has blocked his attempts to close a federally-owned park in the nation's capital to construct a championship-level golf course on the land.  In a Truth Social post the morning that U.S. District Judge Ana C. Reyes\u2019s two-week pause was initially set...",
-   "published": "2026-11-29T02:43:56+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-11-29T13:28:24.414946+00:00"
   }
  ]
 }
