@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T23:52:14.964524+00:00",
- "count": 604,
+ "updated": "2026-12-14T02:22:07.844664+00:00",
+ "count": 603,
  "articles": [
   {
    "id": "95bbbd814070f88d",
@@ -254,6 +254,17 @@
    "source_id": "foxnews-politics",
    "bias_note": "right-leaning",
    "first_seen": "2026-12-13T23:52:12.993635+00:00"
+  },
+  {
+   "id": "2241241068115f2f",
+   "title": "Video game or reality? Grift and pomp as Trump hosts G20 in south Florida",
+   "url": "https://www.theguardian.com/world/2026/dec/13/g20-summit-miami-florida-trump",
+   "summary": "Hit game GTA VI has nothing on US president\u2019s hedonistic takeover as he hosts world leadersIt has been barely three weeks since the release of the Grand Theft Auto VI, the world\u2019s \u201cmost depraved video game\u201d that portrays Miami \u2013 in its transparent guise of Vice City \u2013 as a hotbed of hedonism, where crooks and law enforcement with armored cars and helicopter gunships mingle freely.On Monday, the bizarre fiction becomes a reality as a convicted felon hosts an extravagant dinner for some heavyweight associates behind the tall security gates of his gilded waterfront palace, and the ordinary reside",
+   "published": "2026-12-13T11:00:02+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-14T02:22:06.591234+00:00"
   },
   {
    "id": "4277a8f4452437bc",
@@ -6623,28 +6634,6 @@
    "source_id": "propublica",
    "bias_note": "investigative",
    "first_seen": "2026-11-30T15:36:39.058114+00:00"
-  },
-  {
-   "id": "5b3ad46fa1549b17",
-   "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
-   "url": "https://www.foxnews.com/world/israel-greenlights-troop-deployment-disarm-hamas-major-step-trump-gaza-plan",
-   "summary": "Israel approved the initial International Stabilization Force deployment to Gaza, saying no reconstruction will begin before Hamas is disarmed.",
-   "published": "2026-11-30T02:06:35+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-30T03:29:01.038867+00:00"
-  },
-  {
-   "id": "ec083d3ddd058c30",
-   "title": "'Rocky Horror' star mocks MAGA 'outrage spiral' after Thanksgiving Parade performance",
-   "url": "https://www.foxnews.com/media/rocky-horror-star-mocks-maga-outrage-spiral-after-thanksgiving-parade-performance",
-   "summary": "Actor Kevin McHale mocked backlash to &quot;The Rocky Horror Show&quot; Macy&apos;s Thanksgiving Day Parade performance on X, inviting critics to see the Broadway show.",
-   "published": "2026-11-30T01:22:44+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-11-30T03:29:01.038896+00:00"
   }
  ]
 }
