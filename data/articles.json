@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T04:57:56.557364+00:00",
- "count": 642,
+ "updated": "2026-12-16T06:59:28.787457+00:00",
+ "count": 641,
  "articles": [
   {
    "id": "15930c47027a184e",
@@ -7052,17 +7052,6 @@
    "source_id": "npr-politics",
    "bias_note": "center",
    "first_seen": "2026-12-03T07:37:54.619990+00:00"
-  },
-  {
-   "id": "9dfa90f6a9187dbe",
-   "title": "Why Trump is releaseing classified files about Bigfoot- podcast",
-   "url": "https://www.theguardian.com/australia-news/audio/2026/dec/02/why-trump-is-releaseing-classified-files-about-bigfoot--decoding-america-podcast",
-   "summary": "Reged Ahmad and Jonathan Yerushalmy take a journey into the paranormal this week. They look at why the US government has just released official files into documentation of suspected Bigfoot sightings. Is it a positive move on transparency by Donald Trump - or a continued drive to push conspiracy theories into the mainstream. And what impact has it had on US politics and voters?They also look at the battle over Chuck Schumer as Senate leader and how, the very fact that he faced a challenge at all says a lot about divisions in the Democratic party. Continue reading...",
-   "published": "2026-12-02T05:09:08+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-02T05:51:27.584670+00:00"
   }
  ]
 }
