@@ -1,7 +1,304 @@
 {
- "updated": "2026-12-17T17:07:37.942120+00:00",
- "count": 706,
+ "updated": "2026-12-17T22:11:25.725406+00:00",
+ "count": 724,
  "articles": [
+  {
+   "id": "6ae59a1576c5c233",
+   "title": "Epstein survivors sue Justice Department after Congress overrides Trump veto on files bill",
+   "url": "https://thehill.com/regulation/court-battles/6289373-epstein-survivors-sue-doj-trump-veto/",
+   "summary": "Several survivors of Jeffrey Epstein filed\u00a0separate lawsuits against the Justice Department (DOJ) on Thursday, minutes after Congress overrode President Trump's veto of a bill that would force the release of more records.\u00a0\u00a0 One of those lawsuits, brought by Lara Blume McGee in Washington, D.C., alleges that the DOJ has unlawfully\u00a0withheld documents\u00a0pertaining to\u00a0Epstein's sex-trafficking crimes. She's...",
+   "published": "2026-12-17T22:03:09+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.440843+00:00"
+  },
+  {
+   "id": "1c89cf420bc65cbb",
+   "title": "Human vs. ChatGPT NFL Week 15 betting picks: AI backs Denver as human calls Broncos\u2019 10-3 record \u2018fraudulent\u2019",
+   "url": "https://www.foxnews.com/outkick-sports/human-vs-chatgpt-nfl-week-15-betting-picks-ai-backs-denver-human-calls-broncos-10-3-record-fraudulent",
+   "summary": "The Broncos are 7-0 in one-score games, but they\u2019ve won by more than six just once on the road, and the human is getting seven points with the Raiders.",
+   "published": "2026-12-17T21:57:38+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-17T22:11:25.193067+00:00"
+  },
+  {
+   "id": "bc0962d571e2f980",
+   "title": "Republicans dumbstruck by Trump decision to veto Epstein bill",
+   "url": "https://thehill.com/homenews/house/6289349-trump-veto-epstein-files-overridden/",
+   "summary": "Republicans on Thursday hammered President Trump over his eleventh-hour decision to veto legislation empowering members of Congress, state attorneys general and Epstein victims to sue the Department of Justice over the Epstein files, saying they didn\u2019t \u201cget it\u201d and calling it \u201chorrible.\" The House overwhelmingly voted 415-5 to override the veto on the Epstein Files...",
+   "published": "2026-12-17T21:52:13+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.440880+00:00"
+  },
+  {
+   "id": "cf9e480246c8594d",
+   "title": "Ilhan Omar\u2019s puzzling deflection turns tables on Trump admin when pressed on sealed docs case",
+   "url": "https://www.foxnews.com/politics/ilhan-omar-puzzling-deflection-turns-tables-trump-admin-pressed-sealed-docs-case",
+   "summary": "Ilhan Omar challenged the Justice Department to reveal evidence, questioning why search warrant documents tied to the raid on her D.C. home stay sealed.",
+   "published": "2026-12-17T21:45:24+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-17T22:11:25.178960+00:00"
+  },
+  {
+   "id": "49705398e34f09e1",
+   "title": "Congress sends bill boosting national parks funding to Trump's desk",
+   "url": "https://thehill.com/policy/energy-environment/6289241-america-the-beautiful-nps-fws-national-parks-funding/",
+   "summary": "Congress this week sent a bipartisan bill providing an additional $3.6 billion in funding for national parks and public lands to President Trump\u2019s desk to sign. The bill passed the Senate on Thursday through unanimous consent. It passed in the House on Wednesday night 408-15. Before its House passage, the legislation passed the Senate, but...",
+   "published": "2026-12-17T21:26:37+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.440886+00:00"
+  },
+  {
+   "id": "dc957a7bd03b3550",
+   "title": "GOP-led Congress deals Trump a defeat not seen since Carter\u2019s presidency",
+   "url": "https://www.foxnews.com/politics/gop-led-congress-deals-trump-defeat-not-seen-since-carter-presidency",
+   "summary": "Congress voted 415-5 to override Donald Trump&apos;s veto of the Epstein Files Transparency Act II, only the third override since 2008, defying the White House.",
+   "published": "2026-12-17T21:22:30+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-17T22:11:25.178975+00:00"
+  },
+  {
+   "id": "ffdc7c5d3820d7d9",
+   "title": "Learjet hit turbulence, dove 50,000 feet per minute in fatal crash: NTSB",
+   "url": "https://thehill.com/policy/transportation/6289177-learnerjet-crash-florida-nitsb/",
+   "summary": "The Learjet that crashed in Florida last month, which killed nine people on board, flew into turbulence and icy conditions before diving about 50,000 feet per minute into the ground. The plane departed from Austin, Texas, and was en route to the Bahamas, according to the Federal Aviation Administration (FAA). The victims of the crash...",
+   "published": "2026-12-17T21:19:01+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.440891+00:00"
+  },
+  {
+   "id": "a0fd3e0d49838e63",
+   "title": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
+   "url": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+   "summary": "Under President Donald J. Trump, the Administration is delivering results at a scale and speed unmatched by any previous White House. From securing hundreds of billions of dollars in new purchases of American goods and uniting nearly every G20 nation behind the pro-growth Doral Declaration, to extending the longest stretch of zero releases at the [&#8230;]\nThe post At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More appeared first on The White House.",
+   "published": "2026-12-17T21:17:16+00:00",
+   "source": "WhiteHouse.gov News",
+   "source_id": "whitehouse",
+   "bias_note": "official/primary-source",
+   "first_seen": "2026-12-17T22:11:25.224752+00:00"
+  },
+  {
+   "id": "0664248b5452c32e",
+   "title": "Wright claims US in talks to send crude oil to China for refining",
+   "url": "https://thehill.com/policy/energy-environment/6289103-trump-energy-secretary-china-oil-trade/",
+   "summary": "The Trump administration is working with China to resume U.S. crude oil exports to the country after trade tensions halted shipments last year, Energy Secretary Chris Wright said Thursday. \u201cWe\u2019re early on in those dialogues,\u201d Wright said of the talks during a National Mining Association roundtable. Wright also told reporters any shipping agreements would be...",
+   "published": "2026-12-17T21:16:15+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.440908+00:00"
+  },
+  {
+   "id": "a447cae8cc55beb7",
+   "title": "\u2018We\u2019ve lost honor\u2019: acting FDA head grilled by staff on vaccines and peptides",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
+   "summary": "Sara Brenner says measles is spreading \u2018around the world, not just the US\u2019 in response to question on US outbreak and vaccinesSara Brenner, the new acting commissioner of the US Food and Drug Administration (FDA), faced difficult questions from staff on Thursday about her history on vaccines and the administration\u2019s stance on potentially dangerous peptides.Brenner, who held the same spot from January to April 2025, is regaining leadership of an agency beset with low morale amid layoffs, forced moves to in-person work and the fallout of regulatory decisions by top Trump administration officials",
+   "published": "2026-12-17T21:11:18+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-17T22:11:25.329128+00:00"
+  },
+  {
+   "id": "472a60b5a5e49859",
+   "title": "Apple News ran 652 negative Trump headlines in 11 months with only 3.4% positive, study finds",
+   "url": "https://www.foxnews.com/media/apple-news-ran-652-negative-trump-headlines-11-months-34-percent-positive-study-finds",
+   "summary": "The Media Research Center says Apple News ran 652 negative headlines about President Donald Trump in 11 months, with just 3.4% of its top stories framed as positive.",
+   "published": "2026-12-17T21:00:23+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-17T22:11:25.193137+00:00"
+  },
+  {
+   "id": "fe35dc209ece96b2",
+   "title": "Trump says Lutnick 'defended himself very well' in Senate",
+   "url": "https://thehill.com/homenews/administration/6289031-trump-praises-lutnick-senate-hearing/",
+   "summary": "President Trump said Thursday that Commerce Secretary Howard Lutnick defended himself \"very well\" when being questioned over his department\u2019s role in advanced Nvidia chips making it to China. \u201cWell, I heard some of it, and I thought he defended himself very well,\u201d Trump said in an interview with Maria Bartiromo via phone at the America...",
+   "published": "2026-12-17T20:50:46+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.440938+00:00"
+  },
+  {
+   "id": "e880af579c855400",
+   "title": "Trump blames 'Epstein yips' for GOP revolt on veto override",
+   "url": "https://thehill.com/homenews/administration/6288967-congressional-gop-votes-epstein-transparency/",
+   "summary": "President Trump on Thursday argued that congressional Republicans were not turning on him after they overwhelmingly voted to override his veto of the Epstein Files Transparency Act II, saying they were just afraid of the politics of backing the veto. \u201cI think what it is is they have the Epstein yips,\u201d Trump told host Maria...",
+   "published": "2026-12-17T20:25:33+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.440965+00:00"
+  },
+  {
+   "id": "77c1327057995791",
+   "title": "WATCH: Lutnick 'hurting' Trump and the U.S., Sen. Kennedy says",
+   "url": "https://www.pbs.org/newshour/politics/watch-lutnick-hurting-trump-and-the-u-s-sen-kennedy-says",
+   "summary": "\"It's not personal. I think, Mr. Secretary that you're really hurting the president of the United States. And I think you're hurting your country,\" Kennedy said. The senator later added, \"I may be wrong. But I doubt it.\"",
+   "published": "2026-12-17T20:12:18+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.484262+00:00"
+  },
+  {
+   "id": "a79baa18a3bf4309",
+   "title": "WATCH: 'Do you just sit at the kiddie table?' Warren slams Lutnick for deflecting blame in hearing",
+   "url": "https://www.pbs.org/newshour/politics/watch-do-you-just-sit-at-the-kiddie-table-warren-slams-lutnick-for-deflecting-blame-in-hearing",
+   "summary": "As he had throughout the hourslong hearing, Lutnick shifted the responsibility to other administration officials, saying that Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer had made key decisions regarding export controls.",
+   "published": "2026-12-17T19:57:43+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.484277+00:00"
+  },
+  {
+   "id": "6c9cd24994e193c7",
+   "title": "Trump\u2019s Epstein veto was political masochism \u2013 and Republicans are no longer joining",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+   "summary": "Instead of quietly letting it pass, US president set himself up for historic override by both House and SenateUS politics \u2013 liveSome of Donald Trump\u2019s decisions are on brand. Others defy conventional wisdom and turn out to be ahead of the game. Even his most baffling moves can usually be explained by self-interest. But lately the US president appears to be motivated by political masochism.He attacked Iran despite promising no more foreign wars, declaring: \u201cI don\u2019t think about Americans\u2019 financial situation.\u201d He turned Republicans\u2019 best asset, immigration enforcement, into an electoral liabilit",
+   "published": "2026-12-17T19:53:47+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-17T22:11:25.329136+00:00"
+  },
+  {
+   "id": "bbb86eac8ccef426",
+   "title": "Key moments from Howard Lutnick's defensive Senate hearing \u2013 video",
+   "url": "https://www.theguardian.com/us-news/video/2026/dec/17/key-moments-from-howard-lutnicks-defensive-senate-hearing-video",
+   "summary": "Howard Lutnick, Donald Trump's commerce secretary, testified in front of the Senate banking committee on Thursday. Lutnick faced questions about the Trump administration's approach to AI, specifically its relationship with Nvidia's CEO, Jensen Huang, and the movement of advanced AI computer chips to China. Continue reading...",
+   "published": "2026-12-17T19:30:47+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-17T22:11:25.329195+00:00"
+  },
+  {
+   "id": "4e928f2f5e04f15b",
+   "title": "Epstein files bill becomes law after Senate and House swiftly override Trump's veto",
+   "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+   "summary": "A bill designed to force the release of more Jeffrey Epstein records became law Thursday as the Senate swiftly followed House action to easily override President Donald Trump's last-minute veto the night before, handing him a stunning rebuke from Congress.",
+   "published": "2026-12-17T19:22:50+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.484281+00:00"
+  },
+  {
+   "id": "6f6bc3707744bbda",
+   "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+   "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+   "published": "2026-12-17T19:04:18+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.291737+00:00"
+  },
+  {
+   "id": "5ddb87bc8aa7ea03",
+   "title": "Senate overrides Trump's Epstein files veto as Tuberville casts lone 'no' vote",
+   "url": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote",
+   "summary": "Republicans and Democrats united to override Donald Trump&apos;s veto of the Epstein Files Transparency Act II, forcing the DOJ toward release of the files.",
+   "published": "2026-12-17T19:03:08+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-17T22:11:25.178996+00:00"
+  },
+  {
+   "id": "11a289566128094a",
+   "title": "European Union Hits Donald Trump Jr.\u2019s Wedding Benefactor With Sanctions",
+   "url": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions",
+   "summary": "The post European Union Hits Donald Trump Jr.\u2019s Wedding Benefactor With Sanctions appeared first on ProPublica.",
+   "published": "2026-12-17T18:50:00+00:00",
+   "source": "ProPublica",
+   "source_id": "propublica",
+   "bias_note": "investigative",
+   "first_seen": "2026-12-17T22:11:25.550868+00:00"
+  },
+  {
+   "id": "66cf33dffcf11833",
+   "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+   "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
+   "summary": "President Donald Trump's administration said Wednesday it was ending a temporary status that had protected nearly 1,800 nationals of Sudan from deportation and allowed them to work legally in the United States for nearly three decades.",
+   "published": "2026-12-17T18:17:44+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.484283+00:00"
+  },
+  {
+   "id": "5b0b1332cba3bbf8",
+   "title": "Trump advocates for an Epstein Victims Bill of Rights after controversial veto",
+   "url": "https://www.foxnews.com/politics/trump-advocates-epstein-victims-bill-rights-controversial-veto",
+   "summary": "In the wake of his controversial veto of the Epstein Files Transparency Act II, President Donald Trump is urging Congress to pass an Epstein Victims Bill of Rights.",
+   "published": "2026-12-17T18:17:38+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-17T22:11:25.178998+00:00"
+  },
+  {
+   "id": "17717b6a7235b207",
+   "title": "Epstein files showdown: Trump\u2019s attempt to block release overruled \u2013 The Latest",
+   "url": "https://www.theguardian.com/news/video/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest",
+   "summary": "Donald Trump\u2019s last minute attempt to stop the release of more Epstein files has been overwhelmingly rejected by Congress. The president had tried to veto the Epstein Files Transparency Act II, a bill that would have forced his administration to release more files. The legislation had overwhelming bipartisan support, and representatives in the House voted 415-5 to block the president\u2019s veto of the bill. It will now go to the Senate, which is expected to follow suit. Politics Weekly America\u2019s Jonathan Freedland speaks to Lucy Hough about what this means for the US president Continue reading...",
+   "published": "2026-12-17T18:04:49+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-17T22:11:25.329200+00:00"
+  },
+  {
+   "id": "20c5c566cea3d765",
+   "title": "Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science",
+   "url": "https://www.propublica.org/article/climate-scientists-united-nations-fossil-fuels-carbon-capture",
+   "summary": "The post Prominent Scientists Urge U.N. to Confront Fossil Fuel Industry Influence on Climate Science appeared first on ProPublica.",
+   "published": "2026-12-17T18:00:00+00:00",
+   "source": "ProPublica",
+   "source_id": "propublica",
+   "bias_note": "investigative",
+   "first_seen": "2026-12-17T22:11:25.550874+00:00"
+  },
+  {
+   "id": "48c5915703cc3e8a",
+   "title": "House overrides Trump\u2019s veto of Epstein bill \u2013 video",
+   "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video",
+   "summary": "Lawmakers in the US House of Representatives have voted to override Donald Trump\u2019s last-minute veto of a bill compelling the release of additional files related to the late convicted sex offender Jeffrey Epstein. Trump\u2019s veto, issued late on Wednesday night, sparked bipartisan criticism, lawmakers from both parties urging US Congress to vote to override it. The bill would require the Department of Justice to release more documents related to its investigations into EpsteinUS House votes to override Trump\u2019s veto of Epstein bill in bid to make it law without his approvalUS politics \u2013 live Contin",
+   "published": "2026-12-17T17:27:36+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-17T22:11:25.329203+00:00"
+  },
+  {
+   "id": "75dc107713c7ffe3",
+   "title": "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil",
+   "url": "https://www.pbs.org/newshour/politics/ap-source-trump-fires-tammy-bruce-as-his-deputy-un-ambassador-following-turmoil",
+   "summary": "\"Yesterday was my last day serving in the Trump administration,\" Bruce said Thursday on social media. \"And soon, on my own terms, I'll tell my story.\"",
+   "published": "2026-12-17T17:19:43+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T22:11:25.484286+00:00"
+  },
   {
    "id": "85822c3920c6aa7f",
    "title": "These are the 5 Republicans who backed Trump\u2019s veto of the Epstein bill",
@@ -100,6 +397,17 @@
    "source_id": "whitehouse",
    "bias_note": "official/primary-source",
    "first_seen": "2026-12-17T16:39:35.917713+00:00"
+  },
+  {
+   "id": "9197cde37bd8698f",
+   "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+   "summary": "President Donald J. Trump is calling on Congress to pass the&#160;Epstein Victims Bill of Rights, legislation that puts victims first, strengthens accountability, and protects the constitutional safeguards necessary for the Department of Justice (DOJ) to pursue justice. President Trump signed the Epstein Files Transparency Act (EFTA), and the administration released approximately 3 million pages of [&#8230;]\nThe post President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights appeared first on The White House.",
+   "published": "2026-12-17T16:02:05+00:00",
+   "source": "WhiteHouse.gov News",
+   "source_id": "whitehouse",
+   "bias_note": "official/primary-source",
+   "first_seen": "2026-12-17T22:11:25.224756+00:00"
   },
   {
    "id": "04469fcb0a74de1a",
@@ -7657,116 +7965,6 @@
    "source_id": "guardian-uspolitics",
    "bias_note": "left-leaning",
    "first_seen": "2026-12-04T06:51:08.345406+00:00"
-  },
-  {
-   "id": "e7f06b4281d697d8",
-   "title": "WATCH: Trump signs energy and infrastructure permitting reform bill at Interior Department",
-   "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department",
-   "summary": "President Donald Trump on Thursday signed a bill to speed up the federal approval process for energy and infrastructure projects and ensure that new artificial intelligence data centers will not increase electricity bills for consumers, lauding bipartisan support for the measure and framing it as a way to help the U.S. compete with China.",
-   "published": "2026-12-03T20:36:48+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.659024+00:00"
-  },
-  {
-   "id": "35adb19802ce1fd9",
-   "title": "Nominations Sent to the Senate",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/nominations-sent-to-the-senate-d0e6/",
-   "summary": "NOMINATIONS SENT TO THE SENATE: Nelwyn Inman, of Tennessee, to be a Member of the Board of Directors of the Tennessee Valley Authority for the remainder of the term expiring May 18, 2027. Nelwyn Inman, of Tennessee, to be a Member of the Board of Directors of the Tennessee Valley Authority for a term expiring [&#8230;]\nThe post Nominations Sent to the Senate appeared first on The White House.",
-   "published": "2026-12-03T20:24:00+00:00",
-   "source": "WhiteHouse.gov News",
-   "source_id": "whitehouse",
-   "bias_note": "official/primary-source",
-   "first_seen": "2026-12-04T06:51:08.095233+00:00"
-  },
-  {
-   "id": "02c90cf479aa109b",
-   "title": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
-   "summary": "FASTER PERMITS, LOWER COSTS AND MORE AMERICAN JOBS:&#160;Today, President Donald J. Trump signed into law the historic Bipartisan American Affordability and Jobs Act (BAAJA), a generational law that will restore our country\u2019s legacy as a Nation of Builders. After decades of failed attempts, President Trump has delivered what no one thought was possible: monumental, bipartisan [&#8230;]\nThe post Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act into Law appeared first on The White House.",
-   "published": "2026-12-03T20:17:30+00:00",
-   "source": "WhiteHouse.gov News",
-   "source_id": "whitehouse",
-   "bias_note": "official/primary-source",
-   "first_seen": "2026-12-04T06:51:08.095234+00:00"
-  },
-  {
-   "id": "5189c4b9f0ea988f",
-   "title": "Congressional Bill H.R. 2347 Signed into Law",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
-   "summary": "On Thursday, December 3, 2026, the President signed into law: H.R. 2347, the &#8220;Bipartisan American Affordability and Jobs Act of 2026,&#8221; which reforms the Federal permitting process by streamlining requirements under the National Environmental Policy Act of 1969, the Clean Water Act, the Endangered Species Act, and the National Historic Preservation Act; expanding Federal authority [&#8230;]\nThe post Congressional Bill H.R. 2347 Signed into Law appeared first on The White House.",
-   "published": "2026-12-03T20:09:01+00:00",
-   "source": "WhiteHouse.gov News",
-   "source_id": "whitehouse",
-   "bias_note": "official/primary-source",
-   "first_seen": "2026-12-04T06:51:08.095235+00:00"
-  },
-  {
-   "id": "dd0bfe95b19a946c",
-   "title": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
-   "url": "https://www.foxnews.com/politics/soros-backed-prosecutor-steve-descano-hot-seat-amid-eye-popping-crime-increase-fairfax-virginia",
-   "summary": "Fairfax County Commonwealth&apos;s Attorney Steve Descano faces Trump and DHS scrutiny as violent crime climbed 33% in his tenure, while Democrats call the reports cherry-picked.",
-   "published": "2026-12-03T19:50:04+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-04T06:51:07.946380+00:00"
-  },
-  {
-   "id": "a4556f7ed166c7df",
-   "title": "Trump administration wades into legal fight over NYC's pied-\u00e0-terre tax",
-   "url": "https://abcnews.com/Politics/wireStory/trump-administration-wades-legal-fight-nycs-pied-terre-138641567",
-   "summary": "President Donald Trump's administration has joined the fight against New York City&rsquo;s tax on luxury second homes",
-   "published": "2026-12-03T19:08:01+00:00",
-   "source": "ABC News Politics",
-   "source_id": "abc-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.932630+00:00"
-  },
-  {
-   "id": "710a25480a784433",
-   "title": "Jeffries, Trump phone call focused on \u2018healthcare and immigration\u2019 ahead of new Congress taking office",
-   "url": "https://www.foxnews.com/politics/jeffries-trump-phone-call-focused-healthcare-immigration-ahead-new-congress-taking-office",
-   "summary": "House Speaker-designate Hakeem Jeffries and President Donald Trump spoke Thursday for the first time since the midterm elections, Jeffries&apos; office said.",
-   "published": "2026-12-03T19:07:08+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-04T06:51:07.946389+00:00"
-  },
-  {
-   "id": "10cac3990173a3c3",
-   "title": "The Guardian view on China and North Korea: a crowded relationship benefits Kim Jong-un | Editorial",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/03/the-guardian-view-on-china-and-north-korea-a-crowded-relationship-benefits-kim-jong-un",
-   "summary": "The leader\u2019s state visit to Beijing highlights the remarkable transformation in his country\u2019s international relationsKim Jong-un is a lucky man. This week he met Xi Jinping in Beijing for the first state visit by a North Korean leader since 1982, when his grandfather was similarly honoured. But he has two other world leaders&nbsp;to thank for his 21-gun salute and red carpet welcome in China. The first is Donald Trump. The second is Vladimir Putin.Less than a decade ago, North Korea was under immense pressure over its nuclear programme, with&nbsp;Beijing and Moscow backing UN sanctions. Mr Xi ",
-   "published": "2026-12-03T18:54:11+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-04T06:51:08.345410+00:00"
-  },
-  {
-   "id": "0996d5a607c747bb",
-   "title": "Trump called to congratulate Schumer after veteran Dem lawmaker's leadership win",
-   "url": "https://www.foxnews.com/politics/trump-called-congratulate-schumer-veteran-dem-lawmaker-leadership-win",
-   "summary": "President Trump called to congratulate Senate Democratic Leader Chuck Schumer for winning the Senate Democratic leadership contest, according to a source familiar with the call.",
-   "published": "2026-12-03T18:39:57+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-04T06:51:07.946397+00:00"
-  },
-  {
-   "id": "aeb11359f5324bd1",
-   "title": "Fort Hood gunman claims Trump green lit execution because he\u2019s Muslim as case heads to Supreme Court",
-   "url": "https://www.foxnews.com/politics/fort-hood-gunman-claims-trump-green-lit-execution-because-hes-muslim-case-heads-supreme-court",
-   "summary": "Fort Hood shooter Nidal Hasan claims Trump approved his death sentence over anti-Muslim bias as his lawyers urge the Supreme Court to reinstate a stay.",
-   "published": "2026-12-03T18:06:59+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-04T06:51:07.946399+00:00"
   }
  ]
 }
