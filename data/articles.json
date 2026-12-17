@@ -1,7 +1,161 @@
 {
- "updated": "2026-12-17T01:26:11.366370+00:00",
- "count": 671,
+ "updated": "2026-12-17T08:31:57.317237+00:00",
+ "count": 681,
  "articles": [
+  {
+   "id": "e0ff5a6599ffad0c",
+   "title": "Turning Point opens AmericaFest as it confronts a post-Trump Republican Party",
+   "url": "https://abcnews.com/Politics/wireStory/turning-point-opens-americafest-confronts-post-trump-republican-138996483",
+   "summary": "Turning Point USA, cofounded by Charlie Kirk, faces a critical moment as it navigates a Republican Party grappling with a post-Trump future",
+   "published": "2026-12-17T07:59:57+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T08:31:57.162135+00:00"
+  },
+  {
+   "id": "88c47f18e1149b45",
+   "title": "FACT FOCUS: A look at false and misleading claims Trump made at the G20 summit",
+   "url": "https://abcnews.com/Politics/wireStory/fact-focus-false-misleading-claims-trump-made-g20-138987043",
+   "summary": "President Donald Trump used his platform at this year&rsquo;s two-day Group of 20 summit to make multiple false and misleading claims, many of which he has recycled numerous times",
+   "published": "2026-12-17T07:46:21+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T08:31:57.162133+00:00"
+  },
+  {
+   "id": "e395c1bc78c7b5d8",
+   "title": "Trump vetoes second Epstein transparency bill",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+   "summary": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.",
+   "published": "2026-12-17T05:26:09+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T08:31:56.950133+00:00"
+  },
+  {
+   "id": "983ea36ca0f8233e",
+   "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+   "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
+   "summary": "President Donald Trump vetoed legislation seeking the release of additional unredacted Jeffrey Epstein records, calling the bill unconstitutional in a message to Congress.",
+   "published": "2026-12-17T05:25:34+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-17T08:31:56.800939+00:00"
+  },
+  {
+   "id": "dd1ee47efa114f9b",
+   "title": "Congressional Bill H.R. 185 Vetoed",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+   "summary": "TO THE HOUSE OF REPRESENTATIVES: I am returning herewith without my approval H.R. 185, the Epstein Files Transparency Act II. Last year, Congress passed, and I signed, the Epstein Files Transparency Act, requiring the release of Department of Justice files on lifelong Democrat Jeffrey Epstein. Over the past two years, hundreds of public servants in [&#8230;]\nThe post Congressional Bill H.R. 185 Vetoed appeared first on The White House.",
+   "published": "2026-12-17T04:58:36+00:00",
+   "source": "WhiteHouse.gov News",
+   "source_id": "whitehouse",
+   "bias_note": "official/primary-source",
+   "first_seen": "2026-12-17T08:31:56.848115+00:00"
+  },
+  {
+   "id": "4e7d2e7715f288dd",
+   "title": "Trump vetoes Epstein files bill at the last minute",
+   "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/",
+   "summary": "President Trump vetoed the Epstein Files Transparency Act II on Wednesday, setting up a clash with Congress over the fate of the legislation. The bill passed the House with overwhelming bipartisan support, 419-4, and passed the Senate with unanimous consent earlier this month. It has been awaiting Trump\u2019s signature since Dec. 2.\u00a0 The House is...",
+   "published": "2026-12-17T04:42:32+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T08:31:57.028973+00:00"
+  },
+  {
+   "id": "59695714f78a6205",
+   "title": "Kamala Harris \u2018actively thinking\u2019 about 2028 run",
+   "url": "https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-bid/",
+   "summary": "Former Vice President Harris said she is weighing another bid for the White House but has yet to make a final decision, as Democrats look to take their midterm momentum into the presidential election. \u201cI am actively thinking about it, but truthfully I have not made a decision,\u201d Harris said Wednesday in an interview with...",
+   "published": "2026-12-17T03:51:31+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T08:31:57.028990+00:00"
+  },
+  {
+   "id": "29bb7734dcf7a9f1",
+   "title": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
+   "url": "https://abcnews.com/Politics/wireStory/trump-midst-lengthy-holiday-stay-florida-white-house-138967850",
+   "summary": "President Donald Trump is kicking off his Christmas vacation at Mar-a-Lago, although the White House isn't calling it that",
+   "published": "2026-12-17T03:49:38+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T08:31:57.162107+00:00"
+  },
+  {
+   "id": "6711d6325ac6298a",
+   "title": "House OKs aviation bill prompted by fatal D.C. midair crash, sending it to Trump",
+   "url": "https://thehill.com/homenews/6285719-house-approves-rotor-aviation-safety-act/",
+   "summary": "The House Wednesday night approved a bipartisan aviation safety law introduced after the deadly 2025 midair collision between an American Airlines flight and an Army helicopter near Washington, D.C. The Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act was brought to the floor through a fast-track process known as suspension of the rules, which requires two-thirds...",
+   "published": "2026-12-17T03:44:04+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T08:31:57.028993+00:00"
+  },
+  {
+   "id": "90611802925fb309",
+   "title": "House approves short-term extension of powerful surveillance law",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-reauthorizes-fisa",
+   "summary": "Republican-controlled House approves short-term reauthorization of a divisive tool US has relied on to prevent terrorism and catch spiesThe US House of Representatives on Wednesday authorized a short-term extension of a powerful surveillance law that had lapsed amid civil liberties concerns and objections from Democrats over Donald Trump\u2019s meddling in US intelligence agencies.A bill renewing section 702 of the Foreign Intelligence Surveillance Act (Fisa) through mid June of next year passed the chamber by a bipartisan 333-88 vote. It now heads to the Senate, which is scrambling to advance a fl",
+   "published": "2026-12-17T03:39:25+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-17T08:31:56.969198+00:00"
+  },
+  {
+   "id": "cb972546e27545b7",
+   "title": "House votes to extend FISA 702 after Democrats strike deal",
+   "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/",
+   "summary": "The House voted to extend the nation\u2019s warrantless spy powers after Democrats struck a deal with the White House to disclose how it's been using Justice Department funds to make settlement payments to allies. The bill passed in a 333-88 vote, extending Section 702 of the Foreign Intelligence Surveillance Act (FISA) until June 17, 2027....",
+   "published": "2026-12-17T03:36:41+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T08:31:57.029007+00:00"
+  },
+  {
+   "id": "e62c039eda0c92e4",
+   "title": "House leadership strikes bipartisan deal on FISA 702 spy powers",
+   "url": "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/",
+   "summary": "House leadership struck a deal to extend the nation\u2019s warrantless spy powers for six months after securing a deal with Democrats for the White House to reveal more about its political payouts to allies though Justice Department settlement funds. The bill does little more than extend the current spy program until June 17, 2027, garnering...",
+   "published": "2026-12-17T02:52:12+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T08:31:57.029010+00:00"
+  },
+  {
+   "id": "2d10b24c2f59903f",
+   "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+   "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
+   "summary": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
+   "published": "2026-12-17T02:39:07+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-17T08:31:56.819025+00:00"
+  },
+  {
+   "id": "4e526c136d01c743",
+   "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war",
+   "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/",
+   "summary": "President Trump on Wednesday thanked Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky, as well as special envoys Steve Witkoff and Jared Kushner, for the largest prisoner swap of the Russia-Ukraine war. \u201cToday was a beautiful day for thousands of families in Ukraine and Russia. Over the past two days, 2,004 prisoners of war...",
+   "published": "2026-12-17T01:57:39+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-17T08:31:57.029022+00:00"
+  },
   {
    "id": "21b07a31e3c6dcf4",
    "title": "Trump Turkey F-35 deal faces years of delays as expert warns over Israel\u2019s military edge",
@@ -7338,50 +7492,6 @@
    "source_id": "thehill",
    "bias_note": "center",
    "first_seen": "2026-12-03T13:09:37.211959+00:00"
-  },
-  {
-   "id": "828dc93562f68106",
-   "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-   "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
-   "published": "2026-12-03T04:32:36+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-03T07:37:54.619940+00:00"
-  },
-  {
-   "id": "ba20b07967445d9d",
-   "title": "Trump-Putin diesel deal on the brink as last tanker carrying 300,000 barrels retreats from US",
-   "url": "https://www.foxnews.com/us/trump-putin-diesel-deal-brink-tanker-carrying-300k-barrels-turns-us",
-   "summary": "New Jersey Gov. Mikie Sherrill credits her penalty warnings after the last tanker carrying Russian diesel under the Trump-Putin deal was turned away.",
-   "published": "2026-12-03T02:40:07+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-03T07:37:54.180401+00:00"
-  },
-  {
-   "id": "1a0990db1ac72129",
-   "title": "Lawmaker compares Ilhan Omar raid to Nvidia probe, accuses White House of 'interference'",
-   "url": "https://www.foxnews.com/politics/lawmaker-compares-ilhan-omar-raid-nvidia-probe-accuses-white-house-interference",
-   "summary": "House Republican chairmen questioned Nvidia&apos;s AI chip safeguards after seven hours of closed-door testimony, and Democrats pledged new subpoenas.",
-   "published": "2026-12-03T02:19:58+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-03T07:37:54.166551+00:00"
-  },
-  {
-   "id": "0bfe3900b8f9f3f2",
-   "title": "BBC is in 'retreat mode' as Trump's $10B defamation lawsuit moves forward, his lawyer says",
-   "url": "https://www.foxnews.com/media/bbc-retreat-mode-trumps-10b-defamation-lawsuit-moves-forward-lawyer-says",
-   "summary": "President Donald Trump&apos;s lawyer, Alejandro Brito, said the BBC is in &quot;retreat mode&quot; after an appeals court denied the network&apos;s bid to toss his $10 billion defamation lawsuit.",
-   "published": "2026-12-03T01:48:25+00:00",
-   "source": "Fox News Latest",
-   "source_id": "foxnews-latest",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-03T07:37:54.180449+00:00"
   }
  ]
 }
