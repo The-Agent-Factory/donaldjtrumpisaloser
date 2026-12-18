@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-18T16:19:14.849950+00:00",
- "count": 737,
+ "updated": "2026-12-18T16:38:29.413039+00:00",
+ "count": 734,
  "articles": [
+  {
+   "id": "1d9f3e1516e1647c",
+   "title": "Decoding Trump\u2019s Epstein veto:\u00a0Executive privilege or self-protection?",
+   "url": "https://thehill.com/opinion/white-house/6289375-trump-vetoes-epstein-transparency-act/",
+   "summary": "Is Trump\u2019s veto of Epstein Transparency Act II a tacit admission of guilt?",
+   "published": "2026-12-18T16:30:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T16:38:28.782659+00:00"
+  },
   {
    "id": "5257c707c7bd4d99",
    "title": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
@@ -8064,50 +8075,6 @@
    "source_id": "foxnews-latest",
    "bias_note": "right-leaning",
    "first_seen": "2026-12-04T17:03:49.406941+00:00"
-  },
-  {
-   "id": "98e3888452f67e50",
-   "title": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum",
-   "url": "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum",
-   "summary": "The moment gives President Donald Trump an opportunity to begin defining his legacy on foreign policy as he sees it, even as the Iran war remains unresolved and his attempts to broker peace in Ukraine and Gaza have been unsuccessful.",
-   "published": "2026-12-04T16:36:33+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T17:03:50.290576+00:00"
-  },
-  {
-   "id": "11a551ef9b520f9e",
-   "title": "WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
-   "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
-   "summary": "President Donald Trump plans to visit a computer chip factory in Arizona on Friday to highlight Taiwan Semiconductor Manufacturing Company's ambitious U.S. expansion plans as he stakes his economic policy on growing the artificial intelligence sector.",
-   "published": "2026-12-04T16:35:06+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T17:03:50.290584+00:00"
-  },
-  {
-   "id": "8f4ae86da728f5fe",
-   "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress \u2013 US politics live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "summary": "Chief executive failed to satisfy senators over affairs and chip smuggling as Democrats suggested the Trump administration turned a blind eye to issuesHuang Senate hearing exposes Republicans\u2019 growing rift with TrumpDemocratic voters on Schumer\u2019s re-election as Senate majority leader: \u2018We feel so betrayed\u2019Sign up for the Breaking News US emailJohn Bolton, Trump\u2019s former national security adviser in his first term, has arrived at federal court in Maryland for his sentencing after pleading guilty to mishandling classified information from his time in the administration.Bolton, 78, was accused of",
-   "published": "2026-12-04T16:23:38+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-04T17:03:49.734317+00:00"
-  },
-  {
-   "id": "390c338efd034968",
-   "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
-   "url": "https://www.pbs.org/newshour/politics/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations",
-   "summary": "President Donald Trump on Thursday signed 63 pardons and commutations, including for people convicted on drug charges and Clean Air Act violations, the White House said.",
-   "published": "2026-12-04T16:19:39+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T17:03:50.290588+00:00"
   }
  ]
 }
