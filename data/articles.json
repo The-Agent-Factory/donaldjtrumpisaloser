@@ -1,7 +1,95 @@
 {
- "updated": "2026-12-18T01:30:58.646413+00:00",
- "count": 731,
+ "updated": "2026-12-18T08:23:48.463258+00:00",
+ "count": 732,
  "articles": [
+  {
+   "id": "8c9d3317bd6d24be",
+   "title": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+   "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
+   "summary": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
+   "published": "2026-12-18T07:31:59+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T08:23:48.286966+00:00"
+  },
+  {
+   "id": "b656cc69895eee3e",
+   "title": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files",
+   "url": "https://abcnews.com/Politics/wireStory/former-intelligence-official-tulsi-gabbard-breaks-trump-veto-139025680",
+   "summary": "Tulsi Gabbard, who served as President Donald Trump's director of national intelligence until May, says Congress &ldquo;did the right thing&rdquo; by overriding Trump's veto of a bill to release more Jeffrey Epstein files",
+   "published": "2026-12-18T07:21:37+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T08:23:48.286973+00:00"
+  },
+  {
+   "id": "b05031dbfdf2e1cd",
+   "title": "Kushner and Witkoff\u2019s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+   "summary": "International diplomacy is not akin to a property deal and Trump\u2019s envoys can easily acknowledge Russia\u2019s invasionSteve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Russian prisoners. Witkoff, appointed as Donald Trump\u2019s special envoy, had, after all, recently praised Vladimir Putin as a great humanitarian, and the Christmas prisoner exchange helped confirm Witkoff in this Pollyanna-like worldview of the Russian leader.Earlier in the week, at the G20 in Florida, Witkoff found himself ",
+   "published": "2026-12-18T05:00:03+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-18T08:23:47.351438+00:00"
+  },
+  {
+   "id": "b9891179ac9f09b3",
+   "title": "G20, US-Israel relations and the insurrection clause: your questions answered \u2013 podcast",
+   "url": "https://www.theguardian.com/politics/audio/2026/dec/18/g20-us-israel-relations-and-the-insurrection-clause-your-questions-answered-podcast",
+   "summary": "Jonathan Freedland and Shrai Popat discuss Trump\u2019s relationship with Putin after a glitzy G20 summit in Florida, and answer your questions on everything from why we don\u2019t call the president a psychopath to the insurrection clauseListen to Audio Long Read\u2019s true crime seriesWatch Jonathan Freedland on Today in Focus: The LatestWatch Jonathan Freedland on our new Politics Weekly YouTube channelSend your questions and feedback to politicsweeklyamerica@theguardian.com Continue reading...",
+   "published": "2026-12-18T05:00:02+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-18T08:23:47.351447+00:00"
+  },
+  {
+   "id": "5548f1f84c8d1fd8",
+   "title": "House Ethics panel refers Ogles to DOJ for 'misreporting' campaign finances",
+   "url": "https://thehill.com/homenews/house/6289877-ogles-ethics-doj-referral/",
+   "summary": "The House Ethics Committee on Thursday said it has evidence of alleged campaign finance violations in connection with Rep. Andy Ogles (R-Tenn.) and will refer this evidence to the Department of Justice (DOJ). The committee alleged in its report that it received \"substantial evidence\" that a personal loan was improperly reported by Ogles's 2022 campaign...",
+   "published": "2026-12-18T04:27:32+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T08:23:47.531975+00:00"
+  },
+  {
+   "id": "5cf1bf4dd0074e63",
+   "title": "After Congress defied Trump, what happens now with the Epstein files?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/trump-epstein-files-transparency-bill-explained-what-happens-now",
+   "summary": "The House and Senate overrode the president\u2019s veto of the latest Epstein bill but the justice department could seek to challenge the decision in courtCongressional Republicans rebelled against President Donald Trump on Thursday, joining Democrats to override his veto of a bill that seeks to compel the release of more records on convicted sex offender Jeffrey Epstein.Trump and Epstein frequently socialised in the 1990s and 2000s, although Trump says he \u2060cut all ties with the financier long before Epstein\u2019s 2008 conviction and 2019 arrest. Continue reading...",
+   "published": "2026-12-18T04:21:17+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-18T08:23:47.351452+00:00"
+  },
+  {
+   "id": "95a81ac0309fd516",
+   "title": "Why Massie pointed to the Laken Riley Act while defending his Epstein bill",
+   "url": "https://thehill.com/homenews/house/6289666-massie-epstein-law-laken-riley-act/",
+   "summary": "The Epstein Files Transparency Act II \u2014 which President Trump vetoed before Congress swiftly overrode the block \u2014 was modeled after the Laken Riley Act, a piece of legislation he signed after returning to the White House last year, Rep. Thomas Massie (R-Ky.) explained Thursday. The new law gives state attorneys general \"unfettered access\" to...",
+   "published": "2026-12-18T02:13:12+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T08:23:47.531985+00:00"
+  },
+  {
+   "id": "63db7cb26615016c",
+   "title": "Judicial council reprimands judge and says her conduct may warrant impeachment",
+   "url": "https://abcnews.com/Politics/wireStory/judicial-council-reprimands-texas-federal-judge-conduct-warrant-139024953",
+   "summary": "A judicial council has reprimanded a federal judge in Texas for abandoning her duties",
+   "published": "2026-12-18T01:38:34+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T08:23:48.286978+00:00"
+  },
   {
    "id": "3db9e2943a24489d",
    "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
@@ -7965,83 +8053,6 @@
    "source_id": "foxnews-politics",
    "bias_note": "right-leaning",
    "first_seen": "2026-12-04T17:03:49.387062+00:00"
-  },
-  {
-   "id": "e3e2f512206b0af7",
-   "title": "John Bolton to be sentenced for sending classified material to relatives",
-   "url": "https://abcnews.com/Politics/wireStory/trump-adviser-john-bolton-sentenced-sending-classified-material-138656273",
-   "summary": "Former Trump administration national security adviser John Bolton faces a possible prison sentence when a federal judge sentences him Friday for sending classified information to relatives",
-   "published": "2026-12-04T07:56:51+00:00",
-   "source": "ABC News Politics",
-   "source_id": "abc-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T17:03:50.679575+00:00"
-  },
-  {
-   "id": "0e1a3d99e8d37310",
-   "title": "Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe",
-   "url": "https://abcnews.com/Politics/wireStory/justice-department-withdraws-subpoenas-los-angeles-county-election-138646228",
-   "summary": "Los Angeles elections officials are no longer required to testify in a federal criminal investigation",
-   "published": "2026-12-04T07:28:10+00:00",
-   "source": "ABC News Politics",
-   "source_id": "abc-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T17:03:50.679618+00:00"
-  },
-  {
-   "id": "f3cf49d3fe3226e3",
-   "title": "Trump faces the Epstein files \u2026 again \u2013 podcast",
-   "url": "https://www.theguardian.com/politics/audio/2026/dec/04/trump-faces-the-epstein-files-again-podcast",
-   "summary": "This week, Congress passed the Epstein Files Transparency Act II, as legislators decided the Trump administration hadn\u2019t done enough after passing the first act into law a year ago.Jonathan Freedland speaks to the lawyer and journalist Katie Phang about why Donald Trump won\u2019t be happy, and why Republicans need him to play along for the sake of their political futuresSign up to watch Naza \u2013 The Guardian\u2019s award-winning documentary detailing the systems behind Israel\u2019s mass killings in GazaListen to The Guardian latest series of Cotton CapitalTake part in this Guardian surveyWatch the latest epi",
-   "published": "2026-12-04T05:00:36+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-04T06:51:08.345369+00:00"
-  },
-  {
-   "id": "be0880a6f017e1fa",
-   "title": "Trump's East Potomac Park golf course plan approved despite overwhelming public opposition",
-   "url": "https://abcnews.com/Politics/wireStory/trumps-east-potomac-park-golf-plan-approved-despite-138654919",
-   "summary": "The National Capital Planning Commission has approved President Donald Trump's preliminary plans to convert a historic park into a championship golf course",
-   "published": "2026-12-04T04:18:23+00:00",
-   "source": "ABC News Politics",
-   "source_id": "abc-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.932626+00:00"
-  },
-  {
-   "id": "b5d3472223f94b04",
-   "title": "GOP lawmaker says Blanche, DOJ should pursue criminal referral for Huang",
-   "url": "https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang/",
-   "summary": "Rep. Marlin Stutzman (R-Ind.) said Thursday Attorney General Todd Blanche and the Department of Justice (DOJ) should consider pursuing charges against Nvidia CEO Jensen Huang if Democrats send a criminal referral following a week of fiery hearings on Capitol Hill. \"I think they should. I mean, I think that the hearings and the questioning that...",
-   "published": "2026-12-04T02:04:41+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.457826+00:00"
-  },
-  {
-   "id": "9d57390f77bf2cd6",
-   "title": "DOJ warns public schools could lose federal funding for hiding student gender transitions from parents",
-   "url": "https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents",
-   "summary": "The Department of Justice says public schools cannot hide a student&apos;s gender transition from parents, citing FERPA, the PPRA and constitutional concerns.",
-   "published": "2026-12-04T01:42:02+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-04T06:51:07.946353+00:00"
-  },
-  {
-   "id": "bdca06a1d04940e8",
-   "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
-   "summary": "Today, President Donald J. Trump officially signed the Bipartisan American Affordability and Jobs Act of 2026 into law, delivering the most consequential permitting reform in generations. After decades of talk, President Trump ended the endless reviews, frivolous lawsuits, and bureaucratic paralysis that blocked critical projects, suppressed energy production, and drove up costs for American families. [&#8230;]\nThe post President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again appeared first on The White House.",
-   "published": "2026-12-04T01:39:15+00:00",
-   "source": "WhiteHouse.gov News",
-   "source_id": "whitehouse",
-   "bias_note": "official/primary-source",
-   "first_seen": "2026-12-04T06:51:08.095227+00:00"
   }
  ]
 }
