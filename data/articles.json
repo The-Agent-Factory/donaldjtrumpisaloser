@@ -1,7 +1,205 @@
 {
- "updated": "2026-12-17T22:11:25.725406+00:00",
- "count": 724,
+ "updated": "2026-12-18T01:30:58.646413+00:00",
+ "count": 731,
  "articles": [
+  {
+   "id": "3db9e2943a24489d",
+   "title": "US to ban Chinese car sales until at least 2042 if Trump signs bill into law",
+   "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+   "summary": "Congress on Thursday gave final approval to a bill banning vehicles from China, Russia, Iran and North Korea for at least 15 yearsThe US House overwhelmingly passed legislation \u2060Thursday that would ban Chinese cars until at least 2042 over national security and job concerns, sending the most significant \u2060US auto legislation \u2060in decades \u200bto President Donald Trump.The bill would ban the import, manufacture and sale of vehicles and certain automotive software and hardware linked to China, Russia, Iran or North Korea. Continue reading...",
+   "published": "2026-12-18T00:44:03+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-18T01:30:57.261372+00:00"
+  },
+  {
+   "id": "dc1cc98992ab29d1",
+   "title": "Dan Bishop resigns from US attorney role in North Carolina without explanation",
+   "url": "https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney/",
+   "summary": "Dan Bishop, a U.S. district attorney who oversaw investigations into President Trump's unsubstantiated 2020 election fraud claims, announced Thursday he is stepping down after more than a year in the role. \"Yesterday I stepped down as United States Attorney for the Middle District of North Carolina,\" Bishop wrote in a social platform X post Thursday....",
+   "published": "2026-12-18T00:35:11+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.455759+00:00"
+  },
+  {
+   "id": "607f8781fb33f00c",
+   "title": "Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party",
+   "url": "https://www.pbs.org/newshour/politics/turning-point-usa-convenes-americafest-as-it-confronts-a-post-trump-republican-party",
+   "summary": "A decade after Charlie Kirk cofounded Turning Point USA, the influential conservative group is at a potentially perilous crossroads, fighting to retain its sway within a demoralized Republican Party as it gingerly prepares for a future after President Donald Trump.",
+   "published": "2026-12-18T00:10:34+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.628091+00:00"
+  },
+  {
+   "id": "45c3f8e790094aee",
+   "title": "Six takeaways from Howard Lutnick\u2019s Senate hearing on Nvidia AI chips",
+   "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia",
+   "summary": "Senators took commerce secretary to task over China\u2019s access to Nvidia chips and Trump\u2019s investment in companyThe US commerce secretary faced three hours of tense bipartisan Senate grilling on Thursday over how his department handled Nvidia\u2019s vaunted AI chips.Howard Lutnick, a former Wall Street executive, went on the defensive as committee members questioned the 65-year-old billionaire on how China was able to obtain access to the chipmaker\u2019s wares. Senators likewise pressed Lutnick on his relationship with Nvidia\u2019s CEO, Jensen Huang, why the commerce department delayed tighter restrictions o",
+   "published": "2026-12-18T00:03:30+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-18T01:30:57.261394+00:00"
+  },
+  {
+   "id": "490faafa7d4125f9",
+   "title": "El-Sayed lays down progressive litmus test for 2028 as far-left faces leadership 'vacuum'",
+   "url": "https://www.foxnews.com/media/el-sayed-lays-down-progressive-litmus-test-2028-progressives-face-leadership-vacuum",
+   "summary": "Sen.-elect Adbul El-Sayed, D-Mich., said he wants a 2028 White House contender who backs Medicare-for-all and taking money out of politics during an interview on MS NOW.",
+   "published": "2026-12-18T00:00:40+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-18T01:30:56.772995+00:00"
+  },
+  {
+   "id": "78965637fa3b8daf",
+   "title": "Congress pushes back against Trump, overriding his Epstein files veto",
+   "url": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto",
+   "summary": "A bill that aims to force the release of more Epstein files has now become law. In a rare act of defiance, Congress voted swiftly and overwhelmingly to override President Trump's veto for the first time since he returned to the White House. The Senate approved the override with one vote against it, while the House had the largest override margin in the chamber's history. Liz Landers reports.",
+   "published": "2026-12-17T23:55:41+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.628097+00:00"
+  },
+  {
+   "id": "f840e858e3d47444",
+   "title": "Epstein survivor on Trump's veto and the fight to make files public",
+   "url": "https://www.pbs.org/newshour/show/epstein-survivor-on-trumps-veto-and-the-fight-to-make-files-public",
+   "summary": "Dani Bensky is an Epstein survivor who has testified before Congress about her abuse. Lauren Hersh is the CEO of World Without Exploitation, a national coalition of groups working to end human trafficking and exploitation. Liz Landers spoke with Bensky and Hersh about President Trump's veto and Congress's override.",
+   "published": "2026-12-17T23:50:38+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.628098+00:00"
+  },
+  {
+   "id": "48f8d5619f109955",
+   "title": "Pentagon poised to send hundreds of US troops to Guant\u00e1namo Bay amid rising Cuba pressure",
+   "url": "https://www.foxnews.com/world/pentagon-poised-send-hundreds-us-troops-guantanamo-bay-rising-cuba-pressure",
+   "summary": "The Pentagon is sending hundreds of U.S. troops to Guant\u00e1namo Bay for training exercises as Donald Trump pressures Cuba&apos;s leadership, officials say.",
+   "published": "2026-12-17T23:43:47+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-18T01:30:56.773003+00:00"
+  },
+  {
+   "id": "7920faf930997730",
+   "title": "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says",
+   "url": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
+   "summary": "Republican Sen. Jim Banks has been a vocal critic of both Nvidia and the Trump administration over the flow of advanced American chips to China. Thursday, he pressed Commerce Secretary Lutnick on why the administration didn't act sooner to stop suspected chip smuggling and whether Jensen Huang should face scrutiny from federal investigators. Sen. Banks joined Geoff Bennett to discuss more.",
+   "published": "2026-12-17T23:40:52+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.628108+00:00"
+  },
+  {
+   "id": "ff316518aff9a55b",
+   "title": "News Wrap: Farm bill clears procedural hurdle in Senate",
+   "url": "https://www.pbs.org/newshour/show/news-wrap-farm-bill-clears-procedural-hurdle-in-senate",
+   "summary": "In our news wrap Thursday, the Senate overwhelmingly cleared the final procedural hurdle to passing a five-year farm bill, President Trump fired Deputy U.N. Ambassador Tammy Bruce today amid reports of tensions within the U.S. mission to the United Nations and British Prime Minister Andy Burnham announced plans to abolish the House of Lords before 2030.",
+   "published": "2026-12-17T23:30:33+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.628116+00:00"
+  },
+  {
+   "id": "4fe65f73e5375e43",
+   "title": "Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case",
+   "summary": "Nicolas Maduro and his wife appeared in a New York courthouse to try to stop the administration's case against them by arguing Maduro is protected from prosecution as a head of state.",
+   "published": "2026-12-17T23:28:56+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.173760+00:00"
+  },
+  {
+   "id": "219a474a28a1912e",
+   "title": "Cassidy, Shaheen issue final warning to Trump on AI: Confront China from position of strength",
+   "url": "https://thehill.com/homenews/senate/6289519-trump-china-ai-risks-cassidy-shaheen-letter/",
+   "summary": "A pair of outgoing senators issued Thursday an urgent, bipartisan warning to the Trump administration to confront China from a position of strength over the risks posed by artificial intelligence. Their letter, shared first with The Hill, follows an extraordinary fourth in-person meeting between President Trump and Chinese President Xi Jinping, where no commitments were...",
+   "published": "2026-12-17T23:20:04+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.455799+00:00"
+  },
+  {
+   "id": "3ac3aeb724e7234c",
+   "title": "Arkansas Supreme Court suspends chief justice amid bar exam scandal",
+   "url": "https://thehill.com/regulation/court-battles/6289552-arkansas-supreme-court-chief-justice-suspended-bar-exam-scandal/",
+   "summary": "The Arkansas Supreme Court on Thursday announced the suspension of its chief justice, Karen Baker, amid the fallout of a\u00a0years-long scandal involving the manipulation of bar exam scores.\u00a0\u00a0 The court wrote in an unsigned opinion that Baker has engaged in conduct that caused \"serious and irreparable harm to the administration of justice and eroded public...",
+   "published": "2026-12-17T23:10:32+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.455811+00:00"
+  },
+  {
+   "id": "a0e6dab4c9538809",
+   "title": "Congress passes bipartisan parks bill",
+   "url": "https://thehill.com/newsletters/energy-environment/6289532-congress-passes-bipartisan-parks-bill/",
+   "summary": "{beacon} Energy &#038; Environment Energy &#038; Environment &#8202; The Big Story  Congress sends parks bill to Trump's desk Congress this week sent a bipartisan bill providing an additional $3.6 billion in funding for national parks and public lands to President Trump\u2019s desk to sign. \u00a9 AP Photo/Jae C. Hong,File The bill passed the Senate on...",
+   "published": "2026-12-17T23:05:53+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.455814+00:00"
+  },
+  {
+   "id": "6bfebbe05c6f2155",
+   "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+   "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
+   "summary": "The post Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme appeared first on ProPublica.",
+   "published": "2026-12-17T23:00:00+00:00",
+   "source": "ProPublica",
+   "source_id": "propublica",
+   "bias_note": "investigative",
+   "first_seen": "2026-12-18T01:30:57.911038+00:00"
+  },
+  {
+   "id": "1286ce27403dd67c",
+   "title": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay",
+   "url": "https://www.foxnews.com/politics/kamala-harris-calls-current-minimum-wage-poverty-wages-urges-democrats-champion-25-hourly-pay",
+   "summary": "Kamala Harris calls for a $25 federal minimum wage and scrapping the Senate filibuster as she weighs a 2028 White House run amid affordability concerns.",
+   "published": "2026-12-17T22:57:16+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-18T01:30:56.688866+00:00"
+  },
+  {
+   "id": "985f681cb20fd4d4",
+   "title": "California Attorney General Bonta suing Trump over frozen Medicaid funds",
+   "url": "https://thehill.com/policy/healthcare/6289037-bonta-trump-medicaid-lawsuit/",
+   "summary": "California Attorney General Rob Bonta (D) filed a lawsuit Thursday against the Trump administration over more than $2 billion in frozen Medicaid funds, claiming the White House has turned what is typically a temporary pause into an excuse to indefinitely withhold money. Bonta's lawsuit argued the Centers for Medicare and Medicaid Services (CMS) has engaged...",
+   "published": "2026-12-17T22:53:19+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.455816+00:00"
+  },
+  {
+   "id": "d738c78975eab05e",
+   "title": "Key Senate Republican pledges to hold Trump administration to promises on wind projects",
+   "url": "https://thehill.com/policy/energy-environment/6289424-baaja-capito-permitting-reform-wind-energy/",
+   "summary": "Sen. Shelley Moore Capito (R-W.Va.) says she will hold the Trump administration to its pledges to Democrats on wind energy projects made during negotiations for a major infrastructure bill. In a recent interview with The Hill, Capito said she would continue to \u201cremind\u201d the administration of assurances made to Democrats. She said the Democratic negotiator...",
+   "published": "2026-12-17T22:31:08+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-18T01:30:57.455833+00:00"
+  },
   {
    "id": "6ae59a1576c5c233",
    "title": "Epstein survivors sue Justice Department after Congress overrides Trump veto on files bill",
@@ -7844,127 +8042,6 @@
    "source_id": "whitehouse",
    "bias_note": "official/primary-source",
    "first_seen": "2026-12-04T06:51:08.095227+00:00"
-  },
-  {
-   "id": "66d87fcaba2d9d52",
-   "title": "DOJ accuses Obama-appointed judge in Omar probe of deviating from rulings made in case against Trump",
-   "url": "https://www.foxnews.com/politics/doj-accuses-obama-appointed-judge-treating-ilhan-omar-case-differently-than-high-profile-case-against-trump",
-   "summary": "James Boasberg, presiding over the case against Ilhan Omar, is accused by the Justice Department of applying a double standard compared to his handling of Jack Smith&apos;s probe of Trump.",
-   "published": "2026-12-04T01:14:29+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-04T06:51:07.946359+00:00"
-  },
-  {
-   "id": "a479aaef52a46753",
-   "title": "Federal charges against all 16 anti-ICE protesters in Minnesota to be dismissed",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/minneapolis-ice-protesters-charges-dismissed",
-   "summary": "Then attorney general Pam Bondi faced intense backlash after posting names and mugshots of demonstrators on XThe US Department of Justice has now moved to dismiss charges against all 16 protesters whose arrests were promoted by then attorney general Pam Bondi during the Trump administration\u2019s immigration crackdown in Minnesota last winter.On 28 January, during Immigration and Customs Enforcement\u2019s deadly Operation Metro Surge in Minneapolis, Bondi posted the names and mugshots of 16 arrested demonstrators on X.com, calling them \u201crioters\u201d and accusing them of assaulting, resisting and impeding ",
-   "published": "2026-12-04T00:46:03+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-04T06:51:08.345390+00:00"
-  },
-  {
-   "id": "3bafbca91f9a22ae",
-   "title": "Democrat flips Finstad's Minnesota House seat",
-   "url": "https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/",
-   "summary": "Democrat Jake Johnson is projected to win Minnesota's 1st District, according to Decision Desk HQ (DDHQ). Johnson narrowly defeated incumbent Rep. Brad Finstad (R), pulling off a Democratic pickup in southern Minnesota after a campaign that put President Trump's economic policies front and center. The Democrat notched 50.05 percent of the vote, while the incumbent...",
-   "published": "2026-12-04T00:26:14+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.457867+00:00"
-  },
-  {
-   "id": "e3929a47d29449e2",
-   "title": "Panetta calls Hegseth a 'liability,' urges Trump to 'take action to replace him'",
-   "url": "https://thehill.com/policy/defense/6258514-leon-panetta-pete-hegseth-liability/",
-   "summary": "Former Defense Secretary Leon Panetta called Defense Secretary Pete Hegseth a \u201cliability\u201d Thursday, urging President Trump to \u201ctake action to replace him\u201d following a failed House vote to impeach the Pentagon chief. \u201cWell, look, there is no question that we have a secretary of Defense that is now a liability,\u201d Panetta, who led the Pentagon...",
-   "published": "2026-12-04T00:19:29+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.457870+00:00"
-  },
-  {
-   "id": "8ce290ee4c40f303",
-   "title": "BAAJA becomes law",
-   "url": "https://thehill.com/newsletters/energy-environment/6258520-baaja-becomes-law/",
-   "summary": "{beacon} Energy &#038; Environment Energy &#038; Environment &#8202; The Big Story  Trump signs major permitting reform bill President Trump on Thursday signed a bill into law on that seeks to speed up the buildout of infrastructure projects ranging from roads to pipelines to power plants, including by loosening some protections in environmental law. \u00a9 AP...",
-   "published": "2026-12-04T00:06:14+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.457873+00:00"
-  },
-  {
-   "id": "19b985af17a13562",
-   "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
-   "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
-   "summary": "Senators from both sides of the aisle grilled Nvidia CEO Jensen Huang Thursday about his knowledge of the possible diversion of his company's chips to China, the national security implications and his relationship with President Donald Trump.",
-   "published": "2026-12-03T23:28:51+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.659018+00:00"
-  },
-  {
-   "id": "70176231cefffcc4",
-   "title": "Warren will 'start the process' of referring Huang to DOJ: He 'demonstrably lied to Congress'",
-   "url": "https://thehill.com/homenews/senate/6258348-elizabeth-warren-jensen-huang-doj-referral/",
-   "summary": "Sen. Elizabeth Warren (D-Mass.) said she is going to speak with her Senate Banking Committee colleagues about referring Nvidia CEO Jensen Huang to the Department of Justice (DOJ), as she alleged the tech mogul lied during his hearing before the panel Thursday. \u201cI have made clear that Jensen Huang, in my view, demonstrably lied to...",
-   "published": "2026-12-03T22:56:30+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.457895+00:00"
-  },
-  {
-   "id": "6916d8990dbe2e6b",
-   "title": "Presidential Message on National Impaired Driving Prevention Month",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
-   "summary": "The freedom to travel our Nation\u2019s roadways is one of the great privileges of American life, and it carries the solemn responsibility of every driver to protect their fellow citizens traveling alongside them.&#160; During National Impaired Driving Prevention Month, we renew our commitment to enforcing safe driving practices that protect the American People from drivers [&#8230;]\nThe post Presidential Message on National Impaired Driving Prevention Month appeared first on The White House.",
-   "published": "2026-12-03T22:45:13+00:00",
-   "source": "WhiteHouse.gov News",
-   "source_id": "whitehouse",
-   "bias_note": "official/primary-source",
-   "first_seen": "2026-12-04T06:51:08.095231+00:00"
-  },
-  {
-   "id": "53daca90892e12eb",
-   "title": "Trump: Republicans should 'feel comfortable' to do what they want in Huang investigation",
-   "url": "https://thehill.com/homenews/administration/6258294-donald-trump-huang-senate-investigation/",
-   "summary": "President Trump said that Republicans should do what they want \u201cto feel comfortable\u201d regarding the investigation into Nvidia CEO Jensen Huang following the tech leader\u2019s blistering Senate Banking Committee hearing Thursday. \u201cI feel the Republicans should do whatever they want to do to feel comfortable,\u201d Trump said in an interview with The New York Times...",
-   "published": "2026-12-03T22:38:13+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.457915+00:00"
-  },
-  {
-   "id": "0bcd346e50066cae",
-   "title": "Jared Kushner calls 'Princes and Thieves' 'fiction' in a defamation suit against Simon & Schuster",
-   "url": "https://abcnews.com/Politics/wireStory/jared-kushner-calls-princes-thieves-fiction-defamation-suit-138649531",
-   "summary": "Jared Kushner has sued Simon &amp; Schuster and author Matthew Cole over a book that alleges he used his role as a Middle East negotiator to enrich himself",
-   "published": "2026-12-03T22:34:16+00:00",
-   "source": "ABC News Politics",
-   "source_id": "abc-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-04T06:51:08.932598+00:00"
-  },
-  {
-   "id": "c9734550cc9f8a82",
-   "title": "Trump grants pardons and commutations to more than 60 people",
-   "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations",
-   "summary": "Move represents president\u2019s largest single-day act of clemency since sweeping pardons for January 6 riotersDonald Trump issued dozens of pardons and commutations on Thursday, his largest act of single-day clemency since issuing sweeping pardons for January 6 rioters on the first day of his second term.The US president granted clemency to 63 individuals, including for people who were convicted on drug charges and Clean Air Act violations, a White House official confirmed to the Guardian. Continue reading...",
-   "published": "2026-12-03T22:15:05+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-04T06:51:08.345406+00:00"
   }
  ]
 }
