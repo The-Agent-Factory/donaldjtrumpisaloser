@@ -1,7 +1,150 @@
 {
- "updated": "2026-12-19T07:59:37.300184+00:00",
- "count": 736,
+ "updated": "2026-12-19T14:16:14.608853+00:00",
+ "count": 740,
  "articles": [
+  {
+   "id": "d75bc5b739d9a315",
+   "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
+   "url": "https://www.foxnews.com/politics/trump-scores-deal-5th-largest-us-trade-partner-stop-sharp-price-spikes-2027",
+   "summary": "Donald Trump and To Lam announced a Vietnam trade deal at the G20 summit, and the White House says Vietnam will eliminate tariffs on most U.S. exports.",
+   "published": "2026-12-19T14:00:01+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T14:16:12.546768+00:00"
+  },
+  {
+   "id": "aba9ae1db2dd9c7b",
+   "title": "Oklahoma AG sues DOJ to release additional Epstein documents",
+   "url": "https://thehill.com/regulation/court-battles/6292579-oklahoma-sues-doj-epstein-files/",
+   "summary": "Oklahoma became the first state to sue the Department of Justice (DOJ) to release its files related to convicted sex offender Jeffrey Epstein after Congress passed a law aimed at compelling additional disclosures from the department on this matter. Oklahoma Attorney General Gentner Drummond filed the lawsuit Friday in federal court and asked the DOJ...",
+   "published": "2026-12-19T13:52:52+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T14:16:13.630817+00:00"
+  },
+  {
+   "id": "a898a763245ed246",
+   "title": "Rubio: Somali refugees lacking permanent residency eligible for deportation",
+   "url": "https://thehill.com/homenews/administration/6292565-trump-ends-somali-protections/",
+   "summary": "Secretary of State Marco Rubio will allow federal immigration authorities to start the process of removing Somali refugees who have not become U.S. residents.\u00a0 The Trump administration official made the decision Friday after determining that these refugees \u201cpresent serious adverse foreign policy consequences for the United States,\u201d according to State Department spokesperson Dylan Johnson.\u00a0 Johnson...",
+   "published": "2026-12-19T13:05:37+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T14:16:13.630826+00:00"
+  },
+  {
+   "id": "60da2a91fc1e0a2e",
+   "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
+   "summary": "The Trump administration\u2019s politicized approach to crises fuels chaos and misinformation during critical momentsWith a poorly handled hantavirus outbreak, rumors of Siberian plague and the hasty detonation of lead azide in Iowa, 2026 was a year of mistrust and panic online \u2013 one that was amplified by the Trump administration\u2019s politicized approach to crises, which will likely continue to fuel misinformation.As public trust in the leaders of federal scientific agencies plummets during the Trump administration, independent organizations and career scientists will play an important role in battli",
+   "published": "2026-12-19T13:00:36+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-19T14:16:13.445812+00:00"
+  },
+  {
+   "id": "600251a7054d10cc",
+   "title": "Trump wanted FISA dead \u2014 now his admin is trying last-ditch effort to resuscitate it",
+   "url": "https://www.foxnews.com/politics/trump-wanted-fisa-dead-now-his-admin-trying-last-ditch-effort-resuscitate-it",
+   "summary": "Rep. Andrew Clyde demands a Fourth Amendment warrant for FISA searches as Donald Trump&apos;s administration pushes Congress to reauthorize Section 702.",
+   "published": "2026-12-19T13:00:07+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T14:16:12.546779+00:00"
+  },
+  {
+   "id": "6ab5237ba375d2b7",
+   "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+   "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
+   "published": "2026-12-19T12:37:24+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T14:16:13.277052+00:00"
+  },
+  {
+   "id": "604719044df0bd53",
+   "title": "A year after ICE killings in Minneapolis shocked the US, justice remains elusive",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/ice-raids-minneapolis-justice",
+   "summary": "Alex Pretti\u2019s killer has been charged, but in Minneapolis victims and advocates say the Trump administration has helped other officials involved in Operation Metro Surge avoid accountabilityA year after Minneapolis became the epicenter of Trump\u2019s mass deportation surge, the city is still lurching toward a reckoning with a campaign of violence that left two US citizens dead, a Venezuelan man shot, dozens of protesters teargassed or assaulted, and countless immigrant families broken apart by indiscriminate arrests.The killings in January of Renee Good and Alex Pretti marked a turning point in th",
+   "published": "2026-12-19T12:00:39+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-19T14:16:13.445820+00:00"
+  },
+  {
+   "id": "9f5388bf9b180af4",
+   "title": "\u2018Psychological torture\u2019: the vulnerable, legal immigrants pulled into Trump\u2019s chaotic third-country deportations",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations",
+   "summary": "Despite protections, LGBTQ+ people have been transported to Mexico, and onward to countries they fled for very real threats of persecution, with no apparent legal frameworkIt started out as an ordinary fall evening for Laura Castro, eating takeout and catching up with a friend while parked by the river in downtown Dallas, Texas.It was October 2025 and Trump\u2019s mass deportations were in full swing. But Castro, a transgender woman who fled Honduras in the 1990s to escape persecution, wasn\u2019t too worried when local police surrounded the parked vehicle. Continue reading...",
+   "published": "2026-12-19T12:00:39+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-19T14:16:13.445825+00:00"
+  },
+  {
+   "id": "16800717f579123b",
+   "title": "Vance faces his biggest stage yet as he weighs 2028 White House run",
+   "url": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+   "summary": "He\u2019ll speak to roughly 20,000 of the MAGA grassroots on Saturday as he fine tunes his message.",
+   "published": "2026-12-19T12:00:00+00:00",
+   "source": "Politico",
+   "source_id": "politico",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T14:16:13.573718+00:00"
+  },
+  {
+   "id": "6a4ee36c3b044bb6",
+   "title": "Desperate Cubans look to Trump to topple communist regime as US military pressure grows",
+   "url": "https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows",
+   "summary": "Cuban opposition leader Jos\u00e9 Daniel Ferrer says Cubans facing blackouts and hunger increasingly welcome possible U.S. military action against the regime.",
+   "published": "2026-12-19T11:30:21+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T14:16:12.592327+00:00"
+  },
+  {
+   "id": "df87d4cc54a6e03b",
+   "title": "Thomas Massie on the Trump \u2018mafia\u2019, the Epstein files and the future of the Republican party",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
+   "summary": "Trump\u2019s most prominent Republican opponent leaves Congress in January after bruising fights over Pete Hegseth, among many othersThe Republican congressman Thomas Massie\u2019s reputation as an iconoclast is so persistent that out of all 435 members of the US House of Representatives, his nickname is \u201cMr No\u201d.During his 14 years in office, Massie was the sole no vote on bills to ban weapons that are undetectable by metal detectors, to sanction Iran and North Korea, and to denounce antisemitism. When Covid-19 was spreading across the United States in early 2020, Massie enraged his colleagues by forcin",
+   "published": "2026-12-19T11:00:34+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-19T14:16:13.445829+00:00"
+  },
+  {
+   "id": "df9ee49672757410",
+   "title": "Trump, DOJ eye constitutional battle over Epstein law",
+   "url": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/",
+   "summary": "President Trump and the Department of Justice (DOJ) are eyeing a potential constitutional battle over the passage of the Epstein Files Transparency Act II after the House and the Senate overrode the president\u2019s veto of the legislation Thursday, making it law. Trump and his administration argue that parts of the law \u2014 including the provision...",
+   "published": "2026-12-19T11:00:00+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T14:16:13.630830+00:00"
+  },
+  {
+   "id": "a575f1bc96d9679e",
+   "title": "\u201cWe\u2019re Not Going to Lose Any Fight\u201d: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman",
+   "url": "https://www.propublica.org/article/border-patrol-agent-charles-exum-marimar-martinez-chicago",
+   "summary": "The post \u201cWe\u2019re Not Going to Lose Any Fight\u201d: Inside the Mind of the Border Patrol Agent Who Shot a Chicago Woman appeared first on ProPublica.",
+   "published": "2026-12-19T10:00:00+00:00",
+   "source": "ProPublica",
+   "source_id": "propublica",
+   "bias_note": "investigative",
+   "first_seen": "2026-12-19T14:16:14.051683+00:00"
+  },
   {
    "id": "51a60706a00db29e",
    "title": "A look inside the Rhode Island factory that creates the White House ornament",
@@ -7998,105 +8141,6 @@
    "source_id": "thehill",
    "bias_note": "center",
    "first_seen": "2026-12-05T19:08:55.607476+00:00"
-  },
-  {
-   "id": "3759a26420cfa7a8",
-   "title": "EXCLUSIVE: Gucci heiress expands Melania Trump partnership after back-to-back handbag sellouts",
-   "url": "https://www.foxnews.com/politics/exclusive-gucci-heiress-expands-melania-trump-partnership-back-to-back-handbag-sellouts",
-   "summary": "AGCF heiress Alexandra Gucci Zarini expands her Melania Trump partnership into a full Unity collection after both limited handbags sold out in a week.",
-   "published": "2026-12-05T13:00:36+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-05T19:08:55.352531+00:00"
-  },
-  {
-   "id": "04ad4c1ee48b7744",
-   "title": "Prison beckons for John Bolton, hawk\u2019s hawk whose dalliance with Trump turned sour",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/john-bolton-trump-adviser-prison",
-   "summary": "Neocon hardliner rose to become national security adviser but clashes on number of issues prompted bitter splitThere may be a temptation for John Bolton\u2019s critics \u2013 and he has many \u2013 to say the world will be safer with him behind bars.Bolton was, after all, the hawk\u2019s hawk. Be it Iran, Iraq, Afghanistan, North Korea, Vladimir Putin\u2019s Russia or sundry other areas, the former national security adviser and ambassador to the United Nations was remorselessly unsentimental and belligerent wherever the US\u2019s geopolitical interests were at stake. Continue reading...",
-   "published": "2026-12-05T13:00:27+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-05T19:08:55.485392+00:00"
-  },
-  {
-   "id": "e321d4e9f33dee24",
-   "title": "Tribe battling Trump\u2019s border wall in court abruptly cancels talks, draws blunt reply from Border Patrol chief",
-   "url": "https://www.foxnews.com/politics/tribe-battling-trumps-border-wall-court-abruptly-cancels-talks-draws-blunt-reply-from-border-patrol-chief",
-   "summary": "The Tohono O&apos;odham Nation canceled border security meeting with DHS as the Native American tribe seeks an injunction to block 62 miles of wall in Arizona.",
-   "published": "2026-12-05T13:00:23+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-05T19:08:55.352535+00:00"
-  },
-  {
-   "id": "949d425e1783651c",
-   "title": "Historian Alexander Avi\u00f1a examines Trump administration policies in Latin America",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6062156/historian-alexander-avina-examines-trump-administration-policies-in-latin-america",
-   "summary": "NPR's Eyder Peralta talks to Alexander Avi\u00f1a, associate professor of Latin American history at Arizona State University, about the Trump Administrations policies in the region.",
-   "published": "2026-12-05T12:39:50+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T19:08:55.468288+00:00"
-  },
-  {
-   "id": "d14c5ec39e159a83",
-   "title": "Nancy Mace reveals what killed her political career, says she would to do it again",
-   "url": "https://www.foxnews.com/politics/nancy-mace-reveals-killed-political-career-says-would-do-again",
-   "summary": "South Carolina Republican Congresswoman Nancy Mace says the Trump administration begged her not to push the Epstein files, and she&apos;d do it again.",
-   "published": "2026-12-05T12:00:09+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-05T19:08:55.352538+00:00"
-  },
-  {
-   "id": "8da665a3f93a24bd",
-   "title": "Trump signs order renaming California forest and peak after John Wayne \u2013 video",
-   "url": "https://www.theguardian.com/us-news/video/2026/dec/05/trump-signs-order-renaming-california-forest-and-peak-after-john-wayne-video",
-   "summary": "Donald Trump signed an executive order renaming a national forest and a mountain peak in California after the actor John Wayne. It came after Orange county stripped the actor\u2019s name from its airport because of his history of racist remarks.Trump signed the order while speaking at the Ronald Reagan presidential library in southern California, with Wayne\u2019s family joining him on stage. He said the order changes the name of San Bernardino national forest to John Wayne national forest and renames Santiago Peak, the highest point in Orange county, after the film starTrump signs order to rename natio",
-   "published": "2026-12-05T10:42:36+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-05T19:08:55.485435+00:00"
-  },
-  {
-   "id": "3b4ec1a6be97b87e",
-   "title": "\u2018Trump loves a bad boy\u2019: why sex scandals fail to topple powerful men in the US",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/jensen-huang-trump-men-consequences",
-   "summary": "Men have long exploited women in Silicon Valley \u2013 but under Trump, they appear increasingly confident they can do so with no repercussions He had lost his black leather jacket but none of his swagger. When the artificial intelligence (AI) billionaire Jensen Huang made a surprise appearance this week at an Nvidia conference in Washington, he was sporting blue cotton Christian Dior and an air of invincibility.Huang\u2019s adoring audience, just a block from the White House, offered welcome respite from his gruelling appearances on Capitol Hill, where he was questioned in excruciating detail about ext",
-   "published": "2026-12-05T10:00:24+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-05T10:50:58.142462+00:00"
-  },
-  {
-   "id": "b5af65c35a8cbf7d",
-   "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
-   "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
-   "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
-   "published": "2026-12-05T10:00:00+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T10:50:58.021299+00:00"
-  },
-  {
-   "id": "000913519eb1f8cd",
-   "title": "A Parent Raised Concerns About a Private School. His Son Wasn\u2019t Allowed to Return.",
-   "url": "https://www.propublica.org/article/private-school-enrollment-contracts-expulsions",
-   "summary": "The post A Parent Raised Concerns About a Private School. His Son Wasn\u2019t Allowed to Return. appeared first on ProPublica.",
-   "published": "2026-12-05T10:00:00+00:00",
-   "source": "ProPublica",
-   "source_id": "propublica",
-   "bias_note": "investigative",
-   "first_seen": "2026-12-05T10:50:58.821240+00:00"
   }
  ]
 }
