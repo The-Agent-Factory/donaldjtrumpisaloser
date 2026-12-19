@@ -1,7 +1,227 @@
 {
- "updated": "2026-12-18T22:06:37.240792+00:00",
- "count": 726,
+ "updated": "2026-12-19T01:22:31.253188+00:00",
+ "count": 738,
  "articles": [
+  {
+   "id": "ebe2a6f390e47733",
+   "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
+   "url": "https://thehill.com/policy/technology/6292331-commerce-department-megaspeed-indonesia-blacklist-lutnick/",
+   "summary": "The Trump administration added dozens of foreign firms to its trade blacklist Friday, including an Indonesian unit of Megaspeed \u2014 the Singaporean cloud computing company at the center of the Nvidia scandal. Megaspeed International Indonesia was added to the Commerce Department's entity list, along with 46 other firms, \u201cbecause of the significant risk of these...",
+   "published": "2026-12-19T01:07:31+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.196728+00:00"
+  },
+  {
+   "id": "3ddd387f28d55606",
+   "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's DC projects",
+   "url": "https://abcnews.com/Politics/wireStory/judge-dubious-timing-dec-31-commission-hearing-trumps-139050654",
+   "summary": "A federal judge is questioning the Trump administration's rush to hold a key panel meeting to approve several projects in Washington, D.C. The meeting is set just days before a new Congress is sworn in",
+   "published": "2026-12-19T01:03:48+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:31.028156+00:00"
+  },
+  {
+   "id": "ad9f79ce054f968a",
+   "title": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
+   "url": "https://www.foxnews.com/politics/minnesota-legislature-drops-easter-official-calendar-keeping-eid-passover-breaks",
+   "summary": "Catholic Bishop Robert Barron questioned why the Minnesota legislature dropped Easter from its 2027 calendar while keeping Eid and Passover breaks.",
+   "published": "2026-12-19T00:15:34+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T01:22:29.049608+00:00"
+  },
+  {
+   "id": "cba92907199551a0",
+   "title": "Judge orders DOE to restore green funds to blue states",
+   "url": "https://thehill.com/newsletters/energy-environment/6292309-judge-orders-doe-to-restore-green-funds-to-blue-states/",
+   "summary": "{beacon} Energy &#038; Environment Energy &#038; Environment &#8202; The Big Story  Judge orders DOE to restore green funds to blue states A federal judge on Friday ordered the Trump administration to reinstate grant funding it pulled from states that voted for Democrats in the 2024 presidential election. \u00a9 Adobe Stock Judge Rita Lin, a Biden...",
+   "published": "2026-12-19T00:09:17+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.196747+00:00"
+  },
+  {
+   "id": "f2c72119948721ac",
+   "title": "CDC bringing back hundreds of employees",
+   "url": "https://thehill.com/newsletters/healthcare/6292287-cdc-bringing-back-hundreds-of-employees/",
+   "summary": "{beacon} Healthcare Healthcare The Big Story  CDC bringing back hundreds of employees  The Centers for Disease Control and Prevention (CDC) is reinstating several hundred employees the Trump administration tried to fire during mass layoffs last year. \u00a9 AP Photo/Ben Gray The move is part of a settlement from a lawsuit over the legality of the...",
+   "published": "2026-12-18T23:57:21+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.196749+00:00"
+  },
+  {
+   "id": "07d3f0b97438441a",
+   "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+   "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+   "published": "2026-12-18T23:47:40+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:29.755557+00:00"
+  },
+  {
+   "id": "da0117cb434567be",
+   "title": "As Trump administration rhetoric against Cuba rises, how likely is the U.S. to invade?",
+   "url": "https://www.pbs.org/newshour/politics/as-trump-administration-rhetoric-against-cuba-rises-how-likely-is-the-u-s-to-invade",
+   "summary": "In recent weeks, Trump administration officials have ramped up their rhetoric and actions against Cuba's leaders, leading analysts to wonder whether a military action could be launched over the Christmas-New Year's holidays.",
+   "published": "2026-12-18T23:42:52+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.446599+00:00"
+  },
+  {
+   "id": "2478fbb85ddbaef3",
+   "title": "DEA judge rejects recommendation to reclassify marijuana to Schedule 3",
+   "url": "https://thehill.com/policy/healthcare/6292150-dea-judge-rejects-marijuana-rescheduling/",
+   "summary": "A judge for the Drug Enforcement Administration (DEA) issued an opinion Friday rejecting a 2023 recommendation that marijuana should be reclassified from Schedule 1 to Schedule 3, finding that marijuana has the same risk of abuse as other Schedule 1 substances. In 2023, the Department of Health and Human Services (HHS) under the Biden administration...",
+   "published": "2026-12-18T23:42:51+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.196752+00:00"
+  },
+  {
+   "id": "3a77445540d035ce",
+   "title": "Brooks and Capehart the political consequences of Trump's Epstein files veto",
+   "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-the-political-consequences-of-trumps-epstein-files-veto",
+   "summary": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join Amna Nawaz to discuss the week in politics, including President Trump's veto of the second Epstein files bill, Commerce Secretary Howard Lutnick's testimony on Capitol Hill and the G20 summit.",
+   "published": "2026-12-18T23:35:14+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.446605+00:00"
+  },
+  {
+   "id": "16ced32e12175dc6",
+   "title": "Oklahoma attorney general sues Blanche over Epstein files' release",
+   "url": "https://thehill.com/homenews/state-watch/6292203-oklahoma-sues-blanche-epstein-files/",
+   "summary": "Oklahoma Attorney General Gentner Drummond (R) has filed a lawsuit against Attorney General Todd Blanche, demanding the release of information about crimes against the state\u2019s residents related to Jeffrey Epstein. The suit comes a day after Congress overrode President Trump's veto of a bill that forces the release of Epstein files. \u201cCongress has now ordered the...",
+   "published": "2026-12-18T23:23:13+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.196765+00:00"
+  },
+  {
+   "id": "359f299260eaff93",
+   "title": "25 America First Wins This Week",
+   "url": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
+   "summary": "Under President Donald J. Trump, America is winning again at a pace and scale that the old political class never dreamed possible. This is what putting America First looks like: secure borders, American energy dominance, reshoring manufacturing, protecting our kids, and delivering real prosperity for American workers and families. Here are 25 America First wins [&#8230;]\nThe post 25 America First Wins This Week appeared first on The White House.",
+   "published": "2026-12-18T23:11:23+00:00",
+   "source": "WhiteHouse.gov News",
+   "source_id": "whitehouse",
+   "bias_note": "official/primary-source",
+   "first_seen": "2026-12-19T01:22:29.418232+00:00"
+  },
+  {
+   "id": "242114b3146975cc",
+   "title": "Alabama mom indicted for murder amid allegations she sought attention through toddler's illness",
+   "url": "https://www.foxnews.com/us/alabama-mom-indicted-murder-allegations-sought-attention-toddler-illness",
+   "summary": "Kaitlynn Dominick faces a murder charge after a Baldwin County grand jury indicted her in the death of her 17-month-old son, the sheriff&apos;s office said.",
+   "published": "2026-12-18T23:10:18+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T01:22:29.111430+00:00"
+  },
+  {
+   "id": "fec574f3622aa2f1",
+   "title": "An audience of one: How Lutnick's Senate testimony played with President Trump",
+   "url": "https://www.foxnews.com/politics/audience-one-how-lutnicks-senate-testimony-played-president-trump",
+   "summary": "Commerce Secretary Howard Lutnick said &quot;fake news&quot; eight times as senators grilled him on Nvidia chips reaching China&apos;s military and possible indictments.",
+   "published": "2026-12-18T23:07:46+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T01:22:29.049643+00:00"
+  },
+  {
+   "id": "10188ae6977a4026",
+   "title": "The Nvidia scandal is coming for the Trump administration",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6078571/the-nvidia-scandal-is-coming-for-the-trump-administration",
+   "summary": "In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.",
+   "published": "2026-12-18T23:07:39+00:00",
+   "source": "NPR Politics",
+   "source_id": "npr-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:29.755563+00:00"
+  },
+  {
+   "id": "6e8b1ebff9160206",
+   "title": "Hassan eyes investigation into Burgum over data centers on public lands",
+   "url": "https://thehill.com/policy/energy-environment/6292156-hassan-interior-burgum-blm-data-centers-on-public-lands/",
+   "summary": "Sen. Maggie Hassan (D-N.H.) indicated Friday that she will investigate Interior Secretary Doug Burgum and another administration official amid reports that they want to build data centers on public lands and have holdings in the AI industry. Hassan, who will become the chair of the Senate Homeland Security and Governmental Affairs Committee next year, has...",
+   "published": "2026-12-18T23:01:28+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.196776+00:00"
+  },
+  {
+   "id": "ecc046e06c2cf495",
+   "title": "EXCLUSIVE: Melania Trump earns rare New York Times praise as top advisor details how she\u2019s redefining her role",
+   "url": "https://www.foxnews.com/media/exclusive-melania-trump-earns-rare-new-york-times-praise-top-advisor-details-how-shes-redefining-her-role",
+   "summary": "First lady Melania Trump earns rare praise from The New York Times for brokering a Ukraine ceasefire, with Marc Beckman saying legacy media must &quot;tell the truth.&quot;",
+   "published": "2026-12-18T22:54:43+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T01:22:29.111437+00:00"
+  },
+  {
+   "id": "982b4594e4420185",
+   "title": "DOD walks back advancement of some wind projects and keeps freezing others, renewables groups allege",
+   "url": "https://thehill.com/policy/energy-environment/6292079-dod-wind-energy-trump-freeze/",
+   "summary": "The Trump administration is walking back some wind projects it claims to have advanced and is still freezing others despite a court ruling ordering it to halt that freeze, renewable energy groups are alleging in court.  Last week, the Pentagon said in a court filing that it had moved 33 proposed projects out of its...",
+   "published": "2026-12-18T22:36:39+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.196786+00:00"
+  },
+  {
+   "id": "09c2688a53f9c594",
+   "title": "Trump threatens to pull U.S. troops from South Korea unless deal on trade is reached",
+   "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached",
+   "summary": "President Donald Trump said Friday during a meeting with South Korean President Lee Jae Myung that he could pull U.S. troops from the Korean Peninsula unless Seoul reaches a deal with his administration on trade and military costs.",
+   "published": "2026-12-18T22:33:47+00:00",
+   "source": "PBS NewsHour Politics",
+   "source_id": "pbs-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.446614+00:00"
+  },
+  {
+   "id": "965424c333c9499a",
+   "title": "Judge bristles at DOJ explanation for Comey grand jury 'irregularities'",
+   "url": "https://thehill.com/regulation/court-battles/6292056-judge-justice-department-james-comey-grand-jury/",
+   "summary": "A federal magistrate judge in Washington chided the Department of Justice (DOJ) on Friday for its handling of the grand jury return in\u00a0the classified information leak case against former FBI Director James Comey, saying prosecutors' actions were \"baffling.\"\u00a0\u00a0 Dustin Farahnak, an assistant U.S. attorney based in Texas, disclosed\u00a0in court this week that a federal grand...",
+   "published": "2026-12-18T22:28:42+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T01:22:30.196791+00:00"
+  },
+  {
+   "id": "7fde5c3513afd785",
+   "title": "And the award for passing the buck goes to \u2026 Howard Lutnick\u2019s Nvidia testimony",
+   "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+   "summary": "The US commerce secretary\u2019s pugnacious performance at a Senate panel may have pleased Trump but left critics coldHoward Lutnick did enough to stay in favour with the one man who matters. The commerce secretary defended himself \u201cvery well\u201d, Donald Trump told the Fox Business network, adding: \u201cI can\u2019t imagine he\u2019ll need a pardon.\u201dBut his testimony on Thursday to the Senate banking committee about the Nvidia scandal was otherwise an exercise in How to Lose Friends and Alienate People. Continue reading...",
+   "published": "2026-12-18T21:54:43+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-19T01:22:29.959598+00:00"
+  },
   {
    "id": "db02d32cfe76a527",
    "title": "Trump economic adviser: Lutnick 'spoke truthfully for himself'",
@@ -111,6 +331,17 @@
    "source_id": "foxnews-latest",
    "bias_note": "right-leaning",
    "first_seen": "2026-12-18T22:06:35.434090+00:00"
+  },
+  {
+   "id": "f508207f4dbacbed",
+   "title": "Cory Booker's 'through the night' Senate speech fizzles out after 2 hours, delaying farm bill he supports",
+   "url": "https://www.foxnews.com/politics/cory-booker-through-night-senate-speech-fizzles-2-hours-delaying-farm-bill-supports",
+   "summary": "Cory Booker vowed to speak all night against Trump&apos;s judicial nominees, but his Senate floor protest ended before midnight, delaying the farm bill vote.",
+   "published": "2026-12-18T19:39:19+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T01:22:29.049666+00:00"
   },
   {
    "id": "4c587e5f5bd65973",
@@ -7888,105 +8119,6 @@
    "source_id": "whitehouse",
    "bias_note": "official/primary-source",
    "first_seen": "2026-12-05T10:50:57.707593+00:00"
-  },
-  {
-   "id": "fbae709e448cbd5e",
-   "title": "Trump official says Huang lost security clearance, 'no plans' for reinstatement",
-   "url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/",
-   "summary": "Energy Secretary Chris Wright\u00a0said Friday Nvidia CEO Jensen Huang lost the security clearance needed for government lab access when he resigned amid a high-profile scandal surrounding his extramarital affairs, one of which involved an alleged Chinese intelligence asset. \u201cIt was revoked when he left Nvidia,\u201d Wright told NBC News. \u201cYou know, it\u2019s not necessarily a...",
-   "published": "2026-12-05T01:18:36+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T10:50:58.418553+00:00"
-  },
-  {
-   "id": "2231857cef43937b",
-   "title": "Permitting reform expected to reshape US energy",
-   "url": "https://thehill.com/newsletters/energy-environment/6260864-permitting-reform-expected-to-reshape-us-energy/",
-   "summary": "{beacon} Energy &#038; Environment Energy &#038; Environment &#8202; The Big Story  Permitting reform expected to reshape U.S. energy The permitting reform bill President Trump just signed into law is expected, over the next several years, to increase investment in the nation\u2019s infrastructure, reduce electricity bills and lower U.S. emissions while also loosening environmental protections. \u00a9...",
-   "published": "2026-12-05T01:09:37+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T10:50:58.418556+00:00"
-  },
-  {
-   "id": "8909ced631365b56",
-   "title": "Trump champions tech CEOs a day after Jensen Huang\u2019s crushing Senate grilling",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
-   "summary": "US president makes remarks on \u2018greatest legends\u2019 at groundbreaking ceremony for Arizona semiconductor plant Donald Trump on Friday praised tech CEOs as \u201cvisionaries\u201d at a groundbreaking ceremony for a semiconductor factory in Arizona just one day after Nvidia\u2019s chief faced a fierce public castigation in Washington.\u201cI want to just say that the people I just introduced, they\u2019re the greatest legends,\u201d Trump said. \u201cWe\u2019ll add Elon [Musk] and a couple of others in there. They\u2019re visionaries \u2026 they\u2019re the greatest maybe that the world has ever known.\u201d Continue reading...",
-   "published": "2026-12-04T23:51:28+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-05T01:01:26.496934+00:00"
-  },
-  {
-   "id": "301bb9480900d419",
-   "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
-   "url": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands",
-   "summary": "President Trump traveled to Arizona to attend the groundbreaking of a computer chip manufacturing facility outside of Phoenix. The visit comes after a week of scrutiny of Nvidia CEO Jensen Huang, who admitted to an affair with a suspected Chinese spy and faced bipartisan criticism of the company's chip sales abroad. Liz Landers reports.",
-   "published": "2026-12-04T23:45:03+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T01:01:26.776521+00:00"
-  },
-  {
-   "id": "89eba65fdc0e378f",
-   "title": "Brooks and Capehart on the reaction to Huang's Capitol Hill testimony",
-   "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-the-reaction-to-huangs-capitol-hill-testimony",
-   "summary": "David Brooks of The Atlantic and Jonathan Capehart of MS NOW join Amna Nawaz to discuss the week in politics, including Jensen Huang's Capitol Hill testimony, Nvidia chips ending up in China, the Trump administration's intervention in Huang's reinstatement and Vice President Vance's pivot to affordability.",
-   "published": "2026-12-04T23:35:53+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T01:01:26.776531+00:00"
-  },
-  {
-   "id": "ff34bdc8ca7477e7",
-   "title": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
-   "url": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
-   "summary": "Holiday was one of 63 pardons and commutations that the White House said Trump signed Thursday. The Justice Department did not release a full list of those given clemency until Friday.",
-   "published": "2026-12-04T23:31:15+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T01:01:26.776536+00:00"
-  },
-  {
-   "id": "63ae6e455b23cb27",
-   "title": "Paul, Comer call on Trump to delay hemp ban for a year",
-   "url": "https://thehill.com/policy/healthcare/6260696-paul-comer-hemp-ban-delay/",
-   "summary": "Sen. Rand Paul and Rep. James Comer, both Kentucky Republicans, are calling on the Trump administration to delay federal restrictions on hemp for a year.\u00a0 The lawmakers argue that without a change in the law, the $38 billion hemp industry \u201cwill be destroyed\u201d on Dec. 11, when a law takes effect that effectively bans intoxicating...",
-   "published": "2026-12-04T23:18:31+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T01:01:26.641451+00:00"
-  },
-  {
-   "id": "605c75f52a39da77",
-   "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-   "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
-   "summary": "The post Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care appeared first on ProPublica.",
-   "published": "2026-12-04T22:25:00+00:00",
-   "source": "ProPublica",
-   "source_id": "propublica",
-   "bias_note": "investigative",
-   "first_seen": "2026-12-05T01:01:26.880278+00:00"
-  },
-  {
-   "id": "e593f9bdf007545b",
-   "title": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
-   "url": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
-   "summary": "As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply with their oversight requests.",
-   "published": "2026-12-04T22:16:55+00:00",
-   "source": "NPR Politics",
-   "source_id": "npr-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T01:01:26.474531+00:00"
   }
  ]
 }
