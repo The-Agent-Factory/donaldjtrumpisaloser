@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-19T14:16:14.608853+00:00",
+ "updated": "2026-12-19T15:43:45.136155+00:00",
  "count": 740,
  "articles": [
+  {
+   "id": "fc301f3d72e65506",
+   "title": "US intelligence completes 2026 midterm assessment, sends classified report to Trump",
+   "url": "https://www.foxnews.com/politics/us-intelligence-completes-2026-midterm-assessment-sends-classified-report-trump",
+   "summary": "U.S. intelligence agencies delivered classified findings on foreign interference in the 2026 midterm elections to Trump, Cabinet members and Congress.",
+   "published": "2026-12-19T15:05:18+00:00",
+   "source": "Fox News Politics",
+   "source_id": "foxnews-politics",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T15:43:43.864570+00:00"
+  },
+  {
+   "id": "e4d1407558676367",
+   "title": "FAA officials\u00a0advocate for AI to take over some air traffic control duties: Report",
+   "url": "https://thehill.com/policy/transportation/6292601-faa-ai-controllers-report/",
+   "summary": "Federal Aviation Administration (FAA) leadership is pushing for artificial intelligence to take over some \u200bduties performed by human air traffic controllers. The agency's administrator Bryan Bedford's effort is in its initial stages, and it could take years to implemented with no clear timeline in sight, according to a New York Times report published Friday citing...",
+   "published": "2026-12-19T14:22:31+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T15:43:44.477263+00:00"
+  },
   {
    "id": "d75bc5b739d9a315",
    "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
@@ -8119,28 +8141,6 @@
    "source_id": "politico",
    "bias_note": "center",
    "first_seen": "2026-12-05T19:08:55.515463+00:00"
-  },
-  {
-   "id": "a9910c136beda9f8",
-   "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-   "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-   "summary": "His move to leave the U.N. to become the most visible representative of the administration after Trump is a sign that Waltz has recovered his standing in the president's inner circle.",
-   "published": "2026-12-05T15:29:06+00:00",
-   "source": "PBS NewsHour Politics",
-   "source_id": "pbs-politics",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T19:08:55.643704+00:00"
-  },
-  {
-   "id": "99d475af1ae1b229",
-   "title": "Zacharia congratulates Waltz on press secretary role: 'Trump chose the right man'",
-   "url": "https://thehill.com/homenews/administration/6261238-katie-zacharia-mike-waltz-press-secretary/",
-   "summary": "Former press secretary Katie Zacharia congratulated U.S. Ambassador to the United Nations Mike Waltz after President Trump announced him as her successor late Friday night.\u00a0 \u201cA most sincere congratulations to Ambassador [Waltz] and his beautiful wife,\u201d she wrote in a post to social platform X following the announcement. \u201cPresident Trump chose the right man as...",
-   "published": "2026-12-05T15:07:10+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T19:08:55.607476+00:00"
   }
  ]
 }
