@@ -1,7 +1,117 @@
 {
- "updated": "2026-12-19T01:22:31.253188+00:00",
- "count": 738,
+ "updated": "2026-12-19T07:59:37.300184+00:00",
+ "count": 736,
  "articles": [
+  {
+   "id": "51a60706a00db29e",
+   "title": "A look inside the Rhode Island factory that creates the White House ornament",
+   "url": "https://abcnews.com/Politics/wireStory/inside-rhode-island-factory-creates-white-house-ornament-139056376",
+   "summary": "A Rhode Island factory that employs artisans has been making the official White House ornament for 45 years",
+   "published": "2026-12-19T06:38:10+00:00",
+   "source": "ABC News Politics",
+   "source_id": "abc-politics",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T07:59:37.088424+00:00"
+  },
+  {
+   "id": "d6ba13e8a156aaca",
+   "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
+   "url": "https://www.foxnews.com/us/federal-judge-rebukes-doj-prosecutors-handling-comey-grand-jury-decision",
+   "summary": "Judge Zia Faruqui rebuked Justice Department prosecutors over &quot;irregularities&quot; after a Washington, D.C. grand jury declined to indict James Comey.",
+   "published": "2026-12-19T06:36:04+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T07:59:36.210563+00:00"
+  },
+  {
+   "id": "f6d0765b0409bf71",
+   "title": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff",
+   "summary": "Georgia\u2019s Jon Ossoff has potential, but the sooner a strong candidate emerges, the better. Just because the Democrats should win doesn\u2019t mean they willThis should be a great time for the Democrats. Last month they won the midterms in a landslide, they are favourites to take back the White House in two years\u2019 time \u2013 and Donald Trump keeps finding new ways to detonate his approval rating.His late-night decision this week to veto a bill that would have forced the justice department to release more of the Jeffrey Epstein files was catastrophic. Within 24 hours, the House and Senate had overturned ",
+   "published": "2026-12-19T06:00:31+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-19T07:59:36.636602+00:00"
+  },
+  {
+   "id": "5421a3f4d4b48533",
+   "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+   "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+   "summary": "President Donald Trump threatened to pull U.S. troops from South Korea unless Seoul cuts its $90 billion trade deficit and pays more for defense.",
+   "published": "2026-12-19T04:56:30+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T07:59:36.210572+00:00"
+  },
+  {
+   "id": "1297040a99c3771a",
+   "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
+   "summary": "PROTECTING AMERICANS FROM NATIONAL SECURITY AND PUBLIC SAFETY THREATS:\u00a0President Donald J. Trump is taking decisive action to protect American communities, confront national security threats, crack down on crime, and stop those exploiting American taxpayers and costing our country\u00a0billions\u00a0of dollars. Tonight, the State Department announced a sweeping action that sets the stage for the Department of [&#8230;]\nThe post Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals appeared first on The White House.",
+   "published": "2026-12-19T02:12:18+00:00",
+   "source": "WhiteHouse.gov News",
+   "source_id": "whitehouse",
+   "bias_note": "official/primary-source",
+   "first_seen": "2026-12-19T07:59:36.287487+00:00"
+  },
+  {
+   "id": "654f837f0f8d37f9",
+   "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+   "url": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+   "summary": "Gannon Ken Van Dyke, the Special Forces soldier who helped capture Nicol\u00e1s Maduro, was convicted of wire fraud for betting on classified information.",
+   "published": "2026-12-19T02:01:31+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T07:59:36.210607+00:00"
+  },
+  {
+   "id": "5391c60d0857ea41",
+   "title": "Trump: NDAA needed to 'finish the job' in Iran",
+   "url": "https://thehill.com/newsletters/defense-national-security/6292420-trump-ndaa-needed-to-finish-the-job-in-iran/",
+   "summary": "{beacon} Defense &#038;National Security Defense &#038;National Security &#8202; The Big Story  Trump: NDAA needed to 'finish the job' in Iran  President Trump said on Friday that Congress needs to pass the $1.15 trillion National Defense Authorization Act (NDAA) to allow the U.S. military to \"finish the job\" against Iran. \u00a9 Julia Demaree Nikhinson, Associated Press...",
+   "published": "2026-12-19T01:45:34+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T07:59:36.735758+00:00"
+  },
+  {
+   "id": "d81bb99979c90761",
+   "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
+   "url": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
+   "summary": "Secretary of State Marco Rubio sanctioned five individuals and 11 entities in Cuba&apos;s financial, manufacturing and energy sectors in a fresh Friday round.",
+   "published": "2026-12-19T01:41:23+00:00",
+   "source": "Fox News Latest",
+   "source_id": "foxnews-latest",
+   "bias_note": "right-leaning",
+   "first_seen": "2026-12-19T07:59:36.210610+00:00"
+  },
+  {
+   "id": "9576fb2b7bbf2edb",
+   "title": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
+   "url": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/",
+   "summary": "The U.S. soldier who allegedly made $400,000 off a Polymarket trade regarding the capture of Venezuelan President Nicol\u00e1s Maduro was found guilty of wire fraud on Friday. A federal jury in Manhattan delivered the guilty verdict against U.S. Special Forces soldier Gannon Ken Van Dyke but acquitted him of four other charges, the Associated Press...",
+   "published": "2026-12-19T01:30:32+00:00",
+   "source": "The Hill",
+   "source_id": "thehill",
+   "bias_note": "center",
+   "first_seen": "2026-12-19T07:59:36.735769+00:00"
+  },
+  {
+   "id": "89d6c095e5e6e49d",
+   "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+   "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+   "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea\u2019s Kim Jong-un \u2018sometime next year\u2019Donald Trump warned South Korea\u2019s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term, but was more explicit \u2013 offering public comments that appeared to use remov",
+   "published": "2026-12-19T01:17:07+00:00",
+   "source": "Guardian US Politics",
+   "source_id": "guardian-uspolitics",
+   "bias_note": "left-leaning",
+   "first_seen": "2026-12-19T07:59:36.636584+00:00"
+  },
   {
    "id": "ebe2a6f390e47733",
    "title": "Commerce Department blacklists dozens of foreign firms, including Megaspeed unit",
@@ -7987,138 +8097,6 @@
    "source_id": "propublica",
    "bias_note": "investigative",
    "first_seen": "2026-12-05T10:50:58.821240+00:00"
-  },
-  {
-   "id": "a46c6c1ebc117673",
-   "title": "Trump picks Mike Waltz as next White House press secretary",
-   "url": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
-   "summary": "The US ambassador to the UN \u2018has been outstanding at every level\u2019, says Donald Trump in announcing new roleMichael Waltz, the \u2060US ambassador \u2060to \u200bthe \u200cUnited Nations, \u200cwill be the next White House press secretary, starting \u200con 1 January, Donald Trump said in \u2060a social media post \u200blate on \u200bFriday.\u201cI am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary,\u201d the president wrote in a Truth Social post on Friday night. Continue reading...",
-   "published": "2026-12-05T06:57:50+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-05T10:50:58.142483+00:00"
-  },
-  {
-   "id": "8b5fbc2daacef596",
-   "title": "Trump names Waltz as new White House press secretary",
-   "url": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/",
-   "summary": "President Trump said Friday that Mike Waltz, ambassador to the United Nations, will be the next White House press secretary, starting in the new year. \u201cI am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere...",
-   "published": "2026-12-05T04:40:41+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T10:50:58.418513+00:00"
-  },
-  {
-   "id": "e445878244f44c3f",
-   "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
-   "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
-   "summary": "President Donald Trump announced U.S. Ambassador to the United Nations Mike Waltz will serve as the next White House press secretary at the beginning of 2027.",
-   "published": "2026-12-05T04:36:38+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-05T10:50:57.507042+00:00"
-  },
-  {
-   "id": "e0ecbc801b6cbca7",
-   "title": "Trump grants posthumous pardon to Billie Holiday",
-   "url": "https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday/",
-   "summary": "President Trump awarded a posthumous pardon to American jazz icon Billie Holiday as part of a series of over 60 clemency grants. The legendary singer, whose real name was Eleanora Fagan, was convicted on a narcotics possession charge, according to the Justice Department\u2019s Office of the Pardon Attorney \u2014 which published a full list of...",
-   "published": "2026-12-05T04:09:34+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T10:50:58.418518+00:00"
-  },
-  {
-   "id": "7a3ebec3dceebdd5",
-   "title": "Trump hints at new administration role for UN Ambassador Mike Waltz",
-   "url": "https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role/",
-   "summary": "President Trump hinted Friday that U.S. Ambassador to the United Nations Mike Waltz may be up for a new position within the administration. \u201cMichael Waltz \u2014 we may be making a change,\u201d Trump said at the\u00a0Ronald Reagan National Defense Forum Friday night. \u201cMay be moving him to another position, a very good position.\u201d He continued,...",
-   "published": "2026-12-05T03:34:35+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T10:50:58.418520+00:00"
-  },
-  {
-   "id": "a9c054aa0b1750c3",
-   "title": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-pearl-harbor-remembrance-day-2026/",
-   "summary": "Eighty-five years ago, a peaceful Sunday morning on the Hawaiian island of Oahu was shattered when Imperial Japanese air and naval forces launched an unprovoked surprise attack on the United States Pacific Fleet at Pearl Harbor. &#160;That fateful day tragically claimed the lives of more than 2,400 souls and wounded more than 1,100 service members [&#8230;]\nThe post NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026 appeared first on The White House.",
-   "published": "2026-12-05T02:12:58+00:00",
-   "source": "WhiteHouse.gov News",
-   "source_id": "whitehouse",
-   "bias_note": "official/primary-source",
-   "first_seen": "2026-12-05T10:50:57.707588+00:00"
-  },
-  {
-   "id": "1541eb2d8a4a656a",
-   "title": "Trump invokes Reagan's 'peace through strength' doctrine, calls for $1.5T defense budget",
-   "url": "https://www.foxnews.com/politics/trump-invokes-reagans-peace-through-strength-doctrine-calls-1-5t-defense-budget",
-   "summary": "President Donald Trump invoked Reagan&apos;s &quot;peace through strength&quot; doctrine while pressing Congress to pass a $1.5 trillion defense budget at the forum.",
-   "published": "2026-12-05T02:08:47+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-05T10:50:57.507047+00:00"
-  },
-  {
-   "id": "c08605881332b7db",
-   "title": "Trump renames California forest, peak for John Wayne",
-   "url": "https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne/",
-   "summary": "President Trump renamed California\u2019s San Bernardino National Forest and Santiago Peak after John Wayne on Friday, signing an executive order while speaking in the Golden State. The order, signed at the Ronald Reagan National Defense Forum at the Ronald Reagan Presidential Library and Museum, renames the forest and the peak, which is the highest point...",
-   "published": "2026-12-05T01:42:31+00:00",
-   "source": "The Hill",
-   "source_id": "thehill",
-   "bias_note": "center",
-   "first_seen": "2026-12-05T10:50:58.418542+00:00"
-  },
-  {
-   "id": "5cab018409f1e2db",
-   "title": "RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE",
-   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/",
-   "summary": "By the authority vested in me as President by the Constitution and the laws of the United States of America, including 16 U.S.C. 473, it is hereby ordered: Section 1. \u00a0Honoring John Wayne.\u00a0 (a) \u00a0The San Bernardino National Forest in the State of California is hereby renamed &#8220;John Wayne National Forest.&#8221; (b) &#160;The Secretary of [&#8230;]\nThe post RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE appeared first on The White House.",
-   "published": "2026-12-05T01:40:31+00:00",
-   "source": "WhiteHouse.gov News",
-   "source_id": "whitehouse",
-   "bias_note": "official/primary-source",
-   "first_seen": "2026-12-05T10:50:57.707592+00:00"
-  },
-  {
-   "id": "de638784b68a0297",
-   "title": "Trump signs order to rename national forest for John Wayne after airport dispute",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
-   "summary": "President calls actor \u2018amazing man\u2019 days after airport in southern California voted to drop name over racist remarksDonald Trump signed an executive order renaming a national forest and a mountain peak in California after John Wayne after Orange county stripped the actor\u2019s name from its airport because of the actor\u2019s history of racist remarks.Trump signed the order while speaking at the Ronald Reagan presidential library in southern California with Wayne\u2019s family joining him on stage. He said the order changes the name of San Bernardino national forest to John Wayne national forest, and rename",
-   "published": "2026-12-05T01:37:51+00:00",
-   "source": "Guardian US Politics",
-   "source_id": "guardian-uspolitics",
-   "bias_note": "left-leaning",
-   "first_seen": "2026-12-05T10:50:58.142489+00:00"
-  },
-  {
-   "id": "3cf5f8a00cfdd17e",
-   "title": "Trump announces plans to rename California mountain peak, national forest in honor of John Wayne",
-   "url": "https://www.foxnews.com/politics/trump-announces-plans-rename-california-mountain-peak-national-forest-honor-john-wayne",
-   "summary": "President Trump announced plans Friday to rename a California mountain peak and the San Bernardino National Forest in honor of Old Hollywood legend John Wayne.",
-   "published": "2026-12-05T01:24:23+00:00",
-   "source": "Fox News Politics",
-   "source_id": "foxnews-politics",
-   "bias_note": "right-leaning",
-   "first_seen": "2026-12-05T10:50:57.507050+00:00"
-  },
-  {
-   "id": "7e12f143580f428a",
-   "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne\u2019s Legacy Against Radicals Who Seek to Tear Down American Culture",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-preserves-american-icon-john-waynes-legacy-against-radicals-who-seek-to-tear-down-american-culture/",
-   "summary": "RENAMING SIGNIFICANT GEOGRAPHIC FEATURES AFTER AMERICAN ICON JOHN WAYNE:\u00a0Today, President Donald J. Trump signed an Executive Order to rename a National Forest and mountaintop after the great American Actor John Wayne. HONORING THE GREAT JOHN WAYNE AND HIS LEGACY: President Trump is honoring the iconic legacy of American actor John Wayne as the personification of [&#8230;]\nThe post Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne\u2019s Legacy Against Radicals Who Seek to Tear Down American Culture appeared first on The White House.",
-   "published": "2026-12-05T01:24:08+00:00",
-   "source": "WhiteHouse.gov News",
-   "source_id": "whitehouse",
-   "bias_note": "official/primary-source",
-   "first_seen": "2026-12-05T10:50:57.707593+00:00"
   }
  ]
 }
